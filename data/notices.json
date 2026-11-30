@@ -17445,5 +17445,152 @@
     "days_left": null,
     "is_expired": false,
     "is_urgent": false
+  },
+  {
+    "id": "general-37582",
+    "title": "[국제교육팀(GEC)]겨울학기 비교과 프로그램 어학특강 오픽 IM2 대비반 모집 (26.11.30.(월)10시~ 26.12.4...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37582&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-11-30",
+    "body": "[국제교육팀(GEC)]겨울학기 비교과 프로그램 어학특강 오픽 IM2 대비반 모집 (26.11.30.(월)10시~ 26.12.4(금)17시까지**선착순 모집)\n안녕하세요. 국제교육팀(GEC) 입니다.\n겨울학기 비교과 프로그램 어학특강 오픽 IM2 대비반 모집을 안내합니다.\n이번 프로그램부터는 수료기준 미충족시 2027학년도 1학기 국제교육팀에서 진행되는 비교과프로그램 어학특강을 참여 할 수 없음을 미리 알려드립니다.\n본인의 일정을 확인 후 신청 부탁드립니다.\n해당프로그램은 비대면 온라인 실시간 교육으로 진행됩니다.\n첨부파일\n오픽 IM2 목표반 모집 공고.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37582&fn=1796002896656_%25EC%2598%25A4%25ED%2594%25BD%2BIM2%2B%25EB%25AA%25A9%25ED%2591%259C%25EB%25B0%2598%2B%25EB%25AA%25A8%25EC%25A7%2591%2B%25EA%25B3%25B5%25EA%25B3%25A0.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37582&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-11-30T12:03:31+09:00",
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-04T17:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "신청 시작",
+        "date": "2026-11-30T10:00:00+09:00"
+      }
+    ],
+    "actions": [
+      "비교과 프로그램 어학특강 오픽 IM2 대비반 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 4,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37581",
+    "title": "물품포장 근로장학생 모집 (12.03.(목) 10:00 ~ 16:00)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37581&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-11-30",
+    "body": "다음과 같이 근로장학생을 모집하오니 많은 신청 바랍니다.\n1. 지원자격: 학기근장, 국가근장을 수행하지 않는 학부 재학생\n2. 모집내용\n1) 근무시간: 2026.12.03.(목) 10:00 ~ 16:00\n2) 근무내용: 사무실 물품포장\n3) 지원방법\n가) 아래 메일로 소속(학부), 학번, 이름, 연락처 송부\n나) 메일 제목에 반드시 '물품포장'이라고 명시\n다) younshchum@대학메일\n4) 선발안내: 2026.12.01.(화) 오전까지 개별 안내 예정 (문자 및 신청메일의 답장 송부 예정)\n감사합니다.\n문의: 입학팀 (041-640-1011)",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-11-30T12:03:31+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "근무시간",
+        "date": "2026-12-03T10:00:00+09:00"
+      },
+      {
+        "label": "선발안내",
+        "date": "2026-12-01"
+      }
+    ],
+    "actions": [
+      "지정된 메일로 소속, 학번, 이름, 연락처 송부"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37580",
+    "title": "[보건실] 12월 휴무일 및 행사 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37580&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-11-30",
+    "body": "첨부파일\n202612월달력 게시판.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37580&fn=1795998004711_202612%25EC%259B%2594%25EB%258B%25AC%25EB%25A0%25A5%2B%25EA%25B2%258C%25EC%258B%259C%25ED%258C%2590.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37580&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-11-30T12:03:31+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37579",
+    "title": "[Edutech센터] 제 2차 맞춤형 학습․성장 플랫폼(K-LXP) 활용 경험 조사(성실응답자 150명에게 투썸 1만원 상품권...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37579&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-11-30",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-11-30T12:03:31+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
   }
 ]
