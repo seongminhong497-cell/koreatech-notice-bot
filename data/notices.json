@@ -17580,17 +17580,84 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-11-30",
-    "body": null,
-    "images": [],
+    "body": "[Edutech센터] 제 2차 맞춤형 학습․성장 플랫폼(K-LXP) 활용 경험 조사(성실응답자 150명에게 투썸 1만원 상품권 증정)\n안녕하세요,\nEdutech센터입니다!\n여러분의 소중한 의견으로 더 나은 디지털 학습 환경을 만들어 갑니다!\n우리 대학의 K-LXP 및 LMS 이용 경험과 만족도를 파악하고,\n보다 편리한 학습 환경을 제공하기 위해 재학생 대상 인식조사를 실시합니다.\n학생 여러분의 많은 관심과 참여 부탁드립니다.\n🎁 설문조사 참여 이벤트\n성실하게 응답한 학부생 중 추첨을 통해\n총 150명에게 투썸플레이스 1만원권을 증정합니다!\n📋 설문조사 안내\n조사 대상: 2026학년도 2학기 학부 재학생\n조사 기간: 2026. 11. 30.(월) ~ 12. 18.(금)\n조사 내용: K-LXP 및 LMS 기능별 활용도, 이용 만족도, 사용 편의성, 운영 및 서비스 지원, 개선 요구사항 등\n소요 시간: 약 15분\n참여 방법: 온라인 설문조사(아래 링크 또는 포스터 내 QR코드 접속)\nhttps://form.synapoffice.com/form/responseView.cmd?formkey=OTU5NmVjNWItZDI4YS00MTBmLThmYmYtOTE1ODgyNDNlZDBm&sourceId=urlshare\n첨부파일\n제목 없는 디자인 (1).png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37579&fn=1795996678486_%25EC%25A0%259C%25EB%25AA%25A9%2B%25EC%2597%2586%25EB%258A%2594%2B%25EB%2594%2594%25EC%259E%2590%25EC%259D%25B8%2B%25281%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37579&a=fd&fs=1"
+    ],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-11-30T12:03:31+09:00",
-    "relevance": null,
-    "relevance_reason": null,
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "days_left": 18,
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-18",
+    "other_dates": [],
+    "actions": [
+      "온라인 설문조사 참여"
+    ],
+    "materials": null,
+    "category": "교내활동"
+  },
+  {
+    "id": "general-37583",
+    "title": "(끌올) [교육지원센터] 2026-2학기 기말고사 대비 MSC 교원 튜터링(미적분학, 일반물리학2, 일반화학2) 참여자 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37583&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-11-30",
+    "body": "안녕하세요.\n교육지원센터에서는 학생들의 MSC과목에 대한 기초 학력 향상을 위하여 다음과 같이 MSC교원 튜터링을 운영합니다.\n많은 신청 바랍니다.\n<2026학년도 2학기 MSC 교원 튜터링>\n▶ 운영 기간: 2026년 11월 30일(월) ~ 12월 10일(목) 중 해당과목 운영일 18:20~20:20\n▶ 운영 과목: 미적분학, 일반물리학2, 일반화학2\n▶ 운영 내용: 교수님께서 저녁시간에 기말고사 대비 풀이 진행\n▶ 신청 자격: MSC 기초가 부족한 재학생 누구나\n▶ 신청방법(택 1)\n1) 아우누리-학사-비교과프로그램-참여신청(MSC 교원 튜터링)\n2) 구글폼(https://forms.gle/APhTJu5nyGm7YMQB9) 신청 ~ 해당교과목 운영 전까지(선정 개별 연락 예정)\n▶ 기타\n- 과목 중복 희망시 과목별 각각 신청\n- 문의사항 640-8553 교육지원센터\n첨부파일\nMSC 교원 튜터링 포스터(수학, 물리, 화학).jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37583&fn=1796013179820_MSC%2B%25EA%25B5%2590%25EC%259B%2590%2B%25ED%258A%259C%25ED%2584%25B0%25EB%25A7%2581%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0%2528%25EC%2588%2598%25ED%2595%2599%252C%2B%25EB%25AC%25BC%25EB%25A6%25AC%252C%2B%25ED%2599%2594%25ED%2595%2599%2529.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37583&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-11-30T14:25:43+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "운영 기간",
+        "date": "2026-11-30"
+      }
+    ],
+    "actions": [
+      "아우누리-학사-비교과프로그램-참여신청(MSC 교원 튜터링) 또는 구글폼을 통해 신청"
+    ],
+    "materials": null,
+    "category": "학사",
     "days_left": null,
-    "is_expired": null,
+    "is_expired": false,
     "is_urgent": false
   }
 ]
