@@ -15985,8 +15985,8 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37552",
@@ -16143,7 +16143,7 @@
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
     "days_left": 0,
-    "is_expired": false,
+    "is_expired": true,
     "is_urgent": false,
     "target": {
       "scope": "specific",
@@ -17461,7 +17461,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-11-30T12:03:31+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
@@ -17501,7 +17501,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-11-30T12:03:31+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
@@ -17552,7 +17552,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-11-30T12:03:31+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -17588,7 +17588,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-11-30T12:03:31+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
@@ -17630,7 +17630,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-11-30T14:25:43+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
@@ -17844,6 +17844,462 @@
     "materials": null,
     "category": "학사",
     "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37588",
+    "title": "[STEP] 겨울방학 달성 이벤트(2026.12.01~2027.01.31)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37588&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "STEP에서 학부생을 대상으로 아래와 같이 이벤트를 실시합니다.\n많은 참여 부탁드립니다.\n이벤트 참여신청서를 낸 학부생만 상품 선발 대상자이니 착오없으시기 바랍니다.(꼭 신청서 제출 해 주세요~!)\n첨부파일\nSTEP 겨울방학 달성 이벤트 페이지.png\n다운로드\n미리보기\nSTEP 겨울방학 달성 이벤트 대상 과정 목록.xlsx\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37588&fn=1796082935762_STEP%2B%25EA%25B2%25A8%25EC%259A%25B8%25EB%25B0%25A9%25ED%2595%2599%2B%25EB%258B%25AC%25EC%2584%25B1%2B%25EC%259D%25B4%25EB%25B2%25A4%25ED%258A%25B8%2B%25ED%258E%2598%25EC%259D%25B4%25EC%25A7%2580.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37588&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(대상 집단)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "겨울방학 달성 이벤트",
+        "date": "2026-12-01"
+      }
+    ],
+    "actions": [
+      "이벤트 참여신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37596",
+    "title": "(끌올) [혁신] Microsoft 기반 인공지능 자격 취득(MCF AI-901) 과정_선착순 추가모집 3명",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37596&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "안녕하세요. 대학혁신사업단입니다.\n2026년도 신기술 교육 강화 캠프에서 재학생들의 인공지능과 머신러닝에 대한 기본개념과 Microsoft Azure 클라우드 환경에서 활용·검증할 수 있는 현장실무 인재 양성하기 위해\n국제공인 자격 취득을 목적으로 아래와 같이 모집합니다.\n[신청안내]\n1. 참여대상: 학부(과) 재학생 및 대학원생\n2. 신청기간: ~ 2026. 12. 2.(수) 17시까지\n3. 신청방법: 구글 폼 신청 https://forms.gle/mi84bh2uK2eujXJSA\n4. 선발기준: 선착순 30명 선정 ※ 자격 취득과정이며 응시료를 지원함, 취소가어려우니 신중한 신청바랍니다.(조기 마감 예상)\n[교육안내]\n1. 프로그램: 2026년도 제12차 신기술 교육 강화 캠프 프로그램\n2. 주제: Microsoft AI 플랫폼을 활용한 자격 취득 과정(MCF AI-901)\n3. 교육기간: 2026. 12. 19.(토) ~ 21.(월), 3일간 09:00 ~ 18:00(점심시간 1H)\n4. 교육방법: 대면교육(장소 추후 안내)\n5. 커리큘럼\n일 시\n강의 내용\n12. 19.(토)\n09:00~18:00\n• AI 핵심 개념과 책임있는 AI\n- AI 개요와 주요 워크로드\n- 책임 있는 AI 6대 원칙(공정성, 신뢰성 및 안전성, 개인정보 보호 및 보안, 포용성, 투명성, 책임성)\n- 생성형AI 모델의 동작 원리\n- 모델 선택과 배포 구성\n- 워크로드 별 핵심 기법\n• Foundry 기반 생성형 AI 앱과 에이전트 구현\n- Microsoft Foundry 개요 및 기초\n- 프롬프트 엔지니어링\n- 모델 배포와 플레이그라운드\n단일 에이전트 생성과 테스트\n12. 20.(일)\n• 텍스트·음성·컴퓨터 비전 솔루션 구현\n- 텍스트 분석 애플리케이션\n- 음성 프롬프트와 멀티모달 모델\n- Azure Speech in Foundry Tools\n- 시각 입력 해석, 이미지 생성 모델 배포와 프롬프트 작성\n• 정보 추출(Content Understanding)\n- Content Understanding 개요\n- 문서·양식 정보 추출\n- 정보 추출 애플리케이션 구현\n12. 21.(월)\n• MCF AI-901 최종 정리 및 시험\n- 실습 및 대비 교육\n• MCF AI-901시험 최종 리뷰 및 Q&A\n- AI-901 실전 모의고사\n- MCF AI-901시험 진행\n[기타안내]\n- 상기 일정은 참여 학생 수에 따라 변동 및 취소될 수 있음\n- 프로그램 종료 후 만족도 조사 필수 제출\n- 참여 우수자 선발하여 배달의 민족 기프티콘 제공\n- 국외전시회 탐방 프로그램 선발 시 우대\n- 사전 연락 없이 무단 취소하는 학생은 이후 대학혁신사업단 프로그램 참여에 제한이 있을 수 있음\n- 문의: 대학혁신사업단 담당자 041-640-8602(hjm3185@학교메일)",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=34463&fn=1751415398490_%25EC%2582%25AC%25EC%2597%2585%25EB%258B%25A8_%25EA%25B3%25B5%25EC%25A7%2580%25EC%2582%25AC%25ED%2595%25AD.png"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-02T17:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "교육기간 시작",
+        "date": "2026-12-19"
+      },
+      {
+        "label": "교육기간 종료",
+        "date": "2026-12-21"
+      }
+    ],
+    "actions": [
+      "구글 폼 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 1,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37595",
+    "title": "대학본부 베이크아웃(실내 유해물질 제거) 실시 및 출입 통제 안내(12/3~12/4)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37595&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "대학본부 증축 완료에 따른 실내 유해물질 제거(베이크아웃) 작업을 아래와 같이 실시코자 합니다.\n작업 기간 중 실내 고온 유지 및 유해가스 발생으로 안전사고가 우려되오니 해당 구역의 출입을 금지합니다.\n□ 작업일시: 2026. 12. 3.(목) ~ 12. 4.(금) [2일간]\n□ 작업구역: 대학본부 전체 호실(지하, 통신실, 복도 등 제외)\n□ 협조사항: 작업 기간 중 대학본부 출입 전면 통제\n□ 문의사항: 시설관리팀 (☎ 041-560-2567)\n대학본부의 쾌적한 환경 조성을 위해 적극적인 협조 부탁드립니다. 감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "베이크아웃 작업일시",
+        "date": "2026-12-03"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37594",
+    "title": "(끌올)(~12/4)⭐2026 충남앵커공유대학 디스플레이-반도체소부장융합전공 성과교류 캠프 참가자 모집!⭐",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37594&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37593",
+    "title": "(끌올) [SW중심대학사업단] ✨AWS 공인 자격증 취득 교육과정✨ 신청 안내(~12.02.(수) 17:00까지)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37593&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "안녕하십니까.\n소프트웨어중심대학사업단입니다.\n소프트웨어중심대학사업단에서 AWS 공인 자격증 취득을 위한 교육과정을 아래와 같이 운영하오니, 관심 있는 학생들의 많은 신청 바랍니다.\n[ AWS 공인 자격증 취득 교육 ]\n▶신청기한: ~ 2026.12.02.(수) 17:00까지\n▶신청방법: 구글폼(https://forms.gle/xncjtzRUJLjqmfdE8) 제출\n※ AWS 자격증 학습 플랫폼 지원 신청을 아직 하지 않으신 분들은 해당 링크(https://forms.gle/yjCiwrf9V37MhwDK9)를 통하여 신청 후, 교육과정 신청을 진행해주시기 바랍니다.\n▶대상: SW중심대학사업 *참여학과 재학생\n(*기계, 메카, 전전통, 컴공, 미래, 경영, 고용정책서비스학과 학부생 우선 선발, 여석 시 참여학과 대학원생 참여 가능)\n▶모집인원: 총 30명\n▶일정(총 4일, 주말 운영)\n- AIF 취득 과정(1.5일): 2026.12.12.(토) 10:00~18:00, 12.13.(일) 10:00~14:00\n- CLF 취득 과정(2.5일): 2026.12.13.(일) 15:00~18:00, 12.19.(토)~12.20.(일) 10:00~18:00\n* AIF, CLF 중 선택 가능하며, 두가지 교육과정을 모두 수강하는 것도 가능합니다.\n▶장소: 한국기술교육대학교 교내 강의실(추후 안내)\n▶문의: SW중심대학사업단(20250178@학교메일)\n첨부파일\nAWS 공인 자격증(AIF,CLF) 취득 교육과정 안내_.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37593&fn=1796103183226_AWS%2B%25EA%25B3%25B5%25EC%259D%25B8%2B%25EC%259E%2590%25EA%25B2%25A9%25EC%25A6%259D%2528AIF%252CCLF%2529%2B%25EC%25B7%25A8%25EB%2593%259D%2B%25EA%25B5%2590%25EC%259C%25A1%25EA%25B3%25BC%25EC%25A0%2595%2B%25EC%2595%2588%25EB%2582%25B4_.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37593&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 3,
+    "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "기계공학부",
+        "메카트로닉스공학부",
+        "전기·전자·통신공학부",
+        "컴퓨터공학부",
+        "미래융합학부",
+        "산업경영학부",
+        "고용서비스정책학과"
+      ],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-02T17:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "AIF 취득 과정",
+        "date": "2026-12-12"
+      },
+      {
+        "label": "CLF 취득 과정",
+        "date": "2026-12-13"
+      }
+    ],
+    "actions": [
+      "구글폼을 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": 1,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37592",
+    "title": "(끌올) 다담미래학습관 사진 공모전 ( ~12.3(목)까지) ⭐마감까지 D-2⭐",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37592&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "다담력 테스트 프로그램과의 두 번째 만남,\n< 다담력 테스트 LEVEL 2 - 다담미래학습관 사진 공모전 > 을 개최합니다!!\n※ '다담력(多膽力)’은 다담미래학습관의 다양한(多) 공간과 프로그램에 담대하게 도전하는 힘(膽力)을 뜻합니다.\n< 다담력 테스트 LEVEL 2 - 다담미래학습관 사진 공모전 >\nㅇ 공모주제: ① 내가 발견한 다담 ② 내가 꿈꾸는 다담\n구분\n주제1. 내가 발견한 다담\n주제2. 내가 꿈꾸는 다담\n공모내용\n다담미래학습관의 공간적 활용과 학습·협업·교류 등 일상의 경험을 담은 사진\n다담미래학습관에서 직접 촬영한 사진을 바탕으로, 학생이 희망하는 공간의 모습을 창의적으로 표현한 사진\nㅇ 접수기간: 11.17(화) ~ 12.3(목)\nㅇ 심사 및 발표: (1차심사) 12.4(금), (2차투표) 12.7(월) ~ 12.9(수), (결과발표) 12.10(목)\nㅇ 참여대상: 한국기술대학교 재학생(개인)\nㅇ 접수방법: 다담미래학습관 사진 공모전 웹앱을 통한 온라인 접수(URL 또는 QR모드 접속)\n(https://script.google.com/macros/s/AKfycbx70WeDBWt_eBS8bgGyyJbgVEhtv07fUXXD2BZYtbxJH7gRlxU3hwU2Gp-Y-Uazbe3XPA/exec)\nㅇ 시상내역\n구분\n최우수상: 1점\n우수상: 2점\n장려상: 5점\n참가상: 선착순 30명\n상금\n20만원 상당 상품권\n10만원 상당 상품권\n5만원 상당 상품권\n기프티콘\n(투썸플레이스 아메리카노)\n* 참가상의 경우 출품 기준을 만족한 선착순 30명에 한하여 지급\nㅇ 출품기준\n구분\n내용\n출 품 수\n1인 각 주제당 1점, 최대 2점\n출품형식\n사진 파일(JPG, JPEG, PNG)\n출품기준\n긴 변이 1600 pixel 이상인 이미지 파일\nㅇ 1차 심사 기준\n평가항목\n배점\n평가 내용\n주제 적합성\n25점\n공모 주제 및 다담미래학습관의 특성 반영 정도\n전달력\n25점\n작품의 의도와 메시지의 명확성 및 공감도\n표현력\n25점\n독창적인 시각과 구도 및 구성의 완성도\n활용성\n25점\n전공·진로와의 연결성, 대학 홍보 등에 활용 가능성\nㅇ 수상작 선정 기준\n구분\n산정 방법\n반영 점수\n1차심사\n1차 심사위원 평균 점수를 50점 만점으로 환산\n50점\n2차투표\n최다 득표수 대비 해당 작품의 득표 비율로 환산\n50점\n합계\n-\n100점\nㅇ 활용방안\n- 다담미래학습관 내 우수작 전시에 활용\n- 다담미래학습관 홈페이지 게재, 다담미래학습관 홍보대사(도슨트) 콘텐츠 제작 등 대학 홍보용 콘텐츠에 활용\nㅇ 기타사항\n- 본 공모전 출품작은 반환하지 않으며, 소요권·저작권·사용권·판권일체(2차저작물작성권 및 편집 저작물 저작권, 학교 홍보 등 관련 활동 포함)는 한국기술교육대학교에 영구히 귀속됨\n- 수상 후 저작물 관련 윤리를 어긴 정황(도용, 조작, 타 공모전 수상 이력, 출품작을 활용한 상업적 활용, 위법 촬영 등)이 확인될 경우 수상이 취소되고, 상금은 전액 반환 조치함\n- 작품으로 인하여 발생한 제3자의 초상권 침해, 명예훼손, 저작권 등에 대한 법적 책임은 출품자에게 있음\n- 시상내역과 입상자 수는 작품 접수 현황에 따라 변동될 수 있음\n- 실명 응모만 가능하며, 출품시 참가신청서와 함께 규격에 맞게 작품을 제출하여야 하며, 출품 기준 미달 시 1차 심사에서 제외될 수 있음\n- 이외 언급되지 않은 사항은 대학의 결정에 의하며, 공모전 참가신청서를 제출한 학생은 위의 모든 내용에 동의한 것으로 간주함.\nㅇ 문의사항: 미래교육지원팀 041-580-4705",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37511&fn=1794896915284_%25EB%258B%25A4%25EB%258B%25B4%25EB%25AF%25B8%25EB%259E%2598%25ED%2595%2599%25EC%258A%25B5%25EA%25B4%2580%2B%25EC%2582%25AC%25EC%25A7%2584%2B%25EA%25B3%25B5%25EB%25AA%25A8%25EC%25A0%2584%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B01.png"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-03",
+    "other_dates": [
+      {
+        "label": "1차심사",
+        "date": "2026-12-04"
+      },
+      {
+        "label": "2차투표",
+        "date": "2026-12-07"
+      },
+      {
+        "label": "결과발표",
+        "date": "2026-12-10"
+      }
+    ],
+    "actions": [
+      "웹앱을 통한 온라인 사진 공모전 접수"
+    ],
+    "materials": [
+      "사진 파일(JPG, JPEG, PNG)",
+      "참가신청서"
+    ],
+    "category": "교내활동",
+    "days_left": 2,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37591",
+    "title": "[국제교육팀(GEC)] GEC에 트리가 생겼어요!!_폴라로이드 사진 1인 1매 촬영 및 도시락 제공!!(26.12.3.(목) ...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37591&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37590",
+    "title": "[다산정보관] ☘️와퍼제공☘️ 제120회 휴먼아카데미 안내(노스페이스 김영미 대장, 12/2 16시)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37590&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "한 걸음의 용기_에베레스트에서 남극까지\n12. 2.(수) 오후 4시, 다산홀\n강연연사: 김영미 (탐험가, 노스페이스 애슬리트팀)\n- 무동력 솔로 남극대륙 1,756km 도보 스키 횡단(2024-2025)부터 8,848m 에베레스트 신루트 등반까지(2009).\n- tvN〈유퀴즈 온 더 블럭〉, 〈남극 대륙 단독 횡단 다큐멘터리〉 등 출연\n강연약사\n20대에 히말라야와 7대륙 최고봉을 오르던 '수직'의 도전에서 남극 대륙 단독 횡단이라는 '수평'의 탐험을 완성하기까지,\n20년 넘게 산악인으로 살아온 이야기를 통해 '한 걸음의 용기'를 나누고자 합니다.\n저는 성공한 등반보다 실패한 등반에서 더 크게 성장했습니다.\n10여 년에 걸쳐 3단계로 이어진 남극 대륙 단독 횡단의 여정을 함께 따라가며,\n여러분 각자에게 '내 인생의 탐험'은 무엇인지 물어보는 시간이 되었으면 합니다.\n거칠고 험한 남극의 야생에서 얻은 이야기로,\n삶의 주인공으로 살아가려는 여러분의 '한 걸음의 용기'에 응원을 보냅니다.\n사전신청안내\n- 신청기간: 2026. 11. 24.(화) ~ 12. 1.(화) 17:00  ※ 모집정원 충원 시 조기마감될 수 있음\n- 모집인원: 학부생 130명\n- 사전신청 방법: (아우누리) 학사 > 비교과통합시스템 > 비교과 참여신청 > 주관부서: 학술정보팀 설정 > 제120회 휴먼아카데미 > [참여신청] 클릭\n참여혜택\n- 학부생 H&C 마일리지 3점\n- 참여자 전원 저녁 '버거킹 와퍼' 제공\n스무 해의 이야기, 120번의 만남.\n2006년 시작된 휴먼아카데미가 제120회를 맞이합니다.\n지난 20년간의 발자취를 돌아보는 퀴즈와 다음 강연자를 추천하는 이벤트를 진행하오니, 대학 구성원 여러분의 많은 관심과 참여 바랍니다.\n■ 제120회 휴먼아카데미 이벤트 안내\n참여기간: ~ 2026. 12. 2.(수) 16:00까지\n참여방법: 이벤트 홈페이지에서 퀴즈 응답 및 차기 연사 추천\n당첨인원: 퀴즈 정답자 중 120명 추첨\n경품: 투썸플레이스 아메리카노 모바일 쿠폰\n참여링크(복사-붙여넣기!): https://humanacademy120.netlify.app/\n문의: 041-560-1387 / 학술정보팀\n첨부파일\n제120회 휴먼아카데미 포스터.png\n다운로드\n미리보기\n휴먼아카데미 20주년 기념 퀴즈_VEVENT.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37590&fn=1796084365288_%25EC%25A0%259C120%25ED%259A%258C%2B%25ED%259C%25B4%25EB%25A8%25BC%25EC%2595%2584%25EC%25B9%25B4%25EB%258D%25B0%25EB%25AF%25B8%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37590&fn=1796084385881_%25ED%259C%25B4%25EB%25A8%25BC%25EC%2595%2584%25EC%25B9%25B4%25EB%258D%25B0%25EB%25AF%25B8%2B20%25EC%25A3%25BC%25EB%2585%2584%2B%25EA%25B8%25B0%25EB%2585%2590%2B%25ED%2580%25B4%25EC%25A6%2588_VEVENT.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37590&a=fd&fs=1",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37590&a=fd&fs=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-01T17:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "제120회 휴먼아카데미 강연",
+        "date": "2026-12-02T16:00:00+09:00"
+      },
+      {
+        "label": "제120회 휴먼아카데미 이벤트 참여",
+        "date": "2026-12-02T16:00:00+09:00"
+      }
+    ],
+    "actions": [
+      "아우누리에서 비교과 참여신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 0,
+    "is_expired": true,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37589",
+    "title": "AI 활용 스마트 행정 실무 교육 안내(2026.12.9.(수) / BHC뿌링클 쿠폰 제공)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37589&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "첨부파일\nAI 라이브세미나 공지사항 포스터.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37589&fn=1796084210630_AI%2B%25EB%259D%25BC%25EC%259D%25B4%25EB%25B8%258C%25EC%2584%25B8%25EB%25AF%25B8%25EB%2582%2598%2B%25EA%25B3%25B5%25EC%25A7%2580%25EC%2582%25AC%25ED%2595%25AD%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37589&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "AI 활용 스마트 행정 실무 교육",
+        "date": "2026-12-09"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37587",
+    "title": "(끌올) [학생지원팀] 2026년도「충남형 천원의 아침밥」이용자 만족도 조사 참여 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37587&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "academic-1636",
+    "title": "2027년 2월 정규졸업 졸업(연기) 신청 및 이수구분 조정 신청 안내(`26.12.28.(월) ~ `27.01.08.(금))",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604030000&board_id=16&post_seq=1636&prefix_id=",
+    "source": "학교-학사",
+    "source_type": "학교",
+    "published_date": "2026-12-01",
+    "body": "안녕하세요. 학사팀입니다.\n2026학년도 전기(2027년 2월) 졸업심사 대상자 졸업(연기)신청 및 이수구분 조정 신청 방법을 아래와 같이 안내하오니 확인하여 신청하시기 바랍니다.\n▼▼ 필요한 정보는 Ctrl + F를 통해 키워드 검색 ▼▼\n■ 중요 안내사항 ■\n졸업대상자 중 미신청자(졸업신청 또는 졸업연기신청 둘 다 하지 않은 경우)에 대한 심사를 졸업신청으로 간주하여 심사가 진행됩니다.\n(기존 학위취득유예 및 수료연기 판정받은 이력이 있는 학생에 한하여 미신청 했을 경우에는 졸업연기됩니다.)\n■ 졸업관련 F&Q ■ https://link24.kr/8TrlzIK\n■ 학부(과) 학제상담 예약제 시범운영 안내 ■ https://link24.kr/APw6mHM\n■ 디지털배지 안내 ■ https://link24.kr/1RFSkib\n■ 졸업요건(외국어) 승인 관련 안내 ■ https://link24.kr/4FtaRkL\n■ 수시졸업 안내 ■ https://link24.kr/3YEk3ju\n■ 졸업추진 일정 안내\n추진내용\n추진일정\n비고\n①\n졸업심사대상자 예비 산정\n’25.11.30.(월)\n예비산정으로, 계절학기 최종학점 반영에 따라 변동가능\n②\n학제상담 및 이수구분조정 신청\n~ `27.01.08.(금)까지\n-학제상담 학생 신청 기간:~'27.01.04.(월) 까지\n-이수구분 조정: 학생 본인신청(~1/8) → 학부사무실 승인(~1/15) → 학사팀 확정(~1/18)\n③\n졸업(연기)신청\n`26.12.28.(월) ~ `27.01.08.(금)\n미신청자는 졸업신청으로 간주 /\n수시졸업 중단: `27. 1. 11.~`27. 2. 19(접수재개: `27. 2. 23)\n④\n다전공 및 마이크로디그리 신청/포기\n포기)`26.12.21.(월) ~ `26.12.24.(목)\n-\n신청)`27.01.04.(월) ~ `27.01.08.(금)\n⑤\n다전공, 공학인증 심사\n`27.01.11.(월) ~ `27.01.15.(금)\n⑥\n졸업심사대상자 최종 확정\n`27.01.18.(월)\n-\n⑦\n학부심사\n`27.01.18.(월) ~ `27.01.29.(금)\n-\n⑧\n심사결과 이의신청\n`27.02.01.(월) ~ `27.02.02.(화)\n접수 12:00 마감\n⑨\n졸업일\n`27.02.19.(금)\n학위수여, 학적이관\n■ 졸업(연기) 신청  안내(~ 1월 8일)  하단 첨부파일 1번 참고\nㅇ 졸업신청 및 연기신청 신청방법: (아우누리) 학사 → 졸업→ 졸업신청(통합) 및 자격취득신고→ 신청완료\nㅇ 신청대상(졸업/연기): 졸업심사대상자\n- 졸업심사대상자: 8학기 이상 이수, 평점평균 2.0 이상, 졸업이수학점(계절학기 수강 포함, 타대학 계절학기 수강 제외) 충족, 졸업작품(졸업설계 등 교과목 이수)를 모두 충족\n- 조기졸업자: 6학기 또는 7학기 이수자 중 졸업요건을 충족하고 평점평균이 4.0 이상인 자 또는 학석사연계과정 I유형에 선발된 자로 평점평균 3.0 이상인 자\nㅇ [졸업자 해당사항]  디지털배지 및 직업훈련교사 자격증 대리신청(2026년 8월 졸업부터 적용사항)\n(`26.9월 ~`27.2월) 졸업생 공학교육인증 디지털배지 및 직업훈련교사 자격증 대리신청\n[1] 직업훈련교사 자격증 대리발급\n[2] 공학교육인증 디지털 배지 → (관련문의) 교육지원센터 041-560-8643\n- 전문직 엔지니어(Professional Engineer)자격 신청 시 이익\n- 국제기술사 자격 요건 심사기준에 공학교육인증 이수 여부 필수 요구\n- 해외 대학원 진학,해외취업,이민 등 기술심사 이익\n- 국내 대기업·중견기업 공학교육인증 이수자 우대\n- 공학교육인증 이수요건(KEC2025적용)\n※ `27.2.23.~`27.2.26. 수시졸업자는 고용24에 개별 신청 필요\nㅇ 수시졸업 제한 안내\n- 졸업심사 기간 수시졸업은 2026. 1. 9.(금)까지 접수 마감 후 일시 중단됩니다.\n- 수시졸업 재개일: 2027. 2. 22.(월)\n■ 이수구분 신청 안내(~ 1월 8일)  하단 첨부파일 2번 참고  ※ 학생 본인신청(~1/8) → 학부사무실 승인(~1/29) → 학사팀 확정(~1/29)\nㅇ 이수구분 \"변경\": (아우누리) 학사→ 졸업→ 이수구분변경신청→ 변경사항 및 변경사유 입력→ 저장→ 신청완료\nㅇ 이수구분 \"확인\": (아우누리) 학사 → 학적기본→ 학적기본사항→ 성적이력→ 출력→ 이수구분내역 확인\nㅇ 다전공(부/복수/융합/연계) 이수구분: 기존 \"자유선택\"으로 이수구분했던 다전공 교과목의 이수구분을 \"다전공\"으로 이수구분\n[참고] 교양영역 인정 내역 변경\n2018학번부터 융합(자연, 자연과과학, 미래와융합, 자연과인간)영역을 자연과인간으로 통일(소급적용)\n18학년도\n21학년도\n23학년도\n공학사\n경영학사\n공학사\n경영학사\n공학사\n경영학사\n의사소통\n의사소통\n언어와사고(국어)\n언어와사고(국어)\n언어와사고(국어)\n언어와사고(국어)\n글로벌\n글로벌\n언어와사고(영어)\n언어와사고(영어)\n언어와사고(영어)\n언어와사고(영어)\n역사와철학\n역사와철학\n역사와철학\n역사와철학\n역사와철학\n역사와철학\n예술과문화\n예술과문화\n예술과문학\n예술과문학\n예술과문학\n예술과문학\n사회와심리\n사회와심리\n사회와심리\n사회와심리\n사회와심리\n사회와심리\n자연과인간\n자연과인간\n자연과인간\n자연과인간\n자연과인간\n자연과인간\n나우리인성\n나우리인성\n인성과소양\n인성과소양\n인성과소양\n인성과소양\n교양선택\n교양선택\n교양선택\n교양선택\n교양선택\n교양선택\n※ 공학사의 경우 융합, 자연, 자연과과학, 미래와융합, 자연과인간 어느 하나에 해당하는 교과목을 수강하였을 경우 자연과인간으로 인정\n※ 영역이 변경된 교과목의 경우 변경 영역으로 우선 인정하고 변경된 영역을 이미 충족한 경우 변경 전 영역으로 인정\n■ 졸업요건(외국어, 자격증) 취득신고(~ 1월 8일) ※ 졸업요건(외국어, 자격증) 제출 후 승인 문의는 학부사무실에 확인\nㅇ 졸업요건 승인절차: 학생 본인신청 → 학부사무실 승인 → 졸업요건 반영\nㅇ 졸업요건 제출방법: (아우누리) 학사 → 졸업 → 자격취득신고 → 국가기술자격증 및 외국어시험 취득내용 입력 및 증빙자료 제출\n■ 졸업신청 및 연기신청에 따른 졸업사정 결과 안내\n구분\n졸업요건\n심사결과\n비고(학적 신분사항)\n교육과정\n외국어\n자격증\n졸업\n신청\n충족\n졸업\n충족\n미충족\n수료\n-졸업요건 충족 시 수시졸업 가능\n-수강신청 불가,교내시설 사용불가\n졸업\n연기\n충족\n학위취득의 유예\n(졸업유예(재학))\n-휴학불가,수강신청은 선택(수강신청시 등록必)\n-일부 장학혜택 불가\n-16학기내 졸업신청 가능(16학기 재학 시 졸업처리)\n충족\n미충족\n수료연기\n(재학,휴학)\n- 초과학기생(수업연한초과)\n-재학:수강신청 후 학점에 따라 등록금 납부(2회로 제한)\n-휴학: 휴학신청 기간 내에 휴학신청 해야함\n-수시졸업:휴학생만 가능,재학생 불가\n미대상\n미충족\n충족/미충족\n재적\n(재학,휴학)\n-교육과정(공학150, 경영140학점)미충족\n-수업년한초과자로 수강신청 및 등록금 납부 대상\n■ 졸업판정 유의사항\nㅇ 관련문의: 학사팀 메일(haksa@학교메일)\nㅇ 졸업 심사 대상자는 반드시 졸업신청 또는 연기신청을 해야 함(미신청 학생 졸업 또는 수료 판정 주의)\nㅇ 학위취득유예자(졸업유예)는 재학생 신분으로 수강신청은 선택사항(단, 수강신청 시 수시졸업은 불가)\nㅇ 수강신청 시 등록금은 수업연한 초과자와 동일하게 적용되며 기간 내에 등록금을 납부하여야 함\nㅇ 수료연기자는 수강 의무가 있어 수강신청 해야 함(수강을 희망하지 않으면 휴학신청 권고)\n[참고] 수료연기자 필수 사항\n신청구분\n심사결과\n학생 선택\n학적\n의무사항\n주의사항\n연기신청\n수료연기\n수강신청\n재학\n수강신청(학점에 따라 등록금 납부)*\n미수강, 미복학 → 수료처리\n휴학신청\n휴학\n휴학만료시 복학/휴학연기\n* 수료연기 대상 0학점 교양교과목 운영: 0학점(등록금 0원), S/U성적부여(수강신청 방법 등 기타사항 추후 안내(`26. 8. 3.(월) 14:00예정))\n- 재학 횟수는 2회까지 허용(단, 휴학 시 횟수에 산입하지 않음), 2회 만료 시 수료 처리\n- 정규학기 1과목 이상 수강신청, 수강학점에 따라 등록금 납부(단, 재수강 최신 성적이 반영되니 유의)\n- 미수강, 미복학자는 제적이 아닌 수료 처리\n- 휴학 희망자는 별도 휴학 신청을 해야 함(신청일자에 따라 등록금 납부여부 등이 달라질 수 있으니 주의)\n■ (홍보) NCS확인강사 신청 안내   문의사항: 041-521-8000(ARS 5번) 또는 능력개발교육원 홈페이지(hrdi.koreatech.ac.kr) “묻고 답하기“ 메뉴 *로그인 필수\n▶ 졸업 후 국비지원 직업훈련 강사 활동을 희망하는 학생은 NCS 확인강사 등록이 가능합니다.\n▶ 신청 대상: 한국기술교육대학교 졸업생 및 동문\n▶ 신청 시점: 정규 졸업('26. 8. 21.) 이후 신청\n▶ 신청 사이트: 고용24 www.work24.go.kr [직업능력개발 → 훈련 기관강사 → NCS확인강사 신청]\n※ 주의사항 ※  신청 방법이 헷갈릴 수 있으니, 반드시  하단 첨부 3번 자료 참고를 확인한 후 신청해 주세요.\n1. 졸업증명서 업로드 필수\n2. 훈련교사 3급 자격 직종과 일치하는 NCS 소분류로 신청\n3. 직종이 맞지 않거나 증빙서류가 누락되면 반려될 수 있음\n첨부파일\n1. 졸업(연기) 신청 매뉴얼.pdf\n다운로드\n미리보기\n2. 교과이수구분 변경신청 승인 업무매뉴얼.pdf\n다운로드\n미리보기\n3. NCS 확인강사 신청 매뉴얼(한기대 2026).pdf\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-01T19:20:34+09:00",
+    "relevance": 0,
+    "relevance_reason": "학적 상태 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "졸업예정"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-08",
+    "other_dates": [
+      {
+        "label": "학제상담 학생 신청",
+        "date": "2027-01-04"
+      },
+      {
+        "label": "다전공 및 마이크로디그리 신청",
+        "date": "2027-01-04"
+      },
+      {
+        "label": "다전공 및 마이크로디그리 포기",
+        "date": "2026-12-24"
+      },
+      {
+        "label": "심사결과 이의신청",
+        "date": "2027-02-01"
+      },
+      {
+        "label": "졸업일",
+        "date": "2027-02-19"
+      }
+    ],
+    "actions": [
+      "아우누리에서 졸업(연기)신청 및 자격취득신고",
+      "아우누리에서 이수구분변경신청"
+    ],
+    "materials": null,
+    "category": "학사",
+    "days_left": 38,
     "is_expired": false,
     "is_urgent": false
   }
