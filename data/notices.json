@@ -17031,8 +17031,8 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37570",
@@ -17486,8 +17486,8 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37581",
@@ -19407,6 +19407,380 @@
       "nationwide": false
     },
     "api_last_modified": "2026-12-03 17:56:04",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37616",
+    "title": "[정보화운영팀] 대학 대표 홈페이지 패치 작업 안내 (2026.12.04 18:00 ~ 18:30)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37616&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "안녕하십니까?\n정보화운영팀에서 알려드립니다.\n원활한 정보서비스 이용을 위해\n대학 대표 홈페이지 패치 작업을 다음과 같이 실시할 예정입니다.\n작업 기간 중 대학 대표 홈페이지(학부과 포함) 이용 시\n간헐적으로 접속이 불안정할 수 있으니\n이용하시는데 참고하시기 바랍니다.\n- 작업 내용: 대학 대표 홈페이지 관련 패치 작업\n- 작업 일정: 2026.12.04. (금) 18:00 ~ 18:30\n해당 작업은 대학 대표 홈페이지 서비스가 원활하게 운영될 수 있도록 하기 위함이니 불편하시더라도 양해부탁드립니다.\n기타 궁금하신 사항 및 작업 일정 관련 문의는 정보화운영팀 (041-560-1396)으로 연락주시기 바랍니다.\n감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "대학 대표 홈페이지 패치 작업",
+        "date": "2026-12-04T18:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37622",
+    "title": "University of Wisconsin-Stout 2027 Winter 글로벌 리더십 프로그램 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37622&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "위스콘신대학교 한국대표에서 운영하는 「2027 Winter 글로벌 리더십 프로그램」 참가자를 모집하오니, 관심 있는 학생들의 많은 신청 바랍니다.\n□ 프로그램 개요\n기간: 2027년 동계방학 중 4주\n장소: 미국 University of Wisconsin-Stout\n내용: 영어교육, 미국 대학생활 체험, 글로벌 리더십 활동, 현지 문화체험 등\n□ 신청 마감: 2026. 12. 6.(일)\n□ 신청 방법 및 세부사항: 첨부 포스터 및 프로그램 홈페이지 참조\nhttps://www.wisconsinedu.co.kr/program/training\n□ 문의: 위스콘신대학교 한국대표 (☎ 02-548-0570)\n※ 본 프로그램은 외부기관에서 운영하는 프로그램입니다. 신청 및 프로그램 관련 문의는 위 기관으로 직접 해 주시기 바랍니다.\n붙임: 2027 Winter 미국 위스콘신대학교 글로벌 리더십 프로그램 포스터 1부\n첨부파일\n2027 Winter 미국 위스콘신대학교 글로벌 리더십 프로그램 포스터.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37622&fn=1796374768534_2027%2BWinter%2B%25EB%25AF%25B8%25EA%25B5%25AD%2B%25EC%259C%2584%25EC%258A%25A4%25EC%25BD%2598%25EC%258B%25A0%25EB%258C%2580%25ED%2595%2599%25EA%25B5%2590%2B%25EA%25B8%2580%25EB%25A1%259C%25EB%25B2%258C%2B%25EB%25A6%25AC%25EB%258D%2594%25EC%258B%25AD%2B%25ED%2594%2584%25EB%25A1%259C%25EA%25B7%25B8%25EB%259E%25A8%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37622&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-06",
+    "other_dates": [],
+    "actions": [
+      "프로그램 홈페이지에서 신청"
+    ],
+    "materials": null,
+    "category": "대외활동·공모전",
+    "days_left": 2,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37621",
+    "title": "[시설관리팀] 체육관 스쿼시장 바닥 보수공사 안내 (12. 11.(금) ~ 12. 15.(화))",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37621&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "시설관리팀에서 안내드립니다.\n체육관 스쿼시장 바닥의 노후화로 이용 시 안전사고 우려가 높아, 사용자의 안전사고 예방 및 쾌적한 체육환경 조성을 위해 체육관 스쿼시장 바닥 보수공사를 실시합니다.\n작업기간 중 스쿼시장의 이용이 제한되니, 안전사고 예방을 위해 학생 및 교직원 여러분의 협조를 부탁드립니다.\n1. 작업기간: 2026. 12. 11.(금) ~ 12. 15.(화)\n※ 현장상황에 따라 변경 가능\n2. 작업범위: 체육관 스쿼시장 바닥\n3. 작업내용: 기존 스쿼시장 바닥 철거 및 신규 바닥마루틀, 목재 플로어링 설치\n4. 협조요청사항\n- 안전사고 예방을 위해 작업구역 내 출입금지\n- 자재 운반 및 작업차량 이동 시 주변 통행 주의\n- 작업 중 발생하는 소음 및 시설 이용제한에 대한 양해와 협조 요청\n5. 문의사항: 시설관리팀(041-560-2563)\n체육관 스쿼시장 바닥 보수공사 작업 범위\n첨부파일\n이미지.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37621&fn=1796374232150_%25EC%259D%25B4%25EB%25AF%25B8%25EC%25A7%2580.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37621&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "체육관 스쿼시장 바닥 보수공사 작업기간",
+        "date": "2026-12-11"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37620",
+    "title": "[상담·진로개발센터] (전학년 대상) 온라인 진로 정보 탐색 집단상담 참여자 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37620&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "안녕하세요.\n상담·진로개발센터 입니다.\n긴 겨울방학을 알차게 보내기 위한 「온라인 진로 정보 탐색 집단상담」을 안내합니다.\n진로에 대한 고민은 있지만 산업 분야나 직업세계에 대한 정보 탐색 활동이 그저 막막하게만 느껴졌다면, 이번 기회를 활용해 시작해 보세요.\n본 프로그램을 통해 다양한 산업 분야와 직업에 대해 탐색하여 자신의 관심 분야에 맞는 진로 방향을 구체화하는 데 도움이 되고자 합니다.\n3시간 동안 온라인으로 진행되는 짧은 탐색 과정으로, 나의 관심사와 다양한 산업과 직업을 알아보며 앞으로의 진로 선택에 도움이 되는 첫걸음을 함께 시작해 보세요!\n감사합니다.\n★ 일정: 2026년 12월 22일(화) 오후 17:00~20:00 (저녁식사 미제공)\n★ 대상: 재학생 전 학년 (8~10명)\n★ 모집기간: ~ 12월 18일(금) 오후 12:00까지(선착순 모집 후 조기 마감될 수 있습니다)\n★ 진행시간: 총 3시간\n★ 진행방식: 온라인 집단상담(Zoom)\n★ 리더: 고주현(전공별 진로상담사), 김성임(전공별 진로상담사)\n★ 문의: 041-560-2643\n★ 신청사이트: https://docs.google.com/forms/d/1iNIhe77RWGtF21OAAd5u86fYNaCgHHt6IRzmvIEMubw/edit?ts=6b112562&pli=1\n첨부파일\n온라인 진로 정보 탐색 집단 포스터.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37620&fn=1796373155975_%25EC%2598%25A8%25EB%259D%25BC%25EC%259D%25B8%2B%25EC%25A7%2584%25EB%25A1%259C%2B%25EC%25A0%2595%25EB%25B3%25B4%2B%25ED%2583%2590%25EC%2583%2589%2B%25EC%25A7%2591%25EB%258B%25A8%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37620&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-18T12:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "온라인 진로 정보 탐색 집단상담",
+        "date": "2026-12-22T17:00:00+09:00"
+      }
+    ],
+    "actions": [
+      "신청사이트를 통해 온라인 신청서 제출"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": 14,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37619",
+    "title": "[대학원교학팀] 천안 최경과정 행사 지원 근장 모집합니다.",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37619&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "대학원교학팀에서 근로장학생을 모집합니다.(재학생만 가능)\n1.근로기간: 2026. 12. 10.(목)\n2.근로시간: 7시간(오후 2시 30분 ~ 22시)- (이동시간 포함/저녁 식사 시간 30분 미포함)\n3.시급: 10,320원/시간\n4.근로내용: 최고경영자과정 행사지원(음료, 석식 제공) / 행사 준비 및 종료 후 정리\n※본 행사시간: 오후 6시 30분 ~8시 00분(식 종료 후 30분이내 정리 후 개별 해산 끝)\n5.근로장소: 두정동 2캠퍼스 대강당(출발은 1캠퍼스에서 차로 함께 이동, 종료 후 개별 각자 이동)\n6.모집인원: 5명(학부 재학생)\n7.지원방법: 대학원교학팀 담당자 이메일(qkdwkqkd@학교메일)로 신청\n(※신청 양식: 제목 – 천안 최경 행사 근장신청합니다. / 내용 – 이름/성별/학과/학번/핸드폰번호)\n8.모집기간: 12월 8일 오후 3시까지(인원충원시 선착순 마감예정)\n9.선발: 개별연락\n문의 사항: 041-560-2577\n감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-08T15:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "근로기간",
+        "date": "2026-12-10"
+      }
+    ],
+    "actions": [
+      "대학원교학팀 담당자 이메일로 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 4,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37618",
+    "title": "[앵커공유대학] 2026 ROS2 자율주행 모빌리티 전문인력 양성과정 신청/한기대 재학생 참여 가능!(신청 기간: 12.8(화...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37618&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "[앵커공유대학] 2026 ROS2 자율주행 모빌리티 전문인력 양성과정 신청/한기대 재학생 참여 가능!(신청 기간: 12.8(화) 10시부터!)\n* 신청기간: 26.12.08(화) 10:00 ~ 12.16(수) 16:00까지 *\n신청기간 확인 후 신청 바랍니다.\n신청기간 외 접수된 신청 건은 인정되지 않으니 유의하시기 바랍니다.\n선정된 분들에게 개별 문자 발송예정입니다.\n공석이 발생하는 경우, 예비 순서에 맞춰서 연락드립니다.\n안녕하세요.\n앵커사업단입니다.\n2026년 ROS2 자율주행 모빌리티 전문인력 양성과정 모집을 아래와 같이 진행합니다.\n[교육 안내]\n□ 과정명: 2026 ROS2 자율주행 모빌리티 전문인력 양성과정\n□ 일정: 27. 1. 18(월) ~ 1.22(금) / 총 5일, 09:00 ~ 18:00\n□ 장소: 한국기술교육대학교 1캠퍼스 다담미래학습관 (천안)\n□ 대상: 앵커사업 참여학생 누구나(선착순 20명 모집)\n□ 교육내용\n- ROS2 기초 및 메카넘 로봇 제어 교육\n- Isaac Sim 디지털 트윈과 Isaac Lab 정책 학습\n- 자율주행과 Sim-to-Real\n- 자율 배송 챌린지 개최\n※개인 노트북 필참!\n- 링크: https://forms.gle/1L9keY7enwpzqGDu9\n[문의] 앵커사업단(구 RISE사업단) (041-580-485구)\n※ 선착순 모집 마감(모집인원 초과시 조기 마감)\n※ 사전 신청자 대상 식사 및 다과 제공 예정\n※ 신청 후 불참할 경우, 추후 앵커사업단 프로그램 참여시 불이익이 있을 수 있습니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-16T16:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "2026 ROS2 자율주행 모빌리티 전문인력 양성과정",
+        "date": "2027-01-18"
+      }
+    ],
+    "actions": [
+      "구글폼을 통해 신청서 제출"
+    ],
+    "materials": [
+      "개인 노트북"
+    ],
+    "category": "교내활동",
+    "days_left": 12,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37617",
+    "title": "[앵커공유대학] 동계 ROSMan 활용 피지컬 AI 실전 교육 모집!/한기대 재학생 참여 가능!(신청 기간: 12.8(화) 1...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37617&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "[앵커공유대학] 동계 ROSMan 활용 피지컬 AI 실전 교육 모집!/한기대 재학생 참여 가능!(신청 기간: 12.8(화) 10시부터!)\n* 신청기간: 26.12.08(화) 10:00 ~ 12.16(수) 16:00까지 *\n신청기간 확인 후 신청 바랍니다.\n신청기간 외 접수된 신청 건은 인정되지 않으니 유의하시기 바랍니다.\n선정된 분들에게 개별 문자 발송예정입니다.\n공석이 발생하는 경우, 예비 순서에 맞춰서 연락드립니다.\n안녕하세요.\n앵커사업단입니다.\n2026년 동계 ROSMan 활용 피지컬 AI 실전 교육 모집을 아래와 같이 진행합니다.\n[교육 안내]\n□ 일시: 2027.1.5(화) ~ 1.15(금) 9:00 ~ 18:00 / 총 9일\n□ 모집인원: 앵커사업 참여학생 누구나(선착순 20명 모집)\n□ 장소: 한국기술교육대학교 제1캠퍼스 다담미래학습관\n□ 교육내용\n- 피지컬 AI 및 휴머노이드 로봇 관련 기초·심화 교육\n- NVIDIA Omniverse 기반 로봇 시뮬레이션 실습\n- ROSMan 장비를 활용한 실습 및 결과 검증\n- 교육생 수준을 고려한 단계별 실습과 문제해결 프로젝트 운영\n- 문제해결형 경진대회(Physical AI 챌린지) 개최\n※개인 노트북 필참!\n[교육 신청]\n- 링크: https://forms.gle/r7DN4zydDM8V9aAS7\n[문의] 앵커사업단(구 RISE사업단) (041-580-485구)\n※ 선착순 모집 마감(모집인원 초과시 조기 마감)\n※ 사전 신청자 대상 식사 및 다과 제공 예정\n※ 신청 후 불참할 경우, 추후 앵커사업단 프로그램 참여시 불이익이 있을 수 있습니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-16T16:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "신청 시작",
+        "date": "2026-12-08T10:00:00+09:00"
+      },
+      {
+        "label": "교육 일시",
+        "date": "2027-01-05"
+      }
+    ],
+    "actions": [
+      "구글폼 링크를 통해 신청서 제출"
+    ],
+    "materials": [
+      "개인 노트북"
+    ],
+    "category": "교내활동",
+    "days_left": 12,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37615",
+    "title": "[공지]디자인공학과 26학년도 2학기 과제전 일정",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37615&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "2026학년도 2학기 디자인공학과 과제전을 공학2관에서 진행합니다.\n한 학기동안 갈고닦은 학생들의 작품 전시회 일정을 알려드립니다.\n많은 참관 부탁드립니다.\n첨부파일\n과제전일전 2026-12-04 092727.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37615&fn=1796346145973_%25EA%25B3%25BC%25EC%25A0%259C%25EC%25A0%2584%25EC%259D%25BC%25EC%25A0%2584%2B2026-12-04%2B092727.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37615&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 0,
+    "relevance_reason": "학과 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "디자인공학과"
+      ],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37614",
+    "title": "[시설관리팀] 공학1관 보일러 수리에 따른 온수 공급 일시 중단 안내[12:00 ~ 15:00 (3시간)]",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37614&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-04",
+    "body": "시설관리팀에서 알려드립니다.\n공학1관의 보일러 수리 작업으로 인하여 아래와 같이 온수 공급이 일시 중단되오니 이용에 양해 부탁드립니다.\n- 중단 일시: 2026. 12. 4.(금) 12:00 ~ 15:00 (3시간)\n- 중단 사유: 보일러 수리 및 수배관 교체 작업\n- 유의 사항: 수리 완료 후 일시적으로 녹물이 발생할 수 있으니, 맑은 물이 나올 때까지 충분히 흘려보낸 후 사용해 주시기 바랍니다.\n기타 문의사항은 시설관리팀(☎ 041-560-2567)으로 연락해 주시기 바랍니다. 감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-04T19:52:33+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "공학1관 온수 공급 중단",
+        "date": "2026-12-04T12:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
     "days_left": null,
     "is_expired": false,
     "is_urgent": false
