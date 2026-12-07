@@ -49,7 +49,7 @@
       "포트폴리오 자료(맞춤형 동영상 편집교육 지원자 한정)"
     ],
     "category": "교내활동",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -89,7 +89,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -24,
+    "days_left": -25,
     "is_expired": true,
     "is_urgent": false
   },
@@ -246,7 +246,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -399,7 +399,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -662,7 +662,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -25,
+    "days_left": -26,
     "is_expired": true,
     "is_urgent": false
   },
@@ -713,7 +713,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -19,
+    "days_left": -20,
     "is_expired": true,
     "is_urgent": false
   },
@@ -770,7 +770,7 @@
       "작품 시안"
     ],
     "category": "대외활동·공모전",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -816,7 +816,7 @@
     ],
     "materials": [],
     "category": "취업·인턴",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -862,7 +862,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -904,7 +904,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -987,7 +987,7 @@
       "팀원 전체 확인서"
     ],
     "category": "장학",
-    "days_left": -24,
+    "days_left": -25,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1035,7 +1035,7 @@
       "신청 사유에 따른 증빙자료"
     ],
     "category": "장학",
-    "days_left": -24,
+    "days_left": -25,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1085,7 +1085,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -25,
+    "days_left": -26,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1126,7 +1126,7 @@
       "외국인등록증 또는 귀화자의 기본증명서(상세) 또는 제적등본"
     ],
     "category": "장학",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1170,7 +1170,7 @@
       "사회봉사활동 증빙자료(1365, VMS 발급 실적인증서, 교내사회봉사활동 확인서 등)"
     ],
     "category": "장학",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1320,7 +1320,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1404,7 +1404,7 @@
       "외국어 성적 증명서"
     ],
     "category": "장학",
-    "days_left": -150,
+    "days_left": -151,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1582,7 +1582,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1639,7 +1639,7 @@
       "국민기초생활수급자 및 차상위계층 확인 서류"
     ],
     "category": "장학",
-    "days_left": -24,
+    "days_left": -25,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1709,7 +1709,7 @@
       "2026년 1학기 대학교 성적증명서 1부"
     ],
     "category": "장학",
-    "days_left": -38,
+    "days_left": -39,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1755,7 +1755,7 @@
       "직전 학기 성적증명서"
     ],
     "category": "장학",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1795,7 +1795,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -39,
+    "days_left": -40,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1865,7 +1865,7 @@
       "우대사항 증빙서류"
     ],
     "category": "장학",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1972,7 +1972,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -26,
+    "days_left": -27,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2377,7 +2377,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -672,
+    "days_left": -673,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2454,7 +2454,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2496,7 +2496,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -35,
+    "days_left": -36,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2542,7 +2542,7 @@
       "신청서"
     ],
     "category": "학사",
-    "days_left": -38,
+    "days_left": -39,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2587,7 +2587,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -35,
+    "days_left": -36,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2629,7 +2629,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -49,
+    "days_left": -50,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2672,7 +2672,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -49,
+    "days_left": -50,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2727,7 +2727,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -75,
+    "days_left": -76,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2768,7 +2768,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -84,
+    "days_left": -85,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3042,7 +3042,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3089,7 +3089,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3206,7 +3206,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3336,7 +3336,7 @@
       "입소 신청서"
     ],
     "category": null,
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3391,7 +3391,7 @@
       "작품 시안"
     ],
     "category": "교내활동",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3518,7 +3518,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3570,7 +3570,7 @@
       "안전관리실습 신청서"
     ],
     "category": "학사",
-    "days_left": -11,
+    "days_left": -12,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3618,7 +3618,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3670,7 +3670,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3848,7 +3848,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4379,7 +4379,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -4448,7 +4448,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4511,7 +4511,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4570,7 +4570,7 @@
       "신청서"
     ],
     "category": "교내활동",
-    "days_left": -38,
+    "days_left": -39,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4590,7 +4590,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -4747,7 +4747,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -82,
+    "days_left": -83,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4848,7 +4848,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -87,
+    "days_left": -88,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -4921,7 +4921,7 @@
       "지도교수 변경신청서"
     ],
     "category": "학사",
-    "days_left": -95,
+    "days_left": -96,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4973,7 +4973,7 @@
       "재학증명서"
     ],
     "category": "교내활동",
-    "days_left": -95,
+    "days_left": -96,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5070,7 +5070,7 @@
     ],
     "materials": [],
     "category": "장학",
-    "days_left": -106,
+    "days_left": -107,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5093,7 +5093,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -59,
+    "days_left": -60,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -5309,7 +5309,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5401,7 +5401,7 @@
       "사람인 온라인 이력서"
     ],
     "category": "취업·인턴",
-    "days_left": -137,
+    "days_left": -138,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5440,7 +5440,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -213,
+    "days_left": -214,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5488,7 +5488,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -229,
+    "days_left": -230,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5539,7 +5539,7 @@
       "어학성적, 자격증"
     ],
     "category": "취업·인턴",
-    "days_left": -245,
+    "days_left": -246,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5577,7 +5577,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -316,
+    "days_left": -317,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5626,7 +5626,7 @@
       "리포지토리"
     ],
     "category": "취업·인턴",
-    "days_left": -371,
+    "days_left": -372,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5714,7 +5714,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -449,
+    "days_left": -450,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5783,7 +5783,7 @@
       "경력증명서"
     ],
     "category": "취업·인턴",
-    "days_left": -584,
+    "days_left": -585,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5822,7 +5822,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -584,
+    "days_left": -585,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5888,7 +5888,7 @@
       "참가지원서 및 일체서류"
     ],
     "category": "취업·인턴",
-    "days_left": -595,
+    "days_left": -596,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5925,7 +5925,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -609,
+    "days_left": -610,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5964,7 +5964,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -892,
+    "days_left": -893,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6121,7 +6121,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -1002,
+    "days_left": -1003,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6166,7 +6166,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -1012,
+    "days_left": -1013,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6331,7 +6331,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6415,7 +6415,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6501,7 +6501,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -14,
+    "days_left": -15,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6547,7 +6547,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6624,7 +6624,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -164,
+    "days_left": -165,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6681,7 +6681,7 @@
       "자 (CAD-3D 응시자)"
     ],
     "category": "학사",
-    "days_left": -152,
+    "days_left": -153,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6734,7 +6734,7 @@
       "추천자 명단(붙임2)"
     ],
     "category": "학사",
-    "days_left": -229,
+    "days_left": -230,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6830,7 +6830,7 @@
       "건설엔지니어 장학금 자기소개서 1부"
     ],
     "category": "장학",
-    "days_left": -241,
+    "days_left": -242,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6869,7 +6869,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -326,
+    "days_left": -327,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6970,7 +6970,7 @@
       "증빙 자료"
     ],
     "category": "학사",
-    "days_left": -334,
+    "days_left": -335,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7012,7 +7012,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -356,
+    "days_left": -357,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7067,7 +7067,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -353,
+    "days_left": -354,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7122,7 +7122,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -353,
+    "days_left": -354,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7173,7 +7173,7 @@
       "어학성적증명서"
     ],
     "category": "취업·인턴",
-    "days_left": -381,
+    "days_left": -382,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7221,7 +7221,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -381,
+    "days_left": -382,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7265,7 +7265,7 @@
       "공학설계 소요재료 신청서"
     ],
     "category": "학사",
-    "days_left": -388,
+    "days_left": -389,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7351,7 +7351,7 @@
     "actions": null,
     "materials": null,
     "category": "학사",
-    "days_left": -514,
+    "days_left": -515,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7404,7 +7404,7 @@
       "증빙자료 (전국 규모 이상의 국내ㆍ외 수상 해당자)"
     ],
     "category": "학사",
-    "days_left": -514,
+    "days_left": -515,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7446,7 +7446,7 @@
       "개인정보활용동의서"
     ],
     "category": "학사",
-    "days_left": -605,
+    "days_left": -606,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7485,7 +7485,7 @@
       "졸업설계소요재료 엑셀파일"
     ],
     "category": "학사",
-    "days_left": -591,
+    "days_left": -592,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7541,7 +7541,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -652,
+    "days_left": -653,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7745,7 +7745,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -828,
+    "days_left": -829,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7768,7 +7768,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -862,
+    "days_left": -863,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -7832,7 +7832,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -887,
+    "days_left": -888,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -7916,7 +7916,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1086,
+    "days_left": -1087,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -7970,7 +7970,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1076,
+    "days_left": -1077,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8007,7 +8007,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1041,
+    "days_left": -1042,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8103,7 +8103,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1481,
+    "days_left": -1482,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8399,7 +8399,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1771,
+    "days_left": -1772,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8539,7 +8539,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -8746,7 +8746,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -8798,7 +8798,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -19,
+    "days_left": -20,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9006,7 +9006,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": 10,
+    "days_left": 9,
     "is_expired": false,
     "is_urgent": false
   },
@@ -9135,7 +9135,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9172,7 +9172,7 @@
       "의견서"
     ],
     "category": "학사",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9223,7 +9223,7 @@
       "사회봉사활동 등 (선택)"
     ],
     "category": "장학",
-    "days_left": -14,
+    "days_left": -15,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9327,7 +9327,7 @@
       "사진 파일(JPG, JPEG, PNG)"
     ],
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9377,7 +9377,7 @@
       "본인이 이수한 과목을 확인 할 수 있는 자료"
     ],
     "category": "취업·인턴",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9457,7 +9457,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9633,7 +9633,7 @@
     ],
     "materials": null,
     "category": "생활관",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9653,7 +9653,7 @@
     "collected_at": "2026-11-18T12:16:11+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -9819,7 +9819,7 @@
       "온라인평생교육원 근로장학생 지원서"
     ],
     "category": "장학",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9859,7 +9859,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9949,7 +9949,7 @@
       "포트폴리오 자료(맞춤형 동영상 편집교육 지원자에 한함)"
     ],
     "category": "교내활동",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9989,7 +9989,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10160,7 +10160,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10200,7 +10200,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10240,7 +10240,7 @@
       "학점교류 추천서식(배재대학교 양식)"
     ],
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10280,7 +10280,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10320,7 +10320,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10363,7 +10363,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10469,7 +10469,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -14,
+    "days_left": -15,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10492,7 +10492,7 @@
     "collected_at": "2026-11-21T02:28:10+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -10551,7 +10551,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10606,7 +10606,7 @@
       "사진 파일(JPG, JPEG, PNG)"
     ],
     "category": "대외활동·공모전",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10669,7 +10669,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 11:13:45",
-    "days_left": -6,
+    "days_left": -7,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10732,7 +10732,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 16:25:59",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -10795,7 +10795,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 11:18:39",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -10847,7 +10847,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-12 17:19:20",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -11241,7 +11241,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:46:21",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -11527,7 +11527,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-27 13:27:59",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -11706,7 +11706,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-26 13:15:40",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -12174,7 +12174,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-27 10:24:31",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -12235,7 +12235,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:32:55",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -12625,7 +12625,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-26 13:19:24",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -12746,7 +12746,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 10:00:25",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -12809,7 +12809,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:59:25",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13102,7 +13102,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 19:36:32",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13223,7 +13223,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-27 10:03:04",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13286,7 +13286,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 19:35:06",
-    "days_left": 83,
+    "days_left": 82,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13349,7 +13349,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 19:35:20",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13412,7 +13412,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:50:43",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13475,7 +13475,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:36:43",
-    "days_left": 83,
+    "days_left": 82,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13596,7 +13596,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:34:23",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13717,7 +13717,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:34:01",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13838,7 +13838,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:33:29",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13901,7 +13901,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-08 19:07:44",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14021,7 +14021,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-28 13:50:53",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14084,7 +14084,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-07 09:35:29",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14434,7 +14434,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-07 09:26:29",
-    "days_left": 83,
+    "days_left": 82,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14723,7 +14723,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:44:43",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14818,7 +14818,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 17:54:21",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14868,7 +14868,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-04 17:20:26",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -14918,7 +14918,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 17:19:06",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14968,7 +14968,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-16 17:56:45",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15018,7 +15018,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-16 17:51:18",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15068,7 +15068,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 16:47:34",
-    "days_left": 24,
+    "days_left": 23,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15117,8 +15117,8 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 0,
-    "is_expired": false,
+    "days_left": -1,
+    "is_expired": true,
     "is_urgent": false
   },
   {
@@ -15172,7 +15172,7 @@
       "참가신청서"
     ],
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15323,7 +15323,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15366,7 +15366,7 @@
     ],
     "materials": null,
     "category": "생활관",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15415,7 +15415,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15621,7 +15621,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15674,7 +15674,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15717,7 +15717,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 31,
+    "days_left": 30,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15848,7 +15848,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 31,
+    "days_left": 30,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15984,7 +15984,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -6,
+    "days_left": -7,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16034,7 +16034,7 @@
       "참가신청서"
     ],
     "category": "교내활동",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -16122,7 +16122,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16142,7 +16142,7 @@
     "collected_at": "2026-11-25T04:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -6,
+    "days_left": -7,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -16260,7 +16260,7 @@
       "한부모가정 증명서 또는 가족관계 증명서"
     ],
     "category": "장학",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16342,7 +16342,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16387,7 +16387,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16436,7 +16436,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16539,7 +16539,7 @@
       "포트폴리오 자료(동영상 편집교육 지원자에 한함)"
     ],
     "category": "교내활동",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16583,7 +16583,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16650,7 +16650,7 @@
     "collected_at": "2026-11-26T12:52:34+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -16736,7 +16736,7 @@
       "관련 자격증 사본 등(선택)"
     ],
     "category": "교내활동",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16858,7 +16858,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17030,7 +17030,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17079,7 +17079,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17121,7 +17121,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17170,7 +17170,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17265,7 +17265,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17316,7 +17316,7 @@
       "시간표"
     ],
     "category": "장학",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17485,7 +17485,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17592,7 +17592,7 @@
     "collected_at": "2026-11-30T12:03:31+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": 11,
+    "days_left": 10,
     "is_expired": false,
     "is_urgent": false,
     "target": {
@@ -17936,7 +17936,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17997,7 +17997,7 @@
     "collected_at": "2026-12-01T19:20:34+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -18078,7 +18078,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18133,7 +18133,7 @@
       "참가신청서"
     ],
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18226,7 +18226,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -6,
+    "days_left": -7,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18290,7 +18290,7 @@
     "collected_at": "2026-12-01T19:20:34+09:00",
     "relevance": 1,
     "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -18371,7 +18371,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": 32,
+    "days_left": 31,
     "is_expired": false,
     "is_urgent": false
   },
@@ -18417,7 +18417,7 @@
       "근로장학생 지원서"
     ],
     "category": "취업·인턴",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -18497,7 +18497,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 9,
+    "days_left": 8,
     "is_expired": false,
     "is_urgent": false
   },
@@ -18588,7 +18588,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 11,
+    "days_left": 10,
     "is_expired": false,
     "is_urgent": false
   },
@@ -18695,9 +18695,9 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 4,
+    "days_left": 3,
     "is_expired": false,
-    "is_urgent": false
+    "is_urgent": true
   },
   {
     "id": "general-37598",
@@ -18749,7 +18749,7 @@
       "재학증명서"
     ],
     "category": "장학",
-    "days_left": 9,
+    "days_left": 8,
     "is_expired": false,
     "is_urgent": false
   },
@@ -18796,7 +18796,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -18855,7 +18855,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -18900,7 +18900,7 @@
     ],
     "materials": [],
     "category": "취업·인턴",
-    "days_left": 3,
+    "days_left": 2,
     "is_expired": false,
     "is_urgent": true
   },
@@ -18951,7 +18951,7 @@
       "참가신청서"
     ],
     "category": "대외활동·공모전",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -19009,7 +19009,7 @@
     "collected_at": "2026-12-04T06:18:52+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
-    "days_left": 3,
+    "days_left": 2,
     "is_expired": false,
     "is_urgent": true,
     "target": {
@@ -19105,7 +19105,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19127,7 +19127,7 @@
     "collected_at": "2026-12-04T06:18:52+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -19192,9 +19192,9 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": 4,
+    "days_left": 3,
     "is_expired": false,
-    "is_urgent": false
+    "is_urgent": true
   },
   {
     "id": "scholarship-2425",
@@ -19240,7 +19240,7 @@
       "사유별 제출서류"
     ],
     "category": "장학",
-    "days_left": 6,
+    "days_left": 5,
     "is_expired": false,
     "is_urgent": true
   },
@@ -19321,7 +19321,7 @@
       "성적증명서"
     ],
     "category": "취업·인턴",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -19362,7 +19362,7 @@
       "성적증명서"
     ],
     "category": "취업·인턴",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -19483,7 +19483,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19569,7 +19569,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 11,
+    "days_left": 10,
     "is_expired": false,
     "is_urgent": false
   },
@@ -19613,7 +19613,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 1,
+    "days_left": 0,
     "is_expired": false,
     "is_urgent": true
   },
@@ -19657,7 +19657,7 @@
       "개인 노트북"
     ],
     "category": "교내활동",
-    "days_left": 9,
+    "days_left": 8,
     "is_expired": false,
     "is_urgent": false
   },
@@ -19705,7 +19705,7 @@
       "개인 노트북"
     ],
     "category": "교내활동",
-    "days_left": 9,
+    "days_left": 8,
     "is_expired": false,
     "is_urgent": false
   },
@@ -19838,7 +19838,7 @@
       "관련 자격증 사본 등"
     ],
     "category": "장학",
-    "days_left": 9,
+    "days_left": 8,
     "is_expired": false,
     "is_urgent": false
   },
@@ -19929,7 +19929,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 11,
+    "days_left": 10,
     "is_expired": false,
     "is_urgent": false
   },
@@ -20094,7 +20094,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 3,
+    "days_left": 2,
     "is_expired": false,
     "is_urgent": true
   },
@@ -20169,9 +20169,9 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": 4,
+    "days_left": 3,
     "is_expired": false,
-    "is_urgent": false
+    "is_urgent": true
   },
   {
     "id": "general-37632",
@@ -20207,9 +20207,9 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 4,
+    "days_left": 3,
     "is_expired": false,
-    "is_urgent": false
+    "is_urgent": true
   },
   {
     "id": "scholarship-2427",
@@ -20257,7 +20257,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 6,
+    "days_left": 5,
     "is_expired": false,
     "is_urgent": false
   },
@@ -20315,7 +20315,354 @@
       "재학증명서"
     ],
     "category": "장학",
-    "days_left": 9,
+    "days_left": 8,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37642",
+    "title": "사무실 정리 근로장학생 모집 (12.09.(수) 10:00 ~ 16:00)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37642&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "다음과 같이 근로장학생을 모집하오니 많은 신청 바랍니다.\n1. 지원자격: 학기근장, 국가근장을 수행하지 않는 학부 재학생\n2. 모집내용\n가. 근무시간: 2026.12.09.(수) 10:00 ~ 16:00\n나. 근무내용: 사무실 정리\n다. 지원방법\n1) 아래 메일로 소속(학부), 학번, 이름, 연락처 송부\n2) 메일 제목에 반드시 '사무실정리'이라고 명시\n3) younshchum@대학메일\n4) 선발안내: 2026.12.08.(화) 오전까지 개별 안내 예정 (문자 및 신청메일의 답장 송부 예정)\n감사합니다.\n문의: 입학팀 (041-640-1011)",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "근무시간",
+        "date": "2026-12-09"
+      },
+      {
+        "label": "선발안내",
+        "date": "2026-12-08"
+      }
+    ],
+    "actions": [
+      "메일로 소속, 학번, 이름, 연락처 송부",
+      "메일 제목에 '사무실정리' 명시"
+    ],
+    "materials": null,
+    "category": "장학",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37641",
+    "title": "[개도국기술이전연구소]��특강�� 인간과 지능형로봇의 공존을 위한 공정성 설계",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37641&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "안녕하세요! 한국기술교육대학교 개도국기술이전연구소입니다.\nAI 기술이 빠르게 발전하고 있는 요즘, 인간과 지능형 로봇이 함께하는 사회에서 공정성은 어떻게 설계되어야 할까요?\nAI 시대의 기술과 공정성에 관심 있는 한기대 학생들을 위해 특별강연을 준비했습니다!\n이번 특강에서는 AI 시대의 공정성이 갖는 의미와 인간과 지능형 로봇의 공존을 위한 다양한 고민을 함께 나누고자 합니다.\n1. 강연 주제: 인간과 지능형로봇의 공존을 위한 공정성 설계\n2. 강연자: 송영호 교수 (캐나다 University of Windsor 경영대학)\n3. 일시: 2026년 12월 22일(화) 14:00~16:00\n4. 장소: 담헌실학관 203호\n5. 강의 시간: 2시간\n모집 안내\n모집 대상: AI 시대의 기술과 공정성에 관심 있는 한기대 학생 누구나!\n모집 인원: 선착순 40명\n신청 기간: 12월 7일(월) ~ 12월 18일(금)\n신청 방법: 포스터 내 QR 코드를 통해 구글 설문지 작성 ��\n(https://forms.gle/aPRgg2CHS2vFhCom6)\n✨ AI 시대의 기술과 공정성에 관심 있는 학생이라면 누구나 환영합니다! ✨\n여러분의 많은 관심과 참여 부탁드립니다.��\n� 문의: 개도국기술이전연구소 (041-560-1078) �\n첨부파일\n(포스터)인간과 지능형로봇의 공존을 위한 공정성 설계.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37641&fn=1796633462824_%2528%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0%2529%25EC%259D%25B8%25EA%25B0%2584%25EA%25B3%25BC%2B%25EC%25A7%2580%25EB%258A%25A5%25ED%2598%2595%25EB%25A1%259C%25EB%25B4%2587%25EC%259D%2598%2B%25EA%25B3%25B5%25EC%25A1%25B4%25EC%259D%2584%2B%25EC%259C%2584%25ED%2595%259C%2B%25EA%25B3%25B5%25EC%25A0%2595%25EC%2584%25B1%2B%25EC%2584%25A4%25EA%25B3%2584.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37641&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-18",
+    "other_dates": [
+      {
+        "label": "특강 일시",
+        "date": "2026-12-22"
+      }
+    ],
+    "actions": [
+      "포스터 내 QR 코드를 통해 구글 설문지 작성"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 10,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37640",
+    "title": "[대학원교학팀] 대학원의 밤 행사 행사 지원 근장학생 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37640&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "대학원교학팀에서 근로장학생을 모집합니다.(재학생만 가능)\n1.근로기간: 2026. 12. 16.(수)\n2.근로시간: 4시간(오후 3시 ~ 20시)- (저녁 식사 시간 1시간 미포함)\n3.시급: 10,320원/시간\n4.근로내용: 최고경영자과정 행사지원(음료, 석식 뷔페 제공) / 행사 준비 및 종료 후 정리\n※본 행사시간: 오후 5시 00분 ~ 18시 30분(식 종료 후 30분이내 정리 후 저녁식사 후 퇴근)\n5.근로장소: 1캠퍼스 학생통합지원센터 S107호, 3층 세미나실\n6.모집인원: 5명(학부 재학생)\n7.지원방법: 대학원교학팀 담당자 이메일(jrabbit87@학교메일)로 신청\n(※신청 양식: 제목 – 대학원의 밤 행사 근장 신청합니다. / 내용 – 이름/성별/학과/학번/핸드폰 번호)\n8.모집기간: 12월 14일 오후 3시까지(인원충원시 선착순 마감예정)\n9.선발: 개별연락\n문의 사항: 041-560-1001\n감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-14T15:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "근로기간",
+        "date": "2026-12-16"
+      }
+    ],
+    "actions": [
+      "대학원교학팀 담당자 이메일로 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 6,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37638",
+    "title": "물품포장 근로장학생 모집 (12.10.(목) 10:00 ~ 16:00)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37638&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37637",
+    "title": "[시설관리팀]운동장 본부석 교체 완료 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37637&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "시설관리팀에서 안내드립니다.\n운동장 본부석 이용자의 안전 및 쾌적한 이용 환경을 위하여 진행된\n운동장 본부석 교체 작업이 완료되었음을 안내드립니다.\n작업 기간 동안 협조해 주신 대학 구성원 여러분께 감사드립니다.\n첨부파일\n운동장 본부석 교체 완료.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37637&fn=1796627211062_%25EC%259A%25B4%25EB%258F%2599%25EC%259E%25A5%2B%25EB%25B3%25B8%25EB%25B6%2580%25EC%2584%259D%2B%25EA%25B5%2590%25EC%25B2%25B4%2B%25EC%2599%2584%25EB%25A3%258C.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37637&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37636",
+    "title": "(끌올)[앵커공유대학] 2026 ROS2 자율주행 모빌리티 전문인력 양성과정 신청/한기대 재학생 참여 가능!(신청 기간: 12...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37636&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "(끌올)[앵커공유대학] 2026 ROS2 자율주행 모빌리티 전문인력 양성과정 신청/한기대 재학생 참여 가능!(신청 기간: 12.8(화) 10시부터!)\n* 신청기간: 26.12.08(화) 10:00 ~ 12.16(수) 16:00까지 *\n신청기간 확인 후 신청 바랍니다.\n신청기간 외 접수된 신청 건은 인정되지 않으니 유의하시기 바랍니다.\n선정된 분들에게 개별 문자 발송예정입니다.\n공석이 발생하는 경우, 예비 순서에 맞춰서 연락드립니다.\n안녕하세요.\n앵커사업단입니다.\n2026년 ROS2 자율주행 모빌리티 전문인력 양성과정 모집을 아래와 같이 진행합니다.\n[교육 안내]\n□ 과정명: 2026 ROS2 자율주행 모빌리티 전문인력 양성과정\n□ 일정: 27. 1. 18(월) ~ 1.22(금) / 총 5일, 09:00 ~ 18:00\n□ 장소: 한국기술교육대학교 1캠퍼스 다담미래학습관 (천안)\n□ 대상: 앵커사업 참여학생 누구나(선착순 20명 모집)\n□ 교육내용\n- ROS2 기초 및 메카넘 로봇 제어 교육\n- Isaac Sim 디지털 트윈과 Isaac Lab 정책 학습\n- 자율주행과 Sim-to-Real\n- 자율 배송 챌린지 개최\n※개인 노트북 필참!\n- 링크: https://forms.gle/1L9keY7enwpzqGDu9\n[문의] 앵커사업단(구 RISE사업단) (041-580-485구)\n※ 선착순 모집 마감(모집인원 초과시 조기 마감)\n※ 사전 신청자 대상 식사 및 다과 제공 예정\n※ 신청 후 불참할 경우, 추후 앵커사업단 프로그램 참여시 불이익이 있을 수 있습니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 1,
+    "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-16T16:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "교육 일정",
+        "date": "2027-01-18"
+      }
+    ],
+    "actions": [
+      "구글폼을 통해 신청서 제출"
+    ],
+    "materials": [
+      "개인 노트북"
+    ],
+    "category": "대외활동·공모전",
+    "days_left": 8,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37635",
+    "title": "(끌올)[앵커공유대학] 동계 ROSMan 활용 피지컬 AI 실전 교육 모집!/한기대 재학생 참여 가능!(신청 기간: 12.8(...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37635&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37634",
+    "title": "AI 활용 스마트 행정 실무 교육 안내(2026.12.9.(수) / BHC뿌링클 쿠폰 제공)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37634&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "[온라인 교육 안내] 생성형 AI 활용 스마트 행정 실무 라이브 세미나 참여 안내\n생성형 AI를 활용하여 업무 효율을 높이고, 나만의 AI 업무 비서를 만들어 볼 수 있는 실시간 온라인 교육을 운영하오니 관심 있는 재학생 및 교직원 여러분의 많은 참여 바랍니다.\n생성형 AI를 활용한 문서 작성부터 엑셀 자동화까지, 업무에 바로 적용할 수 있는 실무 노하우를 배울 수 있는 기회이니 많은 관심과 참여 바랍니다.\n1. 교육 개요\n교육명: AI 활용 스마트 행정 실무\n교육일시: 2026. 12. 9.(수) 19:00 ~ 21:00\n교육방법: 실시간 온라인 교육(ZOOM)\n모집대상: 한기대 재학생 및 교직원\n모집인원: 선착순 300명\n2. 주요 교육 내용\nCLASS 1. 문서 데이터 업무를 AI 참모에게 맡기기\n생성형 AI를 활용한 문서 및 데이터 업무 처리\nCLASS 2. 반복업무를 대신하는 나만의 비서 만들기\nAI를 활용한 반복업무 자동화 및 업무 효율화\n3. 참여 혜택\n강의를 1시간 이상 수강하고 설문조사를 완료한 참여자 중 25명을 추첨하여 BHC 뿌링클 콤보 쿠폰 증정!\n4. 신청 및 참여 방법\n첨부 포스터의 강의실 접속 QR코드를 통해 참여\n선착순 300명 모집으로 조기 마감될 수 있습니다.\n5. 문의\n이메일: e-koreatech@학교메일\n전화: 041-560-4460\n첨부파일\nAI 활용 스마트 행정 실무 교육 포스터.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37634&fn=1796626163171_AI%2B%25ED%2599%259C%25EC%259A%25A9%2B%25EC%258A%25A4%25EB%25A7%2588%25ED%258A%25B8%2B%25ED%2596%2589%25EC%25A0%2595%2B%25EC%258B%25A4%25EB%25AC%25B4%2B%25EA%25B5%2590%25EC%259C%25A1%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37634&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생",
+        "대학원생",
+        "교직원"
+      ],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "AI 활용 스마트 행정 실무 교육",
+        "date": "2026-12-09T19:00:00+09:00"
+      }
+    ],
+    "actions": [
+      "포스터의 강의실 접속 QR코드를 통해 참여"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37633",
+    "title": "[혁신] Physical AI시대를 위한 산업용로봇 어플리케이션 이해 및 활용과정 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37633&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-07",
+    "body": "안녕하세요. 대학혁신사업단입니다.\n2026학년도 신기술 교육 강화 캠프에서 재학생들의 Physical AI를 이해하고 VLM을 활용하야 로봇이 작업환경을 스스로 판단하는 파이프라인을 구현할수 있는 창의융합형 현장실무 인재를 양성하기 위해 아래와 같이 모집합니다.\n[신청안내]\n1. 참여대상: 학부(과) 재학생 및 대학원생\n2. 신청기간: ~ 2026. 12. 28.(월) 17시까지\n3. 신청방법: 구글 폼 신청 https://forms.gle/eAZgUgnoJTgaBvvr7\n4. 선발기준: 선착순 20명 선정 ＊ 기숙사 제공\n[교육안내]\n1. 프로그램: 2026학년도 제13차 신기술 교육 강화 캠프 프로그램\n2. 주제: Physical AI 시대를 위한 산업용 로봇 어플리케이션 이해 및 활용\n3. 교육기간: 2027. 1. 11.(월) ~ 14.(목), 4일간 09:00 ~ 18:00(점심시간 1H)\n4. 교육방법: 대면교육(장소 추후 안내)\n5. 커리큘럼\n일 시\n강의 내용\n1. 11.(월)\n09:00~18:00\n• Physical AI 시대와 LLM 기초\n- Physical AI 개론\n- LLM 동작 원리와 API 기초\n- Function Calling 개념 이해\n• PyBullet 로봇 시뮬레이션과 제어 API 설계\n- PyBullet 환경 구축\n- 로봇 구조와 제어 기초\n- LLM을 위한 고수준 로봇API 설계\n1. 12.(화)\n• LLM Function Calling으로 로봇 제어하기\n- Tool Use 파이프라인 연결\n- 자연어 로봇 제어 실습\n- 대화형 제어와 상태 추적\n- 시각 입력 해석, 이미지 생성 모델 배포와 프롬프트 작성\n• VLM으로 로봇에게 눈을 달아주기\n- 시뮬레이션 카메라와 이미지 처리\n- VLM 기반 장면 이해\n- VLM + Tool Use 통합 파이프라인\n1. 13.(수)\n• ReAct 에이전트로 로봇 자율화하기\n- 에이전트 패러다임 이해\n- 자율 에이전트 구현\n- 고급 에이전트 전략\n• Code as Policies -LLM이 로봇 코드를 쓴다\n- Code as Policies 패러다임\n- 안전한 코드 실행 환경\n- 자기반성(Self-Reflection)과 반복 개선\n1. 14.(목)\n• 안전한 로봇 시스템과 사용자인터페이스\n- LLM 로봇 시스템의 안전 설계\n- Streamlit 웹 인터페이스 구축\n- Sim-to-Real 전이 개념\n• 종합 프로젝트: 자연어로 조종하는 자율로봇\n- 프로젝트 설계\n- 시스템 통합 개발\n[기타안내]\n- 상기 일정은 참여 학생 수에 따라 변동 및 취소될 수 있음\n- 프로그램 종료 후 만족도 조사 필수 제출\n- 참여 우수자 선발하여 배달의 민족 기프티콘 제공\n- 국외전시회 탐방 프로그램 선발 시 우대\n- 사전 연락 없이 무단 취소하는 학생은 이후 대학혁신사업단 프로그램 참여에 제한이 있을 수 있음\n- 문의: 대학혁신사업단 담당자 041-640-8602(hjm3185@학교메일)",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=34463&fn=1751415398490_%25EC%2582%25AC%25EC%2597%2585%25EB%258B%25A8_%25EA%25B3%25B5%25EC%25A7%2580%25EC%2582%25AC%25ED%2595%25AD.png"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T07:23:21+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-28T17:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "교육기간",
+        "date": "2027-01-11"
+      }
+    ],
+    "actions": [
+      "구글 폼 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 20,
     "is_expired": false,
     "is_urgent": false
   }
