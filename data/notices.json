@@ -19614,8 +19614,8 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37618",
@@ -19797,7 +19797,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
@@ -19857,7 +19857,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -19905,7 +19905,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
@@ -19945,7 +19945,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
@@ -19983,7 +19983,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(대상 집단)만 일치",
@@ -20028,7 +20028,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -20068,7 +20068,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
@@ -20112,7 +20112,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -20150,7 +20150,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T11:58:44+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -20188,7 +20188,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T14:29:13+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
@@ -20225,7 +20225,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T14:29:13+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
@@ -20280,7 +20280,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-07T14:29:13+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
@@ -20462,18 +20462,47 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-07",
-    "body": null,
+    "body": "다음과 같이 근로장학생을 모집하오니 많은 신청 바랍니다.\n1. 지원자격: 학기근장, 국가근장을 수행하지 않는 학부 재학생\n2. 모집내용\n가. 근무시간: 2026.12.10.(목) 10:00 ~ 16:00\n나. 근무내용: 사무실 물품포장\n다. 지원방법\n1) 아래 메일로 소속(학부), 학번, 이름, 연락처 송부\n2) 메일 제목에 반드시 '물품포장'이라고 명시\n3) younshchum@대학메일\n4) 선발안내: 2026.12.08.(화)까지 개별 안내 예정 (문자 및 신청메일의 답장 송부 예정)\n감사합니다.\n문의: 입학팀 (041-640-1011)",
     "images": [],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-08T07:23:21+09:00",
-    "relevance": null,
-    "relevance_reason": null,
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
     "days_left": null,
-    "is_expired": null,
-    "is_urgent": false
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "근무시간",
+        "date": "2026-12-10"
+      },
+      {
+        "label": "선발안내",
+        "date": "2026-12-08"
+      }
+    ],
+    "actions": [
+      "소속(학부), 학번, 이름, 연락처를 메일로 송부",
+      "메일 제목에 반드시 '물품포장' 명시"
+    ],
+    "materials": null,
+    "category": "취업·인턴"
   },
   {
     "id": "general-37637",
@@ -20663,6 +20692,536 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 20,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37654",
+    "title": "[시설관리팀] 대학본부, 인문경영관, 국제관, 대강당 정전작업 알림(12.20.(일))",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37654&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "안녕하세요.\n시설관리팀에서 알려드립니다.\n대학본부 증축, 환경개선 및 주차장 건립 전기공사 진행에 있어, 전력설비 안전진단시스템 구축 작업에 따른\n정전작업 일정을 아래와 같이  알려드리오니 많은 양해 부탁드립니다.\n1. 정전일시: 2026. 12. 20.(일) 09:00 ~ 13:00(4시간 소요)\n2. 정전범위:  대학본부, 인문경영관, 국제관, 대강당\n3. 협조사항\n가. 건축물 별 작업기간(정전시간)동안 출입통제 예정\n나. 정전 구역 승강기 탑승 금지(정전시간 전, 후)\n문의시항: 041-560-2566",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "정전작업",
+        "date": "2026-12-20T09:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37647",
+    "title": "[미래교육지원팀] 2026학년도 2학기 다담미래학습관 만족도 조사 실시(~12. 18.(금) 까지)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37647&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "안녕하십니까. 미래교육지원팀입니다.\n2026학년도 2학기 다담미래학습관 이용 만족도 조사를 진행합니다.\n여러분의 소중한 의견이 다담미래학습관 운영 개선에 활용될 수 있도록 많은 참여 부탁드립니다.\n- 참여 대상: 대학 구성원 전체\n- 조사 대상 공간: 다담미래학습관 B1층~4층 개방형 공간 및 실습실, 강의실\n- 조사 기간: 2026년 12월 7일(월) ~ 2026년 12월 18일(금) [12일]\n- 소요 시간: 10분 내외\n- 만족도 조사 링크: https://forms.gle/oYkzb2rhF27f1br68\n- 참여 혜택: 만족도 조사 참여자 중 추첨하여 20명에게  대즐 쿠폰(3,000원)을 드립니다.(중복제외)\n※ 다담미래학습관 층별 이용에 대한 의견을 작성해주시면 기프티콘 증정에 참고하고 있으니 많은 관심 부탁드립니다.\n-  관련 문의: 미래교육지원팀 O41-58O-47O5\n첨부파일\n다담미래학습관 만족도 조사_2026-2학기.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37647&fn=1796692051246_%25EB%258B%25A4%25EB%258B%25B4%25EB%25AF%25B8%25EB%259E%2598%25ED%2595%2599%25EC%258A%25B5%25EA%25B4%2580%2B%25EB%25A7%258C%25EC%25A1%25B1%25EB%258F%2584%2B%25EC%25A1%25B0%25EC%2582%25AC_2026-2%25ED%2595%2599%25EA%25B8%25B0.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37647&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-18",
+    "other_dates": [
+      {
+        "label": "조사 기간",
+        "date": "2026-12-07"
+      }
+    ],
+    "actions": [
+      "만족도 조사 링크 접속 후 설문 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 10,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37653",
+    "title": "2027년도 온라인평생교육원 이러닝 콘텐츠 내용전문가 모집(12.14~12.31)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37653&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37652",
+    "title": "[설문] 우리 대학 '피지컬 AI' 교육, 여러분의 생각이 필요합니다! (10분 내외 소요, 기프티콘 증정)(~12/28)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37652&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "안녕하세요.\n'피지컬 AI(Physical AI)에 대한 인식 및 교육요구 분석' 연구를 위한 설문조사에 여러분의 소중한 의견을 구하고자 합니다.\n로봇, 자율주행, 스마트팩토리 등 최근 산업 현장의 핵심으로 떠오른 '피지컬 AI(Physical AI)', 우리 대학 학생들은 어떻게 생각하고 있을까요?\n여러분이 남겨주신 의견은 연구 자료로 활용될 뿐만 아니라, 내년도 우리 대학 피지컬 AI 학부 교육과정과 실무 특강·프로그램 등을 기획하는 기초자료로 반영될 예정입니다.\n내가 듣고 싶은 수업을 직접 제안한다는 생각으로 편하게 응답해 주세요!\n바쁘시겠지만 우리 대학의 미래 교육 방향을 함께 만들어간다는 마음으로 적극적인 참여를 부탁드립니다.\n권상혁 드림 (미래기술교육센터 연구교수)\n□ 설문대상: 한국기술교육대학교 학부생 (기계·메카·전전통·컴퓨터·미래융합학부 등 관련 전공)\n□ 설문기간: 2026년 12월 8일(화) ~ 12월 28일(월)\n□ 소요시간: 약 10분 내외\n□ 참여혜택: 설문대상이 되는 선착순 성실응답자 300명 이상에게 5,000원 상당 이상 모바일 기프티콘 증정\n(입력하신 휴대폰 번호로 27년 1월경 일괄 발송 예정)\n□ 설문링크: https://forms.gle/ocFiseuFpqtBoNqL8\n※ 설문 참여자의 개인정보 및 응답 내용은 통계법 및 연구윤리 규정에 따라 철저히 비밀이 보장되며, 순수 연구 및 대학 교육과정 개선 목적으로만 활용됩니다.\n첨부파일\n학부생 설문 공고_해상도 등 조정(최종).png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37652&fn=1796706113094_%25ED%2595%2599%25EB%25B6%2580%25EC%2583%259D%2B%25EC%2584%25A4%25EB%25AC%25B8%2B%25EA%25B3%25B5%25EA%25B3%25A0_%25ED%2595%25B4%25EC%2583%2581%25EB%258F%2584%2B%25EB%2593%25B1%2B%25EC%25A1%25B0%25EC%25A0%2595%2528%25EC%25B5%259C%25EC%25A2%2585%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37652&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 3,
+    "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "기계공학부",
+        "메카트로닉스공학부",
+        "전기·전자·통신공학부",
+        "컴퓨터공학부",
+        "미래융합학부"
+      ],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-28",
+    "other_dates": [],
+    "actions": [
+      "설문 링크를 통해 설문조사 응답 제출"
+    ],
+    "materials": [],
+    "category": null,
+    "days_left": 20,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37651",
+    "title": "[앵커사업단] 충남형 계약학과 2026년 반도체·디스플레이공학과 2차 교재 개발 공고",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37651&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "한국기술교육대학교 앵커사업단에서 2026년 반도체·디스플레이공학과 2차 교재 개발에 관련하여 아래와 같이 전문가를 공고합니다.\n 과제명: 2026년 반도체·디스플레이공학과 2차 교재 개발 공고문\n 개발분야: 총 7개 교과목\n 과업기간: 2026.12. ~ 2027.2.\n 주요내용 및 일정: 붙임 참조\n 참여자격: 해당 교과목 분야에 대한 전문지식과 현장 실무 경험을 보유한 자\n 접수방법: 이메일 제출(붙임 참조)\n첨부파일\n2026년 반도체·디스플레이공학과 2차 교재 개발 공고문.hwp\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 0,
+    "relevance_reason": "학과 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "반도체·디스플레이공학과"
+      ],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": [
+      "이메일 제출"
+    ],
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37650",
+    "title": "[첨단분야혁신융합대학사업단] 전력반도체 전문가 특강 모집 안내(12월18일 / 점심 제공)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37650&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "안녕하세요. 한국기술교육대학교 첨단분야 혁신융합대학사업단입니다.\n12월 18일(금), 전력반도체 분야 전문가 특강을 진행합니다.\n반도체에 관심이 있고, 앞으로 어떤 기술을 공부하거나 어떤 직무를 알아볼지 고민하는 학생들을 모집합니다.\n- 일 시:　12월 18일(금) 12:00~16:00 (점심 도시락 및 다과 제공)\n- 장 소:　1캠퍼스 공학3관 323호 (장소 변경 시, 추후 안내)\n- 대 상:　한국기술교육대학교 재학생 50명 내외\n- 신 청:　https://forms.gle/q41UbyYwj8QSCFDB7\n[참여 전문가]\n- 한국핵융합에너지연구원 플라즈마기술연구소 최용섭 소장\n- 한국핵융합에너지연구원 송인호 박사\n- 포항산업과학연구원 김종호 박사\n- 한국생산기술연구원 김동진 선임연구원\n전기차와 AI 데이터센터가 전기를 효율적으로 쓰는 데 전력반도체가 중요한 역할을 합니다.\n국내에서도 정부가 차세대 전력반도체인 SiC(실리콘카바이드)의 기술 개발과 전문인력 양성을 추진하고 있습니다.\n이번 특강에서 관련 분야 전문가들의 이야기를 직접 들어보시기 바랍니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "전력반도체 전문가 특강",
+        "date": "2026-12-18"
+      }
+    ],
+    "actions": [
+      "구글폼을 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37648",
+    "title": "2026학년도 동계학기 입학팀 사무실에서 근무할 국가근로장학생을 추가 모집합니다.",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37648&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37646",
+    "title": "[끌올][취창업지원팀] 지역인재 7급 채용대비⭐ PSAT 모의고사 신청안내 ⭐(26.12.19.)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37646&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "공기업/공공기관 필기시험 및  지역인재 7급 필기시험에 대비할 수 있도록 실제 시험과 같은 형식의 PSAT 모의고사를 교내에서 실시하오니,\n희망하는 학생은 기한 내 신청해 주시기 바랍니다.\nㅇ 일시: 26.12.19.(토) 9:30~17:00 (09:30까지 입실)\nㅇ 장소: 학생통합지원센터 3층 세미나실\nㅇ 프로그램: 법률저널 PSAT 전국 모의고사(1회)\nㅇ 모집인원: 00명\nㅇ 신청방법: 아우누리-학생종합경력개발-교육/행사 - 취창업프로그램 - 지역인재 7급 대비 PSAT 모의고사\n(중식 준비를 위해 신청 후 참석이 어려운 경우 반드시 사전에 연락해 주시기 바랍니다..)\nㅇ 신청기간: 26.12.16.(수) 13:00까지\nㅇ 세부내용\n구분\n시간\n시험과목\n수험생 입실 및 교육\n09:30~10:00\n30분\n09:30까지 시험실 입실\n1교시 시험\n10:00~10:25\n25분\n헌법\n10:25~11:55\n90분\n언어논리영역\n중식·입실\n11:55~13:30\n95분\n13:20까지 시험실 입실\n2교시 시험\n13:30~15:00\n90분\n자료해석영역\n휴식·입실\n15:00~15:30\n30분\n15:20까지 시험실 입실\n3교시 시험\n15:30~17:00\n90분\n상황판단영역\nㅇ 기타사항:\n- 참여자 중식(도시락 등) 제공\n- 2~4차 시험은 1,2월 중 예정되어 있음\n※ 본 모의고사 성적은 지역인재 7급 학교 추천 심사에 반영되지 않습니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-16T13:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "PSAT 모의고사",
+        "date": "2026-12-19"
+      }
+    ],
+    "actions": [
+      "아우누리-학생종합경력개발-교육/행사 - 취창업프로그램 - 지역인재 7급 대비 PSAT 모의고사에서 신청"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": 8,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37645",
+    "title": "[끌올] [취창업지원팀] 취업특강 ❤️밤 8시, 넷플릭스 대신 현직자 켠다❤️ ✅8대 유망산업 현직자 실무 토크콘서트✅",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37645&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "겨울방학 저녁 8시, 집에서 편하게 만나는 유망산업 현직자 라이브!\n전력·원전·방산·스마트제품·이차전지·로봇·제조공급망·AI 인프라 등 8대 성장산업의 채용 트렌드와 직무 이해를 돕기 위해 「유망산업 실무토크콘서트」를 운영합니다.\n현직자의 생생한 프로젝트 사례와 직무 미션, 실시간 질의응답을 통해 다가오는 채용 시즌의 준비 방향을 구체화해 보세요\n▶ 교육일시: 2026. 12. 21.(월) ~ 2027. 1. 7.(목), 총 8회 (매회 20:00~22:00)\n▶ 진행방식: 비대면 실시간 온라인 교육(ZOOM 웨비나)\n▶ 주요내용: 산업 브리핑, 실무케이스, 스터디, 직무미션, 실시간 Q&A\n▶ 모집대상: 전체 학년 학생(재학생, 휴학생, 졸업생)\n▶ 모집인원: 회차 별 50명 내외\n▶ 신청기간: 2026. 12. 2.(수) ~ 〔마감일〕\n▶ 신청방법: 아우누리 – 학생종합경력개발 – 교육/행사 – 취창업프로그램 – 희망 프로그램/각 회차별 신청\n▶ 혜택: 이수 시 회차별 K-CDP 5점 부여\n▶ 교육일정\n회차\n유망산업\n직무\n일시\n1\n전력인프라\n전력기기 설계\n2026. 12. 21.(월) 20:00~22:00\n2\n원자력·SMR\n원전·SMR 설계\n2026. 12. 22.(화) 20:00~22:00\n3\n방산\n방산 체계 개발\n2026. 12. 28.(월) 20:00~22:00\n4\n스마트제품\n제품·UX 디자인\n2026. 12. 29.(화) 20:00~22:00\n5\n이차전지\n배터리 셀 공정개발\n2027. 1. 4.(월) 20:00~22:00\n6\n로봇\n로봇 제어 개발\n2027. 1. 5.(화) 20:00~22:00\n7\n제조공급망\nSCM·구매\n2027. 1. 6.(수) 20:00~22:00\n8\nAI 인프라\nAI·클라우드 인프라\n2027. 1. 7.(목) 20:00~22:00",
+    "images": [
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/etc_09.gif?v=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학",
+        "휴학",
+        "졸업"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "1회 전력인프라 교육",
+        "date": "2026-12-21"
+      },
+      {
+        "label": "2회 원자력·SMR 교육",
+        "date": "2026-12-22"
+      },
+      {
+        "label": "3회 방산 교육",
+        "date": "2026-12-28"
+      },
+      {
+        "label": "4회 스마트제품 교육",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "5회 이차전지 교육",
+        "date": "2027-01-04"
+      }
+    ],
+    "actions": [
+      "아우누리에서 희망 프로그램/각 회차별 신청"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37644",
+    "title": "한국기술교육대학교 제2캠퍼스 HRD교육팀 근로장학생 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37644&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "한국기술교육대학교 제2캠퍼스 HRD교육팀 자격파트에서 근로장학생을 모집합니다.\n1. 근로 시간 / 요일: 09:00 ~ 18:00 / 월~금\n2. 최저 시급\n3. 근로 내용: 연수 운영 준비, 교육생 선발 보조 및 행정 보조 업무\n4. 근로 장소: 2캠퍼스 연수사업본부 (충남 천안시 서북구 과수원길 18, 한국기술교육대학교 능력개발교육원)\n5. 지원 자격: 휴학생, 초과학기생, 재수생 가능\n6. 우대 조건:  연속근무 및 장기근무 우대,\n7. 신청 방법: nyyou5500@학교메일로 신청서 제출\n8. 선발 방법: 신청자 중 적임자 개별 안내(미선발자 별도 안내 없음)\n9. 2캠퍼스 생활관 이용 가능\n10. 선발 될 경우 즉시 업무에 투입\n궁금하신 사항이 있는 경우 041-521-8085로 연락 주세요\n첨부파일\n2026년 능력개발교육원 근로장학생 신청서_성명.hwp\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 0,
+    "relevance_reason": "학적 상태 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "휴학",
+        "졸업예정"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": [
+      "nyyou5500@학교메일로 신청서 제출"
+    ],
+    "materials": [
+      "근로장학생 신청서"
+    ],
+    "category": "취업·인턴",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37643",
+    "title": "*끌올* [생협] 2026.하반기 고객만족도 설문조사 안내(~12. 11.(금) 까지)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37643&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "** 설문참여방법: 아래의 주소를 복사하여 주소창에 붙여넣기 해주세요~!!\n** 설문참여주소: https://naver.me/GbytchqD\n첨부파일\n(공지) 2026.하반기 고객만족도 설문조사.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37643&fn=1796687423797_%2528%25EA%25B3%25B5%25EC%25A7%2580%2529%2B2026.%25ED%2595%2598%25EB%25B0%2598%25EA%25B8%25B0%2B%25EA%25B3%25A0%25EA%25B0%259D%25EB%25A7%258C%25EC%25A1%25B1%25EB%258F%2584%2B%25EC%2584%25A4%25EB%25AC%25B8%25EC%25A1%25B0%25EC%2582%25AC.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37643&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-11",
+    "other_dates": [],
+    "actions": [
+      "설문참여주소에 접속하여 설문조사 참여"
+    ],
+    "materials": null,
+    "category": null,
+    "days_left": 3,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "academic-1642",
+    "title": "2027학년도 1학기 휴학 및 복학 신청 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604030000&board_id=16&post_seq=1642&prefix_id=",
+    "source": "학교-학사",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "첨부파일\n27-1 휴복학 공지.png\n다운로드\n미리보기\n27-1 휴복학 공지 (2).png\n다운로드\n미리보기\n27-1 휴복학 공지 (3).png\n다운로드\n미리보기\n27-1 휴복학 공지 (4).png\n다운로드\n미리보기\n27-1 휴복학 공지 (5).png\n다운로드\n미리보기\n27-1 휴복학 공지 (6).png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&a=id&p=1642&fn=1796712782871_27-1%2B%25ED%259C%25B4%25EB%25B3%25B5%25ED%2595%2599%2B%25EA%25B3%25B5%25EC%25A7%2580.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&a=id&p=1642&fn=1796712782873_27-1%2B%25ED%259C%25B4%25EB%25B3%25B5%25ED%2595%2599%2B%25EA%25B3%25B5%25EC%25A7%2580%2B%25282%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&a=id&p=1642&fn=1796712782875_27-1%2B%25ED%259C%25B4%25EB%25B3%25B5%25ED%2595%2599%2B%25EA%25B3%25B5%25EC%25A7%2580%2B%25283%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&a=id&p=1642&fn=1796712782876_27-1%2B%25ED%259C%25B4%25EB%25B3%25B5%25ED%2595%2599%2B%25EA%25B3%25B5%25EC%25A7%2580%2B%25284%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&a=id&p=1642&fn=1796712782878_27-1%2B%25ED%259C%25B4%25EB%25B3%25B5%25ED%2595%2599%2B%25EA%25B3%25B5%25EC%25A7%2580%2B%25285%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&a=id&p=1642&fn=1796712782879_27-1%2B%25ED%259C%25B4%25EB%25B3%25B5%25ED%2595%2599%2B%25EA%25B3%25B5%25EC%25A7%2580%2B%25286%2529.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&p=1642&a=fd&fs=1",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&p=1642&a=fd&fs=2",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&p=1642&a=fd&fs=3",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&p=1642&a=fd&fs=4",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&p=1642&a=fd&fs=5",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=16&p=1642&a=fd&fs=6"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 1,
+    "relevance_reason": "대상 정보가 불명확함",
+    "target": {
+      "scope": "unknown",
+      "departments": null,
+      "years": null,
+      "enrollment_statuses": null,
+      "groups": null,
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": "학사",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "cse-general-57126",
+    "title": "2026 하반기 자체 자격증 취득평가(자체실기평가) 시험일정 공지",
+    "url": "https://www.koreatech.ac.kr/board.es?mid=b10601000000&bid=0105&act=view&list_no=57126&tag=&nPage=1",
+    "source": "컴퓨터공학부-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-08",
+    "body": "자체 자격증 취득평가(자체실기평가) 시험 일정을 공지 하오니 첨부 [별지서식-1]의 신청서 및 제출서류(실기평가 유형별 제출서류는 하단의 안내 참고)를\n2026. 12. 29.(화) (※기한 엄수) 까지 학부사무실 혹은 이메일(cseoffice@학교메일)로 제출하여 주시기 바랍니다.\n◯ 자격기준: 졸업요건 중 국가(기술)자격증 취득을 하지 못한 졸업예정자 중 취업확정(예정)자 또는 대학원 입학예정자\n◯ 시험날짜: 2027. 1. 9.(토) ※ 학부사정에 의해 변동될 수 있음\n1) 필기시험: 09:30 ~ 12:00\n2) 실기시험: 13:00 ~ 16:00\n※ 시험 내용 및 수준은 정보처리기사의 필기 및 실기시험에 준함\n◯ 장소: 추후 공지 예정\n◯ 제출서류\n1) 공통 필수\n- 국가기술자격증 필기 합격 확인서 사본 1부(실기시험 응시자에 한함)\n※ 정보처리기사 실기 유예기간을 적용하여 자체실기평가일 기준 2년 이내 필기 합격자만 가능\n※ 내년부터는 국가기술자격증 필기 합격 확인서 필수 제출로 변경될 수도 있음(실기시험만 실시)\n- TOEIC / OPIC / SPEKING / HSK 등 영어시험 확인서 사본 1부\n※ 졸업요건 중 외국어자격을 충족하지 못한 학생에 한하여 제출하며, 아우누리-[졸업]-[자격취득신고] 업로드 必\n- 취업확정(예정)자: 재직증명서, 건강보험득실확인서 각 1부\n※ 취업예정으로 재직증명서와 건강보험득실확인서 제출이 불가능할 경우 취업 확정 증빙이 가능한 서류 일체\n- 대학원 입학예정자: 대학원 합격증 1부\n2) 자체 자격증 취득평가 유형별 서류\n- 전공 관련 전국 규모 이상의 국내외 대회 입상: 대회 입상을 증빙할 수 있는 서류 일체\n- 컴퓨터공학부 교과과정위원회에서 인정하는 산업기사 수준의 민간자격 취득: 취득한 민간 자격증 사본 1부\n- (신설) 정보통신기획평가원 소프트웨어역량검정(TOPCIT) 시험에서 400점 이상 점수를 취득한 경우 증빙 서류\n◯ 기타 참고사항\n1) 시험 장소 및 합격 여부 통지는 아우누리 기본사항에 등록된 휴대폰번호로 안내하며, 번호 변경 등의 사유로 연락받을 휴대폰번호를 수정하길 원할 경우 신청서를 제출할 이메일로 함께 송부해주시기 바랍니다.\n2) 궁금하신 사항이 있으시면 학부사무실로 연락하여주시기 바랍니다.(041-560-1461)\n붙임: 공고문 1부. 끝.\n첨부파일\n2026학년도+하반기+자체+자격증+취득평가(자체실기평가)+공고문(261208).hwpx\n(49.77KB / 다운로드 2회 / 미리보기:1)\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-08T16:23:58+09:00",
+    "relevance": 0,
+    "relevance_reason": "학적 상태 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "컴퓨터공학부"
+      ],
+      "years": [],
+      "enrollment_statuses": [
+        "졸업예정"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-29",
+    "other_dates": [
+      {
+        "label": "필기시험",
+        "date": "2027-01-09T09:30:00+09:00"
+      },
+      {
+        "label": "실기시험",
+        "date": "2027-01-09T13:00:00+09:00"
+      }
+    ],
+    "actions": [
+      "신청서 및 제출서류를 학부사무실 혹은 이메일로 제출"
+    ],
+    "materials": [
+      "국가기술자격증 필기 합격 확인서 사본 1부",
+      "TOEIC / OPIC / SPEKING / HSK 등 영어시험 확인서 사본 1부",
+      "재직증명서, 건강보험득실확인서 각 1부 또는 취업 확정 증빙 서류",
+      "대학원 합격증 1부",
+      "대회 입상을 증빙할 수 있는 서류 일체",
+      "민간 자격증 사본 1부",
+      "TOPCIT 시험 400점 이상 취득 증빙 서류"
+    ],
+    "category": "학사",
+    "days_left": 21,
     "is_expired": false,
     "is_urgent": false
   }
