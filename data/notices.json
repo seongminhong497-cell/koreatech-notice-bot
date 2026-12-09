@@ -20707,7 +20707,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -20748,7 +20748,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
@@ -20791,7 +20791,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -20832,7 +20832,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
@@ -20875,7 +20875,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
@@ -20912,7 +20912,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
@@ -20954,7 +20954,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
@@ -20998,7 +20998,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -21040,7 +21040,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
@@ -21100,7 +21100,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 0,
     "relevance_reason": "학적 상태 조건 불일치",
@@ -21143,7 +21143,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -21191,7 +21191,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "대상 정보가 불명확함",
@@ -21224,7 +21224,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 0,
     "relevance_reason": "학적 상태 조건 불일치",
@@ -21672,18 +21672,57 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-08",
-    "body": null,
-    "images": [],
+    "body": "\"인턴 구하기 하늘의 별 따기… 직무경험 어디서 쌓지?\"\n채용 시장에서 가장 중요하게 보는 스펙 1위 '직무경험',\n이번 동계방학 5주 동안 현직자 멘토와 함께 실무 과제를 수행하며 내 손으로 직접 채워보세요!\n무엇을 하나요?\n단순특강이 아닌 \"진짜 일 경험\" 현직자 멘토가 출제하는 실제 현업 과제 4회 수행+ 실시간 1:1 피드백 (100% 온라인)\n무엇이 남나요?\n포트폴리오 결과물 + 수료증 + K-CDP 5점 + 교육비 전액 무료\n어떤 직무가 있나요?\n반도체/생산·제조/R&D/IT·SW/사무행정/마케팅 등 20개 이상 분야 자율 선택!\n1. 교육일정: 5주 과정 (1~5주: 3회 온라인세션+4회 과제)\n- 2026.12.16.(수) ~ 2027. 2. 7.(일) 중 5주로, 기한내 반드시 수료 필수\n2. 모집기간: ~ 2026.12.14(월) 17:00\n3. 모집인원: 총 50명 (재학생 우선선발) ※ 50명 이상 신청시 조기 마감 예정\n4. 모집방법: 온라인 신청서 접수 → 심사 후 최종 선발\n5. 선발결과: 2026.12.15(화) 발표 예정 (개별 연락)\n- 선발대상자는 12.15(화) 사전 OT를 진행합니다(녹화본 제공)\n6. 신청방법: 아우누리-학생종합경력개발-교육/행사-취창업프로그램-[2026 코멘토 온라인 직무부트캠프 1차 선발] 신청\n※ 참가신청서 및 개인정보수집·이용 동의서 첨부 필수, 서류 미첨부 시 선발제외 (첨부파일 확인)\n7. 교육방법: 온라인 교육(실시간 교육 포함)\n8. 교육내용: 현직자와의 현업 과제 수행 + 1:多 멘토링(캠프당 최대 8명)\n9. 진행순서: 신청 및 선발 → 수강 이용권 지급 → 코멘토 플랫폼에서 희망 캠프 신청 → 5주간 수강 및 과제 제출 → 수료증 발급\n10. 홈페이지: https://comento.kr/edu\n- 코멘토 홈페이지에서 2027년 2월 7일까지 수료 가능한 캠프 중 본인이 수강 희망하는 캠프가 있는지 확인 후 신청(자율일정은 참여 불가)\n11. 문의사항: 취창업지원팀 041-560-2604\n※ 참가신청 후 선정되었으나, 캠프를 수료하지 못한 경우에는 추후 취창업 프로그램 참여에 제한이 있을 수 있습니다.\n※ 더 많은 학생들에게 혜택을 주기 위하여 2026학년도 내에 1번만 선발 가능합니다.\n첨부파일\n2026 코멘토 온라인 직무부트캠프 참가신청서.hwp\n다운로드\n미리보기\n꾸미기_2026 코멘토 온라인 직무부트캠프 1차 신청 포스터.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37657&fn=1796724095933_%25EA%25BE%25B8%25EB%25AF%25B8%25EA%25B8%25B0_2026%2B%25EC%25BD%2594%25EB%25A9%2598%25ED%2586%25A0%2B%25EC%2598%25A8%25EB%259D%25BC%25EC%259D%25B8%2B%25EC%25A7%2581%25EB%25AC%25B4%25EB%25B6%2580%25ED%258A%25B8%25EC%25BA%25A0%25ED%2594%2584%2B1%25EC%25B0%25A8%2B%25EC%258B%25A0%25EC%25B2%25AD%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37657&a=fd&fs=2",
+      "https://www.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_11.gif?v=2",
+      "https://www.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_12.gif?v=2",
+      "https://www.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_14.gif?v=2"
+    ],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-09T15:18:57+09:00",
-    "relevance": null,
-    "relevance_reason": null,
-    "days_left": null,
-    "is_expired": null,
-    "is_urgent": false
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "days_left": 5,
+    "is_expired": false,
+    "is_urgent": true,
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-14T17:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "선발결과 발표",
+        "date": "2026-12-15"
+      },
+      {
+        "label": "사전 OT",
+        "date": "2026-12-15"
+      },
+      {
+        "label": "교육기간",
+        "date": "2026-12-16"
+      }
+    ],
+    "actions": [
+      "아우누리에서 프로그램 신청",
+      "참가신청서 및 개인정보수집·이용 동의서 첨부",
+      "코멘토 플랫폼에서 희망 캠프 신청"
+    ],
+    "materials": [
+      "참가신청서",
+      "개인정보수집·이용 동의서"
+    ],
+    "category": "취업·인턴"
   },
   {
     "id": "academic-1644",
@@ -21737,5 +21776,122 @@
     "days_left": 12,
     "is_expired": false,
     "is_urgent": false
+  },
+  {
+    "id": "general-37667",
+    "title": "LG유플러스 기지국 1개체 교체작업 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37667&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-09",
+    "body": "안녕하세요. 총무팀에서 안내드립니다.\n교내 통신시설 정비를 위해 아래와 같이 LG유플러스 기지국 1개체 교체작업을 진행할 예정이오니,\n작업시간 중 복지관 인근 통행 및 시설 이용에 다소 불편이 있더라도 구성원 여러분의 양해와 협조를 부탁드립니다.\n○ 작업일시: 2026. 12. 10.(목) 09:00 ~ 12:00\n○ 작업장소: 제1캠퍼스 복지관 옥상 및 인근\n○ 작업내용: LG유플러스 기지국 1개체 교체\n○ 작업인원: 총 6명\n작업자 3명, 작업지휘자 1명, 유도원 1명, 신호수 1명\n※ 작업 중 장비 및 작업차량 이동 등으로 복지관 인근 통행에 일부 불편이 발생할 수 있으니, 안전을 위해 현장 유도원의 안내에 협조하여 주시기 바랍니다.\n구성원 여러분의 양해와 협조에 감사드립니다.\n첨부파일\n20261209_172147.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37667&fn=1796804522533_20261209_172147.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37667&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-09T17:49:14+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "LG유플러스 기지국 1개체 교체작업",
+        "date": "2026-12-10T09:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37666",
+    "title": "[AI컴퓨팅센터] 작업 완료로 인한 GPU클러스터(Backend AI 서비스) 제공 재개 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37666&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-09",
+    "body": "작업이 마무리되어, GPU클러스터(Backend AI 서비스) 제공이 재개됨을 안내드립니다.\n감사합니다.\n문의처\nT) 041-580-4754",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-09T17:49:14+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37665",
+    "title": "[첨단분야혁신융합대학사업단] 첨단분야혁신융합대학사업 참여학생 수기 공모전 안내 (~12/13 오후 1시)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37665&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-09",
+    "body": "안녕하세요.\n한국기술교육대학교 첨단분야 혁신융합대학사업단입니다.\n반도체 소부장 COSS 교과목이나 비교과 프로그램에 참여한 학생들의 경험을 나누고자 「COSS사업 참여학생 수기 공모전」 참가작을 모집합니다.\n프로젝트에서 팀원과 함께 문제를 해결한 일, 특강이나 멘토링을 계기로 진로가 구체화된 일 등 기억에 남는 경험을 들려주세요.\n■ 모집 대상\n한국기술교육대학교 학생 중 반도체 소부장 COSS사업 참여 경험이 있는 학생\n■ 공모 주제\nCOSS사업 참여를 통한 나의 성장과 변화 등 자유주제\n- COSS 교과목이나 마이크로디그리 과정을 이수하며 배운 점\n- WE-MEET 프로젝트, CO-SHOW, 각종 경진대회에 참여한 경험\n- 전문가 특강, 재직 동문 멘토링, 해외연수 등을 통해 진로나 관심 분야가 달라진 경험\n■ 접수 안내\n- 접수 마감　2026. 12. 13.(일) 오후 1시까지\n- 제출 방법　게시글에 첨부된 수기 제출 양식을 작성하여 cosssemi@학교메일 로 제출\n- 작성 기준　한글 파일(.hwp), 한컴바탕 10pt, A4 3쪽 이내\n- 필수 사항　원고 안에 COSS사업 참여 활동 사진 1장 첨부\n접수된 작품은 심사를 거쳐 반도체 소부장 컨소시엄 추천작 선정에 반영됩니다. 컨소시엄별 최종 추천작은 3편입니다.\n■ 시상 내역\n- 대상(1명)　한국연구재단 이사장상 및 상금 150만 원\n- 최우수상(1명)　COSS협의회장상 및 상금 100만 원\n- 우수상(4명)　COSS협의회 부회장상 및 상금 각 50만 원\n최종 수상작은 2027년 1월 8일경 발표될 예정입니다.\n학생 여러분의 많은 참여 바랍니다.\n감사합니다.\n문의　첨단분야 혁신융합대학사업단 041-560-1046\n첨부파일\nCOSS사업 참여학생 수기 제출 양식.hwp\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-09T17:49:14+09:00",
+    "relevance": 1,
+    "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-13T13:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "최종 수상작 발표",
+        "date": "2027-01-08"
+      }
+    ],
+    "actions": [
+      "수기 제출 양식을 작성하여 이메일로 제출"
+    ],
+    "materials": [
+      "수기 제출 양식 (한글 파일)",
+      "COSS사업 참여 활동 사진 1장"
+    ],
+    "category": "교내활동",
+    "days_left": 4,
+    "is_expired": false,
+    "is_urgent": true
   }
 ]
