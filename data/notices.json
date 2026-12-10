@@ -22095,18 +22095,41 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-10",
-    "body": null,
-    "images": [],
+    "body": "안녕하세요! 한국기술교육대학교 개도국기술이전연구소입니다.\nAI 기술이 빠르게 발전하고 있는 요즘, 인간과 지능형 로봇이 함께하는 사회에서 공정성은 어떻게 설계되어야 할까요?\nAI 시대의 기술과 공정성에 관심 있는 한기대 학생들을 위해 특별강연을 준비했습니다!\n이번 특강에서는 AI 시대의 공정성이 갖는 의미와 인간과 지능형 로봇의 공존을 위한 다양한 고민을 함께 나누고자 합니다.\n1. 강연 주제: 인간과 지능형로봇의 공존을 위한 공정성 설계 (영어강의)\n2. 강연자: 송영호 교수 (캐나다 University of Windsor 경영대학)\n3. 일시: 2026년 12월 22일(화) 14:00~16:00\n4. 장소: 담헌실학관 203호\n5. 강의 시간: 2시간\n[ 모집 안내 ]\n모집 대상: AI 시대의 기술과 공정성에 관심 있는 한기대 학생 누구나!\n모집 인원: 선착순 40명\n신청 기간: 12월 7일(월) ~ 12월 18일(금)\n신청 방법: 포스터 내 QR 코드를 통해 구글 설문지 작성\n📌 (https://forms.gle/aPRgg2CHS2vFhCom6) 📌\n✨ AI 시대의 기술과 공정성에 관심 있는 학생이라면 누구나 환영합니다! ✨\n이번 강의는 AI 시대를 살아가는 우리에게 폭넓은 통찰을 줄 유익한 시간이 될 것으로 예상됩니다.\n여러분의 많은 관심과 참여 부탁드립니다.\n🤙 문의: 개도국기술이전연구소 (041-560-1078) 🤙\n첨부파일\n(포스터)인간과 지능형로봇의 공존을 위한 공정성 설계.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37669&fn=1796863060943_%2528%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0%2529%25EC%259D%25B8%25EA%25B0%2584%25EA%25B3%25BC%2B%25EC%25A7%2580%25EB%258A%25A5%25ED%2598%2595%25EB%25A1%259C%25EB%25B4%2587%25EC%259D%2598%2B%25EA%25B3%25B5%25EC%25A1%25B4%25EC%259D%2584%2B%25EC%259C%2584%25ED%2595%259C%2B%25EA%25B3%25B5%25EC%25A0%2595%25EC%2584%25B1%2B%25EC%2584%25A4%25EA%25B3%2584.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37669&a=fd&fs=1"
+    ],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-10T19:06:21+09:00",
-    "relevance": null,
-    "relevance_reason": null,
-    "days_left": null,
-    "is_expired": null,
-    "is_urgent": false
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "days_left": 8,
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-18",
+    "other_dates": [
+      {
+        "label": "특강 일시",
+        "date": "2026-12-22T14:00:00+09:00"
+      }
+    ],
+    "actions": [
+      "포스터 내 QR 코드를 통해 구글 설문지 작성"
+    ],
+    "materials": null,
+    "category": "교내활동"
   },
   {
     "id": "general-37668",
@@ -22153,6 +22176,44 @@
     ],
     "materials": null,
     "category": "장학",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37674",
+    "title": "[시설관리팀] 공학1·3관 온수탱크 교체에 따른 온수 공급 중단 안내[12.11.(금)~15(화)]",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37674&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-10",
+    "body": "시설관리팀에서 안내드립니다.\n원활한 온수 공급 및 시설물 안전 관리를 위해 공학1관, 공학3관의 노후 온수탱크 교체 작업을 진행합니다.\n작업 기간 동안 해당 건물의 온수 공급이 중단되오니 협조 부탁드립니다.\n■ 작업내용: 공학1·3관 온수탱크 교체\n■ 온수중단 기간: 2026년 12월 11일(금) ~ 12월 15일(화) (5일간) ※ 작업 진행 상황에 따라 종료 시점 변동 가능\n■ 대상건물: 공학1관, 공학3관\n■ 문의사항: 시설관리팀(☎ 041-560-2567)",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-10T21:18:14+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "온수중단 기간",
+        "date": "2026-12-11"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
     "days_left": null,
     "is_expired": false,
     "is_urgent": false
