@@ -22662,18 +22662,38 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-14",
-    "body": null,
+    "body": "[앵커공유대학] 2026년 동계 반도체 후공정(패키징) 집중 부트캠프 신청/한기대 재학생 참여 가능!(신청 기간: 12.15(화) 10시부터!)\n* 신청기간: 26.12.15(화) 10:00 ~ 12.23(수) 16:00까지 *\n신청기간 확인 후 신청 바랍니다.\n신청기간 외 접수된 신청 건은 인정되지 않으니 유의하시기 바랍니다.\n선정된 분들에게 개별 문자 발송예정입니다.\n공석이 발생하는 경우, 예비 순서에 맞춰서 연락드립니다.\n안녕하세요. 앵커사업단입니다.\n2026년 동계 반도체 후공정(패키징) 집중 부트캠프 모집을 아래와 같이 진행합니다.\n[교육 안내]\n□ 과정명: 2026년 동계 반도체 후공정(패키징) 집중 부트캠프\n□ 일정: 27. 1. 14(목) ~ 1.15(금) / 총 2일, 09:00 ~ 18:00\n□ 장소: 한국폴리텍대학 반도체융합캠퍼스 (안성)\n□ 대상: 앵커사업 참여학생 누구나(선착순 20명 모집)\n□ 교육내용\n- 반도체 후공정 이론\n- 반도체 후공정 장비 전장 설계\n- 반도체 후공정 실습\n- 링크: https://forms.gle/byrvDTWWcbPmLimB9\n[문의] 앵커사업단(구 RISE사업단) (041-580-485구)\n※ 선착순 모집 마감(모집인원 초과시 조기 마감)\n※ 사전 신청자 대상 식사 및 다과 제공 예정\n※ 신청 후 불참할 경우, 추후 앵커사업단 프로그램 참여시 불이익이 있을 수 있습니다.",
     "images": [],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-14T18:47:50+09:00",
-    "relevance": null,
-    "relevance_reason": null,
-    "days_left": null,
-    "is_expired": null,
-    "is_urgent": false
+    "relevance": 1,
+    "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
+    "days_left": 9,
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-23T16:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "부트캠프 교육 일정",
+        "date": "2027-01-14"
+      }
+    ],
+    "actions": [
+      "구글 폼 링크를 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동"
   },
   {
     "id": "general-37685",
@@ -22775,18 +22795,40 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-14",
-    "body": null,
+    "body": "안녕하십니까\n정보화운영팀에서 안내드립니다.\n최근 업무용 텔레그램 단체방에 '채팅방이 이전됩니다' 메시지와 함께 가짜 Mini App을 악용한\n계정탈취 피싱 링크가 유포되고 있습니다.\n이에, 한국인터넷진흥원(KISA) 및 고용노동사이버안전센터는 12월 12일, 텔레그램 메신저와 관련하여\n텔레그램 악성메시지 주의 및 채팅방 정리를 권고하였습니다.\n텔레그램 메신저를 이용하시는 학내 구성원께서는 다음 안내를 따라 점검 및 조치를 진행하여 주시기 바랍니다.\n1. '열기'.'시작' 버튼 클릭, 전화번호∙인증번호 입력 QR코드 인증 금지\n2. [설정 > 기기]에서 모르는 접속 세션 즉시 종료\n3. [설정 > 개인정보 및 보안 - 2단계 인증] 추가 비밀번호 설정\n4. 악성 메시지가 올라온 채팅방은 노출된 것으로 간주하고, 공유된 정보를 점검한 뒤 기존 방 운영 중단\n5. 새 채팅방은 점검을 마친 인원만 초대하고, 안내는 기존 방이 아닌 전화.업무용 메신저 등 별도 경로로 진행\n6. 이미 눌렀거나 인증정보를 입력했다면 즉시 정보화운영팀에 신고\n관련 문의사항이 있으실 경우, 정보화운영팀(1399)으로 문의하여 주시기 바랍니다.\n감사합니다.\n정보화운영팀 드림",
     "images": [],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-14T18:47:50+09:00",
-    "relevance": null,
-    "relevance_reason": null,
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
     "days_left": null,
-    "is_expired": null,
-    "is_urgent": false
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "KISA 등 주의 및 권고 발표",
+        "date": "2026-12-12"
+      }
+    ],
+    "actions": [
+      "모르는 접속 세션 즉시 종료",
+      "2단계 인증 추가 비밀번호 설정",
+      "악성 메시지 수신 시 정보화운영팀 신고"
+    ],
+    "materials": null,
+    "category": null
   },
   {
     "id": "general-37682",
