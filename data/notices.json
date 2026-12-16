@@ -18498,8 +18498,8 @@
     "materials": null,
     "category": "취업·인턴",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37602",
@@ -19658,8 +19658,8 @@
     ],
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37617",
@@ -19706,8 +19706,8 @@
     ],
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37615",
@@ -19839,8 +19839,8 @@
     ],
     "category": "장학",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37630",
@@ -20579,8 +20579,8 @@
     ],
     "category": "대외활동·공모전",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37635",
@@ -21023,8 +21023,8 @@
     "materials": null,
     "category": "취업·인턴",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37645",
@@ -22608,7 +22608,7 @@
     "materials": null,
     "category": "취업·인턴",
     "days_left": 0,
-    "is_expired": false,
+    "is_expired": true,
     "is_urgent": false
   },
   {
@@ -23104,8 +23104,8 @@
     ],
     "category": "장학",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37705",
@@ -23482,6 +23482,416 @@
     "category": "교내활동",
     "days_left": 4,
     "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37716",
+    "title": "[정보화운영팀] 대학 대표 홈페이지 긴급 패치 작업 안내 (12. 16. (수) 18:00 ~ 19:00)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37716&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "안녕하십니까?\n정보화운영팀에서 알려드립니다.\n원활한 정보서비스 이용을 위해\n대학 대표 홈페이지 패치 작업을 다음과 같이 실시할 예정입니다.\n작업 기간 중 대학 대표 홈페이지(학부과 포함) 이용 시\n간헐적으로 서비스가 불안정할 수 있으니\n이용하시는데 참고하시기 바랍니다.\n- 작업 내용: 대학 대표 홈페이지 관련 긴급 패치 작업\n- 작업 일정: 2026.12.16. (수) 18:00 ~ 19:00\n해당 작업은 대학 대표 홈페이지 서비스가 원활하게 운영될 수 있도록 하기 위함이니 불편하시더라도 양해부탁드립니다.\n기타 궁금하신 사항 및 작업 일정 관련 문의는 정보화운영팀 (041-560-1396)으로 연락주시기 바랍니다.\n감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "대학 대표 홈페이지 긴급 패치 작업",
+        "date": "2026-12-16T18:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37712",
+    "title": "[정보화운영팀] 아우누리 문자발송 서비스 일시 중단안내(아우누리 로그인 2차인증 번호 발송 등)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37712&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "안녕하세요 정보화운영팀입니다.\n원활한 정보서비스 이용을 위하여 아우누리 문자발송 서비스 점검을 아래와 같이 실시할 예정입니다.\n작업기간 중에는 아우누리 포탈(UMS, 2차인증) 및 연계시스템(학사행정 등)을 통한 문자/알림톡 발송이 중단되오니 이용하시는데 참고하시기 바랍니다.\nㅇ 작업 내용: 문자발송 서비스 데이터센터(IDC) 시설이전에 따른 서버 이전설치\nㅇ 작업 일정: 2026.12.18.(금) 22:00 ~ 2026.12.19.(토) 08:00 (10시간) ※ 작업 상황에 따라시간이 다소 변동될 수 있음\nㅇ 영향 범위\n- 아우누리 포탈(2차인증), 연계시스템(학사행정 등) 문자/알림톡(인증번호 등) 발송\n- 작업 종료 이후 순차발송\n아울러, 작업기간 중 외부에서 원활한 아우누리 접속을 위하여,\n아래와 같이 2차인증 번호 수신 이메일 설정방법을 안내드리오니 서비스 이용에 참고하여 주시기바랍니다.\nㅇ (학  생) 아우누리 포탈 - 학     사 - 학적기본 - [학적기본사항] - 2차인증 E-mail(교외 이메일 입력) 후 [저장] 버튼 클릭\nㅇ (교직원) 아우누리 포탈 - 학사행정 - 일반사무 - 인사급여 - [개인신상정보] - 2차인증 이메일(교외 이메일 입력) 후 [저장] 버튼 클릭\n기타 궁금하신 사항 및 작업 일정 관련 문의는 정보화운영팀(041-560-1391)으로 연락주시기 바랍니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "문자발송 서비스 점검 작업",
+        "date": "2026-12-18T22:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37710",
+    "title": "[정보화운영팀] 사이버 위기경보 ‘관심’ → ‘주의’로 상향 조정 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37710&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "안녕하십니까.\n정보화운영팀에서 안내드립니다.\n최근 전 세계적으로 AI를 악용한 해킹 공격이 빈발하고 있으며, 해외 주요국 정부기관이\n사이버 공격으로 업무가 마비되는 등 사이버 위협 수준이 고조되고 있습니다.\n또한, 국내 국가·공공기관 및 기업을 대상으로 개인정보 유출 등 사이버 침해사고가 연이어 발생함에 따라,\n국가사이버안보센터에서는 '26.12.15. 09시부터 '27.1.14. 18시까지 공공분야 사이버 위기경보를 ‘관심’에서 ‘주의’ 단계로 상향 조정하였습니다.\n※ 1.14.까지 경보 상향을 유지하고, 종료 시점에 위협 재평가 및 경보 단계 재조정 예정\n이에, 교내 구성원께서는 사이버 침해사고 예방을 위하여 다음의 보안 수칙을 준수하여 주시기 바랍니다.\n- 사용 중인 정보시스템 및 소프트웨어의 취약점 공개 시 신속한 보안 업데이트 실시\n- 안전한 비밀번호 사용 등 계정 보안 관리 철저\n- 출처가 불분명한 메일, 문자 및 메신저 내 첨부 파일 열람 및 URL 접속 금지\n- 백신 프로그램 최신 업데이트 및 주기적인 악성코드 검사 실시\n또한, 사이버 침해사고 의심 징후 발견 시 즉시 정보화운영팀(041-560-1399)으로 신고하여 주시기 바랍니다.\n감사합니다.\n정보화운영팀 드림",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 0,
+    "relevance_reason": "제외 대상 집단 전용 공지",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [
+        "교직원"
+      ],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "사이버 위기경보 '주의' 단계 유지 기간",
+        "date": "2027-01-14T18:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37718",
+    "title": "[앵커] 2026 천안시 AI 기본사회를 위한 아이디어 경진대회 참여자 모집(~1.2.) **총상금 300만원**",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37718&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37717",
+    "title": "[긴급] 등교 통학버스 신방·천안아산 / KTX·아산 노선 통합 운행 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37717&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "운전기사의 갑작스러운 건강상 사유로 인해\n아래와 같이 등교 통학버스 2개 노선을 한시적으로 통합 운행하오니 이용에 착오 없으시기 바랍니다.\n□ 운행 변경사항\n대상 노선: 신방/천안아산 노선, KTX/아산 노선\n변경 내용: 2개 노선 통합 운행(차량 1대)\n적용 기간: 2026.12.16(수) 하루\n□ 이용 안내\n통합 운행에 따른 정류장별 운행 시간 확인\n원활한 탑승을 위해 출발시간 5분 전까지 정류장 도착\n교통상황 및 탑승인원에 따라 운행이 다소 지연될 수 있음\n갑작스러운 운행 변경으로 이용에 불편을 드려 죄송하며, 학생 여러분의 너른 양해 부탁드립니다.\n감사합니다.\n총무팀 드림",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "신방/천안아산·KTX/아산 노선 통합 운행 적용 기간",
+        "date": "2026-12-16"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37715",
+    "title": "[앵커] 2026학년도 동계 스마트 자동화 글로벌 기술연수 참여학생 모집(일본 나고야 / 한국미쓰비시전기오토메이션 공동운영)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37715&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "2026학년도 동계 스마트 자동화 글로벌 기술연수(한국미쓰비시전기오토메이션 연계)\n한국기술교육대학교 앵커사업단는 한국미쓰비시전기오토메이션과의 협력하여「2026학년도 동계 스마트 자동화 글로벌 기술연수」를 운영합니다.\n미쓰비시전기 나고야 제작소 견학, 자동화 기술교육, 일본 제조기업 탐방을 통해 글로벌 실무역량을 키울 수 있는 기회입니다.\n학생 여러분의 많은 참여를 바랍니다.\n[연수개요]\n• 행 사 명: 2026학년도 동계 스마트 자동화 글로벌 기술연수\n• 연수기간: 2027. 1. 24.(일) ~ 1. 30.(토), 7일간\n• 연수지역: 일본 나고야\n• 모집인원: 최대 11명\n• 주최/주관: 한국기술교육대학교 앵커사업단\n[지원자격]\n아래 요건을 모두 만족하는 한국기술교육대학교 재학생\n1. 다음 자격 2개를 모두 취득한 자\n- MFEC(Mitsubishi FA Engineer Certification) Lv1 이상\n- PLC기반 설비제어전문가 3급 이상\n2. 사전교육과 해외연수 전 일정에 참여할 수 있는 자\n3. 해외여행 결격사유가 없는 자(신청일 기준 여권 유효기간 6개월 이상 소지 등)\n[모집 및 선발]\n• 모집일정\n구분\n일정\n내용\n참여자 모집\n~ 2026.12.26.(토)\n이메일 접수\n면접평가\n2026.12.28.(월)\n1캠 산학협력관 예정\n최종 발표\n2026.12.29.(화)\n개별 통지\n항공권 발권\n2026.12.29.(화)\n*참여자 대상자 여권 준비**\n• 선발방법: 면접평가 후, 평가위원 평균점수 상위 11명 선발\n• 평가기준: 프로그램 이해도 및 참여동기 / 전공 및 기술역량 / 적극성 및 자기주도적 학습역량 /\n협업 및 문제해결 역량 / 외국어 소통 및 전달능력 / 후속 연계 계획\n[제출서류 및 접수방법]\n• 접수기한: 2026. 12. 26.(토)까지\n• 제출서류: [붙임1] 참가신청서, [붙임2] 자기소개서 각 1부\n• 접수방법: 이메일 접수(csh0020@학교메일)\n• 메일 제목: [신청] 스마트 자동화 글로벌 기술연수(나고야) 제출_학번_성명\n[사전교육]\n선발자는 아래 사전교육에 반드시 참여해야합니다.\n구분\n일정\n교육내용\n장소\n기술교육 1차\n27.1.11.(월) ~ 1.12.(화)\n• 오리엔테이션\n• 통신교육（CLPA）세미나 (통신전반)\n• 통신교육（CC-Link）\n2캠퍼스\n기업맞춤교육\n27.1.13.(수) ~ 1.14.(목)\n• 직장 예절, 비즈니스 커뮤니케이션 등\n1캠퍼스\n기술교육 2차\n27.1.18.(월) ~ 1.19.(화)\n• 통신교육（CC-Link IE Control）\n• 구동제품교육（Simple motion）\n2캠퍼스\n※세부일정 및 장소는 상황에 따라 변경될 수 있습니다.\n[해외연수 일정]\n일자\n구분\n주요 내용\n비고\n1.24.(일)\n출국\n인천공항 개별 이동, 인천 → 나고야\n1.25.(월)\n연수 1일차\n오리엔테이션, 나고야 제작소 탐방, 개발자와의 기술세미나\n미쓰비시전기\n1.26.(화)\n연수 2일차\nCC-Link IE TSN 통신교육\n미쓰비시전기\n1.27.(수)\n연수 3일차\nMXR 교육\n미쓰비시전기\n1.28.(목)\n연수 4일차\nAI SEMINER, 성과 발표회(조별 발표), 교류회\n미쓰비시전기\n1.29.(금)\n연수 5일차\n일본 현지 기업 탐방\n기타\n1.30.(토)\n귀국\n나고야 → 인천공항\n※세부일정 및 장소는 상황에 따라 변경될 수 있습니다.\n[지원내용 및 참가특전]\n• 지원 사항\n사업단 지원\n참가학생 부담\n비고\n1. 왕복항공권\n2. 숙박\n3. 식비 일부\n3. 해외 현지 이동\n4. 기타 입장료 등\n1. 여행자보험\n2. 국내여비(개별 출발지-공항)\n3. 현지 식비 일부(3식/미쓰비시전기 구내식당)\n4. 보험 보장범위를 초과하는 의료비\n5. 개인경비\n※ 구내식당의 경우 현금결제가 필요함에 따라 사업단 지원 불가\n※ 참가학생 부담 항목은 참가대상자에게 별도 상세한 사항 안내 예정\n• 해외연수 수료 특전\n- 기술연수 수료자에게 한국미쓰비시전기오토메이션명과 한국기술교육대학교 앵커사업단장명의 수료증 발급\n[유의사항] ※ 반드시 확인!!!\n• 본 연수는 기업과 공동으로 운영하는 실제 교육과정입니다. 참여 여부를 신중히 결정한 후 신청하시기 바랍니다\n• 일본 현지 기업 본사에서 교육이 진행되는 만큼 언행에 유의하고, 모든 수업에 성실하고 적극적으로 참여해야 합니다\n• 연수 4일차에는 3일간의 연수 내용을 바탕으로 성과발표를 준비하여, 일본 미쓰비시전기 본사 직원 앞에서 발표할 예정입니다\n• 선발자는 사전교육에 반드시 참여해야 합니다. 사전교육 중 기술교육은 한국미쓰비시전기오토메이션에서 진행합니다\n• 신속한 항공권 발권을 위해 신청자는 유효한 여권을 소지하고 있어야 합니다\n• 어학성적, 자격증, 대회·공모전, 대외활동 및 해외경험은 관련 증빙서류가 제출된 경우에 한하여 평가에 반영합니다\n• 제출서류의 내용이 사실과 다르거나 허위·위조 사실이 확인될 경우 선발대상에서 제외하거나 선발 이후에도 합격을 취소할 수 있습니다\n첨부파일\n[붙임] 참가신청서 및 자기소개서 양식.zip\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-26",
+    "other_dates": [
+      {
+        "label": "면접평가",
+        "date": "2026-12-28"
+      },
+      {
+        "label": "최종 발표",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "항공권 발권",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "기술교육 1차",
+        "date": "2027-01-11"
+      },
+      {
+        "label": "연수기간",
+        "date": "2027-01-24"
+      }
+    ],
+    "actions": [
+      "참가신청서 및 자기소개서 작성",
+      "이메일 접수"
+    ],
+    "materials": [
+      "참가신청서",
+      "자기소개서"
+    ],
+    "category": "취업·인턴",
+    "days_left": 10,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37714",
+    "title": "[SW중심대학사업단] ✨AWS 자격증 취득을 위한 학습 플랫폼✨ 지원 신청 안내(추가 모집)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37714&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37713",
+    "title": "(끌올) [앵커] 2026 동계방학 아이디어 특허 캠프 참가자 수요조사 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37713&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "안녕하세요.\n한국기술교육대학교 앵커사업단입니다.\n우리 대학 학생들의 졸업작품 아이디어 고도화와 특허 경진대회 참가 역량 강화를 위해 동계방학 특허 교육을 운영하고자 합니다.\n특허에 대한 기초 이해부터 졸업연구작품 아이디어 발전 방법, 특허 경진대회 참가 전략까지 배울 수 있는 프로그램이니 관심 있는 학생들의 많은 참여 바랍니다.\n아래 내용을 확인하시고 교육 참여 의향을 알려주시기 바랍니다.\n[교육안내]\n□ 과정명: 2026 동계방학 아이디어 특허 캠프\n□ 운영일정: 27.2.1(월) ~ 2.4(목) 13:30 ~ 17:30 / 4일간\n□ 운영장소: 담헌실학관(예정)\n□ 모집대상: 30명 내외\n□ 교육내용\n- 1일차. 지식재산의 이해(기초)\n- 2일차: 캡스톤디자인 졸업작품 등 아이디어 고도화 방법\n- 3일차: 캠퍼스 특허 유니버시아드 등 특허 경진대회 참가 전략\n- 4일차: 전년도 특허 경진대회 문제 풀이\n□ 지원사항: 교육비, 식사 및 다과\n[수요조사]\n- 링크: https://forms.gle/GoZxNaBZH88YFT2Y8\n- 조사기간: ~ 12.18(금)\n※ 교육 참여자에게 식사 및 다과 제공 예정\n※ 본 조사는 교육 운영을 위한 사전 수요조사이며, 향후 세부 일정 및 참여 인원 등을 고려하여 최종 교육 대상자를 확정할 예정입니다.\n※ 4일간 진행되는 교육인 만큼 개인 일정을 충분히 확인한 후 참여 의향을 제출해 주시기 바랍니다. 최종 참여 확정 후 사전 연락 없이 불참하는 경우 향후 앵커사업단 프로그램 참여에 제한이 있을 수 있습니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-18",
+    "other_dates": [
+      {
+        "label": "2026 동계방학 아이디어 특허 캠프",
+        "date": "2027-02-01"
+      }
+    ],
+    "actions": [
+      "구글폼 링크를 통해 수요조사 참여 의향 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 2,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37711",
+    "title": "[국제교육팀(GEC)]겨울학기 비교과 프로그램 어학특강 오픽 IM2 대비반 1명 모집 (~오늘!!12.16.(수)까지)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37711&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "안녕하세요. 국제교육팀(GEC) 입니다.\n오픽 IM2 목표반 잔여인원이 1명 남아 마지막 공지를 올립니다.\n오늘까지 모집중이오니 관심있는 재학생들의 많은 참여를 부탁드립니다.\n첨부파일\n오픽IM2 추가모집.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37711&fn=1797383609116_%25EC%2598%25A4%25ED%2594%25BDIM2%2B%25EC%25B6%2594%25EA%25B0%2580%25EB%25AA%25A8%25EC%25A7%2591.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37711&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-16T23:59:00+09:00",
+    "other_dates": [],
+    "actions": [
+      "오픽 IM2 대비반 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 0,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "academic-1647",
+    "title": "다전공 신청/포기 접수 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604030000&board_id=16&post_seq=1647&prefix_id=",
+    "source": "학교-학사",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": "다전공(부전공, 복수전공, 융합전공)의 신청 및 포기접수를 아래와 같이 진행하오니 확인 후 기간 내 신청 바랍니다.\n전산(아우누리 학사)을 통해 신청 및 승인 됨에 따라 별도의 서류 제출은 없습니다.\n1. 접수전공: 부전공(안전공학 부전공 포함), 복수전공, 융합전공(융합전공 선발자에 한함) ※ 융합전공은 사업단 및 미래융합학부 별도 모집 후 아우누리 접수 진행\n2. 포기전공: 부전공, 복수전공, 융합전공 ※ 졸업 대상자가 다전공에 선발되었으나 이수를 완료하지 못한 경우 포기신청 필수(포기 하지 않을 경우 교육과정 불합격 처리)\n3. 신청자격: 3개 정규학기 이상 이수(이수예정자 포함)하고 38학점 이상 취득한 재학생 / 26-1학기 성적 미확정자는 이수학점에 따라 성적확정 이후 신청 가능\n4. 학생 신청기간\n- 취소(포기): 2026.12. 21.(월) 09:00 ~ 12. 24.(목) 23:59  ⇒ 승인: 2027.1.4.(월) 예정\n- 신청(선발): 2027.1.4.(월) 09:00~1.8.(금) 23:59  ⇒ 승인: 2027.1.11.(월) 예정\n5. 신청방법: 아우누리 학사메뉴 [학적기본]에서 각 참여 다전공 별 신청·포기\n6. 승인절차: [학생 신청] → [지도교수 및 소속 학부장 승인] → [지원 학부(과)장 승인] → [학사팀 확정] ※ 선발방법: 학부별 교육여건을 감안하여 학부 자체 기준에 따라 선발함\n7. 이수요건: 본인 학제 교육과정 및 사업단 별도 교육과정에 따름\n8. 안전공학 부전공 관련 안내 사항\n- 안전공학 부전공 선발자는 교내안전관리실습으로 HRD현장실습을 대체 가능\n- 산업안전기사 취득시 졸업요건으로 인정 가능(단, 주전공에 따라 산업안전기사 취득이 제외될 수 있음)",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-08T23:59:00+09:00",
+    "other_dates": [
+      {
+        "label": "취소(포기)",
+        "date": "2026-12-24T23:59:00+09:00"
+      },
+      {
+        "label": "취소(포기) 승인 예정",
+        "date": "2027-01-04"
+      },
+      {
+        "label": "신청(선발) 승인 예정",
+        "date": "2027-01-11"
+      }
+    ],
+    "actions": [
+      "아우누리 학사메뉴 학적기본에서 다전공 신청 또는 포기"
+    ],
+    "materials": [],
+    "category": "학사",
+    "days_left": 23,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "academic-1646",
+    "title": "2027학년도 1학기 재입학 신청 안내(RPL 포함)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604030000&board_id=16&post_seq=1646&prefix_id=",
+    "source": "학교-학사",
+    "source_type": "학교",
+    "published_date": "2026-12-16",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-16T18:42:28+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
     "is_urgent": false
   }
 ]
