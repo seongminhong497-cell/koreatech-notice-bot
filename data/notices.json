@@ -24129,7 +24129,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-17T13:02:29+09:00",
     "relevance": 1,
     "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
@@ -24158,6 +24158,434 @@
     ],
     "category": "교내활동",
     "days_left": 13,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37733",
+    "title": "[정보화운영팀] 정보시스템(아우누리 및 문서뷰어) 패치 작업 안내 [2026.12.18.(금) 12:00 ~ 20:00]",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37733&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-18",
+    "body": "안녕하십니까?\n정보화운영팀에서 알려드립니다.\n우리 대학 내 안정적인 정보서비스를 위하여 ①아우누리 포탈 및 ②문서뷰어 시스템 패치 작업을 아래와 같이 실시할 예정입니다.\n작업 기간 중 ①아우누리 포탈 이용이 간헐적으로 불안정할 수 있으며,\n②문서뷰어 시스템 이용이 불가하오니 이용에 참고하시기 바랍니다.\n1. 아우누리 포탈\n○ 대상시스템: 아우누리 및 SSO 연동 서비스(전자결재, 메일, 도서관, LXP 등)\n○ 작 업 내 용: SSO 패치 작업 및 점검\n○ 작 업 일 정: 2026.12.18.(금) 12:00 ~ 20:00 (8시간)\n2. 문서뷰어 시스템\n○ 대상시스템: 대학 홈페이지(입시 홈페이지 포함), 아우누리(학사·행정), 전자결재 시스템 내 문서뷰어\n○ 작 업 내 용: 문서뷰어 긴급패치 작업\n○ 작 업 일 정: 2026.12.18.(금) 18:00 ~ 19:00 (1시간)\n기타 궁금하신 사항 및 작업 일정 관련 문의는 정보화운영팀(☎041-560-1398 및 1396)으로 연락주시기 바랍니다.\n감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "아우누리 포탈 패치 작업",
+        "date": "2026-12-18T12:00:00+09:00"
+      },
+      {
+        "label": "문서뷰어 시스템 패치 작업",
+        "date": "2026-12-18T18:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37735",
+    "title": "[인권센터] (추첨 배민 5만원, 커피 기프티콘 이번 주말까지) 2026학년도 학부생 인권 실태조사 참여 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37735&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-18",
+    "body": "안녕하세요. 인권센터입니다.\n안전하고 건강한 캠퍼스 문화 조성을 위하여 아래와 같이 실태조사를 실시하고니\n재학생 여러분들의 많은 참여 부탁드립니다.\n설문은 로그인 없이 익명으로 진행되며, 응답자를 확인할 수 있는 정보는 수집하지 않습니다.\n경품 응모는 설문 종료 후 별도 양식에서 진행되어 응답 내용과 연결되지 않습니다.\n설문 종료 후 경품 응모에 참여해주시면 추첨을 통해 1명 배민 5만원, 120명 커피 키프티콘을 드립니다.\n첨부파일\n1.png\n다운로드\n미리보기\n2.png\n다운로드\n미리보기\n3.png\n다운로드\n미리보기\n4.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37735&fn=1797583381130_1.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37735&fn=1797583381131_2.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37735&fn=1797583381133_3.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37735&fn=1797583381135_4.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37735&a=fd&fs=1",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37735&a=fd&fs=2",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37735&a=fd&fs=3",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37735&a=fd&fs=4"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-20",
+    "other_dates": [],
+    "actions": [
+      "인권 실태조사 설문 참여"
+    ],
+    "materials": [],
+    "category": "교내활동",
+    "days_left": 2,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37734",
+    "title": "교내 드라마 촬영에 따른 시설 이용 및 출입 협조 요청(12.23(수)~24(목))",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37734&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-18",
+    "body": "안녕하세요, 홍보팀에서 안내드립니다.\n대학 인지도 제고를 위한 홍보 활동의 일환으로 교내 시설을 활용한 드라마 촬영 지원을 추진하고 있습니다.\n이에 아래와 같이 촬영 일정 및 장소를 안내드리오니, 원활한 촬영이 이루어질 수 있도록 구성원 여러분의 협조를 부탁드립니다.\nㅇ 촬영 일정 및 장소\n일자\n시간\n장소(★하단 이미지 참조)\n12.23(수)\n07:00 ~ 21:00\n야외 운동장 및 실내체육관 일대\n12.24(목)\n12:00 ~  익일 00:00\n생활관 일대(광장 및 관리동)\n※ 상기 일정은 촬영 상황에 따라 일부 변경될 수 있습니다.\nㅇ 협조사항\n- 12. 23(수): 촬영 시간 중 야외 운동장 및 실내체육관 시설 이용 제한\n- 12. 24(목): 생활관 건물 외부 및 관리동 일대 촬영에 따른 일부 구역 출입 및 통행 제한\n- 촬영 차량 및 장비 이동으로 인해 촬영 장소 주변 통행에 불편이 발생할 수 있으니 양해 부탁드립니다.\n- 원활한 촬영 진행을 위해 촬영 장소 방문 및 현장 사진·영상 촬영을 가급적 자제하여 주시기 바랍니다.\n구성원 여러분의 시설 이용 및 통행에 불편을 최소화할 수 있도록 촬영을 지원할 예정이오니, 너른 양해와 협조를 부탁드립니다.\n관련 문의사항은 홍보팀(041-560-1682)으로 연락 바랍니다.\n감사합니다.\n첨부파일\n드라마 촬영 장소 안내.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37734&fn=1797570894734_%25EB%2593%259C%25EB%259D%25BC%25EB%25A7%2588%2B%25EC%25B4%25AC%25EC%2598%2581%2B%25EC%259E%25A5%25EC%2586%258C%2B%25EC%2595%2588%25EB%2582%25B4.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37734&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "1일차 드라마 촬영",
+        "date": "2026-12-23"
+      },
+      {
+        "label": "2일차 드라마 촬영",
+        "date": "2026-12-24"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37731",
+    "title": "[취창업지원팀] 취업특강 ❤️밤 8시, 넷플릭스 대신 현직자 켠다❤️ ✅8대 유망산업 현직자 실무 토크콘서트✅ ✔️회차 별 추...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37731&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-18",
+    "body": "[취창업지원팀] 취업특강 ❤️밤 8시, 넷플릭스 대신 현직자 켠다❤️ ✅8대 유망산업 현직자 실무 토크콘서트✅ ✔️회차 별 추첨 후 커피쿠폰 지급\n겨울방학 저녁 8시, 집에서 편하게 만나는 유망산업 현직자 라이브!\n전력·원전·방산·스마트제품·이차전지·로봇·제조공급망·AI 인프라 등 8대 성장산업의 채용 트렌드와 직무 이해를 돕기 위해 「유망산업 실무토크콘서트」를 운영합니다.\n현직자의 생생한 프로젝트 사례와 직무 미션, 실시간 질의응답을 통해 다가오는 채용 시즌의 준비 방향을 구체화해 보세요\n▶ 교육일시: 2026. 12. 21.(월) ~ 2027. 1. 7.(목), 총 8회 (매회 20:00~22:00)\n▶ 진행방식: 비대면 실시간 온라인 교육(ZOOM 웨비나)\n▶ 주요내용: 산업 브리핑, 실무케이스, 스터디, 직무미션, 실시간 Q&A\n▶ 모집대상: 대학 전체 학년 학생(재학생, 휴학생, 졸업생)\n▶ 모집인원: 회차 별 50명 내외\n▶ 신청기간: 2026. 12. 2.(수) ~ 〔마감일〕\n▶ 신청방법: 아우누리 – 학생종합경력개발 – 교육/행사 – 취창업프로그램 – 희망 프로그램/각 회차별 신청\n▶ 혜택: 이수 시 회차별 K-CDP 5점 부여\n▶ 교육일정\n회차\n유망산업\n직무\n일시\n1\n전력인프라\n전력기기 설계\n2026. 12. 21.(월) 20:00~22:00\n2\n원자력·SMR\n원전·SMR 설계\n2026. 12. 22.(화) 20:00~22:00\n3\n방산\n방산 체계 개발\n2026. 12. 28.(월) 20:00~22:00\n4\n스마트제품\n제품·UX 디자인\n2026. 12. 29.(화) 20:00~22:00\n5\n이차전지\n배터리 셀 공정개발\n2027. 1. 4.(월) 20:00~22:00\n6\n로봇\n로봇 제어 개발\n2027. 1. 5.(화) 20:00~22:00\n7\n제조공급망\nSCM·구매\n2027. 1. 6.(수) 20:00~22:00\n8\nAI 인프라\nAI·클라우드 인프라\n2027. 1. 7.(목) 20:00~22:00",
+    "images": [
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/etc_09.gif?v=2",
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_12.gif?v=2",
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_13.gif?v=2",
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_14.gif?v=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학",
+        "휴학",
+        "졸업"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "1회 전력인프라 토크콘서트",
+        "date": "2026-12-21"
+      },
+      {
+        "label": "2회 원자력·SMR 토크콘서트",
+        "date": "2026-12-22"
+      },
+      {
+        "label": "3회 방산 토크콘서트",
+        "date": "2026-12-28"
+      },
+      {
+        "label": "4회 스마트제품 토크콘서트",
+        "date": "2026-12-29"
+      },
+      {
+        "label": "5회 이차전지 토크콘서트",
+        "date": "2027-01-04"
+      }
+    ],
+    "actions": [
+      "아우누리에서 희망 프로그램/각 회차별 신청"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37730",
+    "title": "[취창업지원팀] 취업특강 ❤️겨울방학, 갓생 살기 프로젝트❤️ ✅미리 준비하는 취업✅ 참여자 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37730&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-18",
+    "body": "다가오는 겨울방학, 어떻게 보내야 할지 막막하신가요?\n알찬 방학 계획 세우기부터 입사지원서·면접·포트폴리오 기초, 그리고 요즘 대세인 AI 활용 취업 전략까지!\n집에서 편하게 Zoom으로 듣고 취업 준비의 첫 단추를 끼워보세요.\n(총 3회차로, 회차별로 각각 신청해야 수강일에 접속 URL이 전송됩니다.)\n1. 프로그램: 2026학년도 동계방학 취업특강 「미리 준비하는 취업」 (총 3회차)\n2. 교육일정: 2026. 12. 21.(월) ~ 23.(수) 16:00 ~ 18:00\n3. 교육방법: 온라인 비대면 교육 (Zoom)\n4. 대상자: 대학 전체 학년 (회차별 100명 이내)\n5. 신청기간: 2026. 12. 1.(화) ~ 〔마감일〕\n6. 교육내용\n구분\n일자\n시간\n주제\n교육내용\n1회차\n12.21(월)\n16:00 ~ 18:00\n성공적인 방학 보내기\n경험과 경력\n대학생이 할 수 있는 수평적 경험들\n테마별 방학나기 추천활동들\n계획 세우는 방법\n겨울방학 계획 세우기 실습\n2회차\n12.22.(화)\n16:00 ~ 18:00\n미리 준비하는 취업\n취업준비의 3단계\n입사지원서란?\n자기소개서 작성법\n면접은 기술이다\n3회차\n12.23.(수)\n16:00 ~ 18:00\nAI와 함께 학년별 계획\n실천하기\n내게 맞는 일을 알기 위한 종합분석\n취업 포트폴리오 구성요소\n학년별 활동 계획하기\n7. 참여혜택: K-CDP 마일리지 회차별 5점 부여\n8. 신청방법: 아우누리 – 학생종합경력개발 – 교육/행사 – 취창업프로그램 – 희망 프로그램/각 회차별 신청",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37586&fn=1796032460864_%25EB%25AF%25B8%25EB%25A6%25AC%2B%25EC%25A4%2580%25EB%25B9%2584%25ED%2595%2598%25EB%258A%2594%2B%25EC%25B7%25A8%25EC%2597%2585%2B%25EC%259D%25B8%25EC%258A%25A4%25ED%2583%2580%25EA%25B7%25B8%25EB%259E%25A8%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png",
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/etc_19.gif?v=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "1회차 교육",
+        "date": "2026-12-21"
+      },
+      {
+        "label": "2회차 교육",
+        "date": "2026-12-22"
+      },
+      {
+        "label": "3회차 교육",
+        "date": "2026-12-23"
+      }
+    ],
+    "actions": [
+      "아우누리에서 희망 프로그램 및 각 회차별 신청"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37729",
+    "title": "[온라인평생교육원] 혼합훈련지원팀 근로장학생 모집(~12. 24.(목) 12:00)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37729&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-18",
+    "body": "안녕하세요. 온라인평생교육원입니다.\n아래와 같이 혼합훈련지원팀에서 근무할 근로장학생을 모집하오니 많은 지원 부탁드립니다.\n- 아래 -\n1. 모집안내\n□ 모집기간: 2026. 12. 18.(금) ~ 12. 24.(목) 12:00\n□ 근무장소: 온라인평생교육원 혼합훈련지원팀(공학4관 A동 208호)\n□ 모집구분 및 주요업무, 모집인원\n- Ⓐ 행정업무 보조: 이러닝 콘텐츠 검수 및 행정 보조 1명\n※ 졸업생, 휴학생, 학기초과자 및 타부서 근로장학생 지원 불가\n□ 근무기간\n- 2027. 1. 4.(월) ~ 2. 12.(금) 18:00\n※ 근무일 및 시간 협의가능\n2. 신청방법: 첨부된 지원서 작성 후 이메일 접수(gkhwa1118@학교메일)\n□ 메일제목: \"혼합훈련지원팀 근로장학생 모집 지원_성명\", 파일명은 \"지원서_성명\"으로 기재\n※ 지원서 내 자필서명 必\n□ 우대사항\n- 장기 근로가 가능한 자, 학교 및 주변 거주자\n- 성실한 근무태도를 가지고 일할 수 있는 자(무단결근 금지 및 근무 시간 엄수)\n※ 적격자 선정 시 사전에 마감될 수 있으며, 합격자에 한해 개별 통보함\n3. 급여\nⒶ 이러닝 콘텐츠 검수 및 행정업무 보조: 시급 10,700원/시간\n4. 문의전화: 041-580-4422\n많은 지원 부탁드립니다.\n감사합니다.\n첨부파일\n지원서(양식).hwp\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-24T12:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "근무 기간",
+        "date": "2027-01-04"
+      }
+    ],
+    "actions": [
+      "첨부된 지원서 작성 후 이메일 접수"
+    ],
+    "materials": [
+      "지원서"
+    ],
+    "category": "취업·인턴",
+    "days_left": 6,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37728",
+    "title": "[앵커]⭐ 내 아이디어가 특허가 된다면? AI와 함께하는 특허 도전! 2026 동계방학 아이디어 특허 캠프 참가자 모집(~1....",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37728&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-17",
+    "body": "[앵커]⭐ 내 아이디어가 특허가 된다면? AI와 함께하는 특허 도전! 2026 동계방학 아이디어 특허 캠프 참가자 모집(~1.15(금))\n캡스톤디자인 졸업작품을 준비하는 사람!\n캠퍼스 특허 유니버시아드, D2B 디자인 페어 등 특허 대회를 준비하는 사람!\n안녕하세요.\n한국기술교육대학교 앵커사업단입니다.\n그냥 아이디어로만 남겨두기에는 아깝지 않나요?\n내 아이디어를 특허로 발전시키는 방법부터 AI를 활용한 특허 경진대회 도전 전략까지!\n이번 겨울방학, 4일간의 특허 교육을 통해 아이디어를 구체화하고 나만의 기술 경쟁력을 키워보세요.\n특허가 처음인 학생도 참여할 수 있도록 기초부터 차근차근 알려드립니다.\n[교육 안내]\n□ 과정명: 2026 동계방학 아이디어 특허 캠프\n□ 운영일정: 2027. 2. 1.(월) ~ 2. 4.(목) 13:30~17:30 / 4일간\n□ 운영장소: 담헌실학관(예정)\n□ 모집대상: 재학생 30명 내외\n□ 주요 교육내용\n- 1일차 | 특허가 처음이라면? 지식재산 기초 이해\n- 2일차 | 내 졸업작품을 특허로! 캡스톤디자인 아이디어 고도화\n- 3일차 | AI로 특허에 도전하자! 캠퍼스 특허 유니버시아드 등 특허 경진대회 참가 전략\n- 4일차 | 실전 감각 UP! 전년도 특허 경진대회 문제 풀이\n□ 지원사항: 교육비 전액 지원, 다과 및 석식 제공 등\n[신청 안내]\n□ 신청링크: https://forms.gle/BXe8Skygk2wMFoof8\n□ 신청기간: ~ 27.1.15(금)\n❤️ 이런 학생이라면 꼭 참여하세요!\n- 캡스톤디자인이나 졸업작품을 특허로 출원하고 싶은 학생\n- AI를 활용해 새로운 아이디어를 발전시키고 싶은 학생\n- 캠퍼스 특허 유니버시아드 등 특허 경진대회에 도전하고 싶은 학생\n- 특허에 관심은 있지만 어디서부터 시작해야 할지 막막한 학생\n※ 4일간 진행되는 교육인 만큼 개인 일정을 충분히 확인한 후 신청해 주시기 바랍니다.\n※ 신청 후 무단 불참 시 향후 앵커사업단 프로그램 참여에 제한이 있을 수 있습니다.\n올겨울, 아이디어를 생각하는 학생에서 특허에 도전하는 학생으로!\n관심 있는 학생들의 많은 신청 바랍니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-15",
+    "other_dates": [
+      {
+        "label": "2026 동계방학 아이디어 특허 캠프 운영일정",
+        "date": "2027-02-01"
+      }
+    ],
+    "actions": [
+      "신청링크(Google Forms)를 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 28,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37726",
+    "title": "[충남앵커공유대학] [미래모빌리티 융합시스템 전공] Skill-Up 비교과 직무역량 강화 프로그램 참여 신청(26.12.21....",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37726&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-17",
+    "body": "[충남앵커공유대학] [미래모빌리티 융합시스템 전공] Skill-Up 비교과 직무역량 강화 프로그램 참여 신청(26.12.21.(월) 14:00 까지)\n안녕하세요.\n앵커사업단입니다.\n자율주행 로봇 및 AI 분야의 실무 역량 강화를 위해 Skill-Up 과정 「자율주행 로봇 개발 특강」 온라인 교육 및 산업체 전문가 특강 과정을 운영하오니, 관심 있는 학생들의 많은 참여 바랍니다.\n□ 신청기한: 26.12.17.(목) ~ 26.12.21.(월) 14:00 까지\n* 신청기한 이후 신청은 불인정하며 선착순 25명 모집(조기 모집 종료될 수 있습니다.)\n※ 공지사항을 꼼꼼히 확인하신 뒤 신청하여 주시기 바랍니다.\n[교육 안내]\n□ 1차 과정명: 자율주행 로봇 개발 특강\n□ 강의방식: 온라인 강의\n□ 강의시간: 총 약 29시간(6개 파트, 104개 강의)\n□ 수강기간: 수강 시작 안내 이후 1개월 [1개월 내 수료 완료 후 수료증 제출 필수]\n□ 참여대상: 미래모빌리티융합시스템전공 참여대학 재학생 누구나\n(한국기술교육대학교 재학생 참여 가능, 최대 25명 모집)\n□ 교육내용\n리눅스 기반 로봇 개발 환경 구축 및 실물 모바일 로봇 조립·구동\nROS 2 기초 및 Package, Node, Topic, Service 등 프로그래밍 실습\nLiDAR, Camera, IMU 등 자율주행 센서 활용 및 데이터 처리\nSLAM 및 Navigation을 활용한 자율주행 로봇 구현\nYOLO11, LLM 등 AI 기술을 활용한 지능형 로봇 프로젝트\n□ 교육 특징\n실제 로봇을 기반으로 한 자율주행 개발 실무 프로세스 학습\nROS 2부터 SLAM, Navigation, AI까지 연계한 통합 교육\n실습 프로젝트를 통한 전공 역량 및 취업 포트폴리오 강화\n---------------------------------------------------------------------------------------------------------\n□ 2차 과정명: Skill-Up 연계 산업체 전문가 특강(점심 식사 제공)\n□ 강의방식: 오프라인 강의(온라인 ZOOM 참여 가능)\n□ 교육장소: 한국기술교육대학교 제1공학관 F209호(대학원 세미나실)\n□ 교육일정: 26.12.28.(월), 11:00 ~\n□ 교육내용: ROS2를 활용한 로봇제어\n[문의] 앵커사업단 (041-580-487삼)\n신청링크: https://forms.gle/bDUnmzxwViQ9jZEU6\n*유의사항*\n※ 1차, 2차 과정 모두 참여 및 수료가 가능한 인원만 신청해주시기 바랍니다.\n(미수강 또는 미수료 시 추후 불이익이 있을 수 있으며, 무단 불참 시 추후 앵커사업단 프로그램 참여에 제약이 있을 수 있습니다.\n※ 1차 과정의 경우 온라인 강의이므로 시간과 장소에 관계없이 수강 가능하며, 수강 시작 후 1개월 내 수료증 제출 필수\n※ 세부 수강 방법 및 교육 운영 관련 사항은 신청자에게 별도 안내 예정입니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 0,
+    "relevance_reason": "학과 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "미래모빌리티융합시스템전공"
+      ],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-21T14:00:00+09:00",
+    "other_dates": [
+      {
+        "label": "2차 과정: Skill-Up 연계 산업체 전문가 특강",
+        "date": "2026-12-28"
+      }
+    ],
+    "actions": [
+      "신청링크를 통해 프로그램 참여 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 3,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37725",
+    "title": "[앵커] 디스플레이-반도체소부장융합전공 반도체·디스플레이·AI 분야 전문가 세미나 지원 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37725&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-17",
+    "body": "안녕하세요. 한국기술교육대학교 앵커사업단입니다.\n반도체·디스플레이·AI 분야에 대한 전문 지식과 최신 산업 동향을 배울 수 있도록 전문가 세미나 개최를 지원합니다.\n관심 있는 학생께서는 아래 내용을 확인한 후 신청해 주시기 바랍니다.\n❍ 운영기간: ~ 2027. 2. 12.(금)\n❍ 지원분야: 반도체소부장, 디스플레이 및 AI 관련 산업·기술 분야\n❍ 지원대상: 충남앵커공유대학 디스플레이-반도체소부장융합전공 참여대학\n❍ 지원규모\n참여대학별 최대 3회(세미나 1회당 최대 200만원 지원) >> 현재까지 0회 (12/17 기준)\n세미나 1회당 참여인원 최소 10명\n❍ 지원내용\n전문가 초청 강사비\n세미나 참석자 식다과비(1인당 최대 30,000원)\n❍ 신청기간: 2027. 1. 29.(금)까지(상시 접수)\n❍ 신청방법\n세미나 주제 및 초청 전문가를 직접 선정·섭외한 후 신청서 작성\n신청서를 작성하여 이메일 제출(sebizt@학교메일)\n세미나 개최 전 사업단과 운영 계획 및 지원 가능 여부 사전 협의 필수\n❍ 유의사항\n초청 전문가 섭외, 세미나 주제 선정 및 세부 운영은 신청자 본인이 직접 진행해야 합니다.\n강사료 및 식다과비는 사업단과 사전 협의 후 지원하며, 관련 지급 기준 및 증빙자료 제출 요건을 준수해야 합니다.\n세미나 개최 후 5일 이내 결과보고서 및 증빙자료를 제출해야 합니다.\n온라인 참여자는 식다과비 지원 대상에서 제외됩니다.\n❍ 문의: 한국기술교육대학교 앵커사업단(041-580-사팔오삼)\n학생 여러분의 많은 관심과 참여 바랍니다!\n첨부파일\n한기대_반도체·디스플레이·AI 분야 전문가 세미나 지원 안내.pdf\n다운로드\n미리보기\n2. (양식)신청서 및 결과보고서 등.zip\n다운로드\n미리보기",
+    "images": [
+      "https://www.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/per_12.gif?v=2",
+      "https://www.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/per_22.gif?v=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-18T19:14:01+09:00",
+    "relevance": 1,
+    "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-29",
+    "other_dates": [
+      {
+        "label": "운영기간",
+        "date": "2027-02-12"
+      }
+    ],
+    "actions": [
+      "세미나 주제 및 초청 전문가 선정·섭외",
+      "신청서 작성하여 이메일 제출",
+      "사업단과 운영 계획 및 지원 가능 여부 사전 협의"
+    ],
+    "materials": [
+      "신청서"
+    ],
+    "category": "교내활동",
+    "days_left": 42,
     "is_expired": false,
     "is_urgent": false
   }
