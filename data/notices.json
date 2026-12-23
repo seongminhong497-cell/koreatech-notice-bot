@@ -25731,5 +25731,121 @@
     "days_left": null,
     "is_expired": null,
     "is_urgent": false
+  },
+  {
+    "id": "general-37761",
+    "title": "[정보화운영팀] 대학 홈페이지 검색 서비스 작업 안내 (2026.12.23. (수) 18:00 ~ 19:00)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37761&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-23",
+    "body": "안녕하십니까?\n정보화운영팀에서 알려드립니다.\n원활한 정보서비스 이용을 위해\n대학 홈페이지 검색 서비스 패치 작업을 다음과 같이 실시할 예정입니다.\n작업 기간 중 대학 홈페이지 내 검색 서비스 이용이 불가하오니\n이용하시는데 참고하시기 바랍니다.\n- 작업 내용: 대학 홈페이지 검색 서비스 관련 패치 작업\n- 작업 일정: 2026.12.23. (수) 18:00 ~ 19:00\n해당 작업은 대학 홈페이지 검색 서비스가 원활하게 운영될 수 있도록 하기 위함이니 불편하시더라도 양해부탁드립니다.\n기타 궁금하신 사항 및 작업 일정 관련 문의는 정보화운영팀 (041-560-1396)으로 연락주시기 바랍니다.\n감사합니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-23T10:53:15+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "대학 홈페이지 검색 서비스 작업",
+        "date": "2026-12-23T18:00:00+09:00"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37760",
+    "title": "(끌올)[혁신] 제3차 나우리장 프로그램 \"나를 가꾸는 느린 방법\"(도예실습으로 만나는 자기관리&대인관계 역량강화)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37760&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-23",
+    "body": "안녕하세요.\n대학혁신사업단입니다.\n이번에 제3차 나우리장 프로그램에서는 '나를 가꾸는 느린방법'특강은 바쁘게 흘러가는 일상속에서 잠시 멈춰,\n손끝으로 흙을 만지며 나를 돌보는 시간을 가져보세요.\n프로그램명: 나우리장 프로그램\n주제: 나를 가꾸는 느린방법(도예실습을 통한 자기관리, 대인관계 역량 강화)\n일정\n- 1차 (성형): 1월 13일(수) ~ 14일(목) 2일간 10:00 ~ 16;00 예정\n- 2차 (초벌): 1월 25일(월) 10:00 ~ 16:00 예정\n- 3차 (재벌): 2월 2일(화)  10:00 ~ 16:00 예정\n* 운영요일은 확정이나, 시간은 변동이 될 수 있습니다.\n* 한번에 이어지는 과정으로 도예는 성형 → 건조 → 초벌 → 유약 → 재벌로 이어지는 과정으로 진행되기 때문에\n한 회차라도 빠지면 작품을 완성할 수 없으니, 꼭 4일 모두 참여 가능한 분을 대상으로 참여가능합니다.\n장소: 공학2관 106호\n대상: 학부생 1~4학년 대상\n모집인원: 20명\n신청기간: ~ 12. 30.(수) 까지\n신청방법: 아래의 신청링크를 복사하여 신청해주세요.\nhttps://forms.gle/49rTzZn4Mx1p2SKYA\n참여혜택\n- H&C마일리지 4, 간식 제공\n-우수참여자는 추후 혁신지원사업에서 진행하는 인기 프로그램  등 선발 시 우대\n문의: 혁신지원사업운영팀 041-640-8957",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=34463&fn=1751415398490_%25EC%2582%25AC%25EC%2597%2585%25EB%258B%25A8_%25EA%25B3%25B5%25EC%25A7%2580%25EC%2582%25AC%25ED%2595%25AD.png",
+      "https://portal.koreatech.ac.kr/eXPortal/ctt/editor/images/deco/contents/emoticon/things_10.gif?v=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-23T10:53:15+09:00",
+    "relevance": 3,
+    "relevance_reason": "좁은 조건(학년) 일치 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "enrollment_statuses": [],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-30",
+    "other_dates": [
+      {
+        "label": "1차 (성형)",
+        "date": "2027-01-13"
+      },
+      {
+        "label": "2차 (초벌)",
+        "date": "2027-01-25"
+      },
+      {
+        "label": "3차 (재벌)",
+        "date": "2027-02-02"
+      }
+    ],
+    "actions": [
+      "신청링크를 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 7,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37759",
+    "title": "[다산정보관] 오늘 오후 3시! 영화 「프로젝트 헤일메리」 상영 안내⭐",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37759&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-23",
+    "body": null,
+    "images": [],
+    "is_sample": false,
+    "extracted": false,
+    "processed": false,
+    "is_new": true,
+    "collected_at": "2026-12-23T10:53:15+09:00",
+    "relevance": null,
+    "relevance_reason": null,
+    "days_left": null,
+    "is_expired": null,
+    "is_urgent": false
   }
 ]
