@@ -25427,7 +25427,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-22T11:57:15+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
@@ -25473,7 +25473,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-22T11:57:15+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
@@ -25835,17 +25835,38 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-23",
-    "body": null,
-    "images": [],
+    "body": "안녕하세요, 다산정보관입니다.\n온라인 독서클럽 ‘다산 북메이트’ 4기 운영에 앞서 활동도서인 「프로젝트 헤일메리」의 원작 소설을 바탕으로 한 영화를 상영합니다.\n일시: 12. 23.(수) 15:00~\n장소: 다산정보관 1층 다산홀\n참여방법: 별도 신청 없이 현장 참여\n독서클럽 신청자가 아니어도 자유롭게 관람할 수 있습니다.\n방학의 시작 다산정보관에서 영화 한 편 어떠신가요?\n학생 여러분의 많은 관심과 참여 바랍니다!🍿\n북메이트 미리보기: m.site.naver.com/2n6nk\n첨부파일\n1.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37759&fn=1797985497409_1.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37759&a=fd&fs=1"
+    ],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-23T10:53:15+09:00",
-    "relevance": null,
-    "relevance_reason": null,
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
     "days_left": null,
-    "is_expired": null,
-    "is_urgent": false
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "영화 상영",
+        "date": "2026-12-23T15:00:00+09:00"
+      }
+    ],
+    "actions": [],
+    "materials": [],
+    "category": "교내활동"
   }
 ]
