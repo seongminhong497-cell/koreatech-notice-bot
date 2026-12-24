@@ -25558,7 +25558,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T01:24:18+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
@@ -25603,7 +25603,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T01:24:18+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
@@ -25645,7 +25645,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T01:24:18+09:00",
     "relevance": 1,
     "relevance_reason": "대상 정보가 불명확함",
@@ -25680,7 +25680,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T01:24:18+09:00",
     "relevance": 1,
     "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
@@ -25724,7 +25724,7 @@
     "is_sample": false,
     "extracted": false,
     "processed": false,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T01:24:18+09:00",
     "relevance": null,
     "relevance_reason": null,
@@ -25744,7 +25744,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T10:53:15+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -25785,7 +25785,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T10:53:15+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학년) 일치 · 마감 있음",
@@ -25843,7 +25843,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-23T10:53:15+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -25960,17 +25960,161 @@
     "source": "학교-일반",
     "source_type": "학교",
     "published_date": "2026-12-23",
-    "body": null,
+    "body": "(끌올) [앵커]⭐ 내 아이디어가 특허가 된다면? AI와 함께하는 특허 도전! 2026 동계방학 아이디어 특허 캠프 참가자 모집(~1.15(금))\n캡스톤디자인 졸업작품을 준비하는 사람!\n캠퍼스 특허 유니버시아드, D2B 디자인 페어 등 특허 대회를 준비하는 사람!\n안녕하세요.\n한국기술교육대학교 앵커사업단입니다.\n그냥 아이디어로만 남겨두기에는 아깝지 않나요?\n내 아이디어를 특허로 발전시키는 방법부터 AI를 활용한 특허 경진대회 도전 전략까지!\n이번 겨울방학, 4일간의 특허 교육을 통해 아이디어를 구체화하고 나만의 기술 경쟁력을 키워보세요.\n특허가 처음인 학생도 참여할 수 있도록 기초부터 차근차근 알려드립니다.\n[교육 안내]\n□ 과정명: 2026 동계방학 아이디어 특허 캠프\n□ 운영일정: 2027. 2. 1.(월) ~ 2. 4.(목) 13:30~17:30 / 4일간\n□ 운영장소: 담헌실학관(예정)\n□ 모집대상: 재학생 30명 내외\n□ 주요 교육내용\n- 1일차 | 특허가 처음이라면? 지식재산 기초 이해\n- 2일차 | 내 졸업작품을 특허로! 캡스톤디자인 아이디어 고도화\n- 3일차 | AI로 특허에 도전하자! 캠퍼스 특허 유니버시아드 등 특허 경진대회 참가 전략\n- 4일차 | 실전 감각 UP! 전년도 특허 경진대회 문제 풀이\n□ 지원사항: 교육비 전액 지원, 다과 및 석식 제공 등\n[신청 안내]\n□ 신청링크: https://forms.gle/BXe8Skygk2wMFoof8\n□ 신청기간: ~ 27.1.15(금)\n❤️ 이런 학생이라면 꼭 참여하세요!\n- 캡스톤디자인이나 졸업작품을 특허로 출원하고 싶은 학생\n- AI를 활용해 새로운 아이디어를 발전시키고 싶은 학생\n- 캠퍼스 특허 유니버시아드 등 특허 경진대회에 도전하고 싶은 학생\n- 특허에 관심은 있지만 어디서부터 시작해야 할지 막막한 학생\n※ 4일간 진행되는 교육인 만큼 개인 일정을 충분히 확인한 후 신청해 주시기 바랍니다.\n※ 신청 후 무단 불참 시 향후 앵커사업단 프로그램 참여에 제한이 있을 수 있습니다.\n올겨울, 아이디어를 생각하는 학생에서 특허에 도전하는 학생으로!\n관심 있는 학생들의 많은 신청 바랍니다.",
     "images": [],
     "is_sample": false,
-    "extracted": false,
-    "processed": false,
+    "extracted": true,
+    "processed": true,
     "is_new": true,
     "collected_at": "2026-12-24T01:12:15+09:00",
-    "relevance": null,
-    "relevance_reason": null,
-    "days_left": null,
-    "is_expired": null,
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "days_left": 22,
+    "is_expired": false,
+    "is_urgent": false,
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-15",
+    "other_dates": [
+      {
+        "label": "2026 동계방학 아이디어 특허 캠프 운영일정",
+        "date": "2027-02-01"
+      }
+    ],
+    "actions": [
+      "포털에서 신청링크(Google Forms)를 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동"
+  },
+  {
+    "id": "general-37766",
+    "title": "(연장)【공쎈】 도심친화형 차세대 태양전지/인공광전지 이론 및 실습교육 인원 모집(~12/27)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37766&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-24",
+    "body": "도심친화형 차세대 태양전지/인공광전지 이론 및 실습교육\n1.배경\n(배경 및 필요성) 세계적인 산업 발전과 더불어 환경오염에 대한 문제가 대두되고 있으며, 최근 다양한 기업/정부에서 친환경 대체 에너지원에 대한 개발 및 도입을 적극적으로 갈구하고 있음. 특히, 태양전지와 같은 지속할 수 있는 에너지원에 관한 연구 및 도입이 활발하게 이루어지고 있으나, 이로 인한 시간적, 공간적 제약, 큰 설치 면적, 다양한 환경 파괴 이슈 및 사고 사례가 보고되고 있음. 이에 본 교육은 도심 친화형 차세대 태양전지 및 시간적, 공간적제약, 큰 설치 면적의 제약이 적은 인공광전지와 관련한 이론 및 실습 교육을 운영하고자 함\n(기대효과) 전기에너지는 IoT기술에 핵심 분야로 모든 사물이 배터리로 움직이는 시\n대라는 점을 고려할 때, IoT기술 분야 인재 양성에 실질적인 기여를 할 것으로 기대됨\n2. 교육목적 및 주요내용\n(교육내용) 본 교육에서는 ‘도심친화형 차세대 태양전지/인공광전지 이론 및 실습 교육’을 통해 차세대 태양전지/인공광전지 원리 및 제작 이외에도 다양한 활용 범위 발굴을 통한 학습 및 실습을 진행하고, 이를 통해 도심 속 분산형 에너지원에 관련한 활동을 진행\n(교육목적) 본 교육에서는 태양전지/인공광전지의 원리 및 이론에 대한 이해를 바탕으로 소재/소자 구조에 대한 전략 수립 및 피드백을 통한 문제 해결 능력 향상 등을 경험하게 된다. 이를 통해 교육 참가생의 이론적 전문성과 실무 기술 함양 및 문제 상황 당면 시, 적극적 대응이 가능한 역량을 갖춘 공학전문가의 전문성을 함양함\n3. 행사기관\n주 관: 동국대학교 공학교육혁신센터\n후 원: 산업통상부, 한국산업기술진흥원\n4. 행사일정\n교육일정: 2027. 1. 4.(월) ~ 1. 8.(금), (5일간, 총 45시간)\n교육장소: 동국대학교 신공학관 4142호(스마트강당), 3114호(실습실)\n5. 참가자격 및 규모\n참가대상: 총 20명(컨소시엄 참여대학 공학계열 학생 대학별 4명, 5개 대학)\n동국대, 국민대, 선문대, 중앙대, 한국기술교육대 각 대학별 참가\n참가비 무료(교육 5일간 점심식사 제공)\n특전: 수료증 (동국대 공학교육혁신센터장 명의)\n신청: https://forms.gle/TRCAMB4eTAsD3CDV7 (~12/27일까지)\n6. 교육 프로그램(안)\n일정\n시간\n교육내용\n담당교수\n1일차\n9-12시\n태양전지, 인공광전지 개요\n특강\n이재준\n13-16시\n광전지 구성요소 및 구동원리\n특강\n유기천\n16-18시\n프로젝트 진행계획 및 사전전략 토의\n특강/토론\n이재준, 유기천\n2일차\n9-12시\n프로젝트1. 전해질 조성에 따른 광전변환 특성 변화\n특강\n유기천\n13-16시\n전해질 적용 소자 제작 실습 및 광전지 효율 관찰 및 분석\n특강\n이재준\n16-18시\n결과 고찰 및 전략 피드백, 조별 토의\n특강/토론\n이재준, 유기천\n3일차\n9-12시\n프로젝트 2. 다색 염료 기반 광전극 제어를 통한 광전변환 특성 변화\n특강/실습\n이재준\n13-16시\n광전극 적용 소자 제작 및 광전지 효율 관찰, 분석\n실습\n이재준, 유기천\n16-18시\n프로젝트 결과 고찰 및 피드백\n토론\n유기천\n4일차\n9-12시\n프로젝트 3. 인공광전지 적용 및\nIoT 센서 구동 system 구축\n(자가발전형 IoT sensor)\n특강/실습\n유기천\n13-16시\n인공광전지 특성 분석\nIoT 센서 구동 및 데이터 수집 관찰\n실습\n이재준, 유기천\n16-18시\n프로젝트 결과 고찰 및 피드백\n토론\n이재준\n5일차\n9-12시\n조별 프로젝트 진행 결과 종합 발표\n발표\n유기천\n13-16시\n도심 친화적 태양전지/인공광전지\n현재와 미래\n특강\n이재준\n16-18시\n도심 친화적 광전지 가이드라인 제시\n특강/토론\n이재준, 유기천\n보고서평가\n1차평가 (프로젝트 종료 후)\n-\n이재준, 유기천\n2차평가 (프로젝트 종료 후)\n-\n※ 상기 일정은 상황에 따라 변경될 수 있음\n7. 강사 명단\n순번\n소속\n직급\n성명\n1\n동국대학교 에너지신소재공학과\n교수\n이 재 준\n2\n동국대학교 광에너지융합기술연구소\n연구교수\n유 기 천\n8. 학생 준비물 및 공동대학 협조사항\n대학별 4명 학생 선발\n숙박 제공(2인1실 또는 3인1실)\n교통비 천안->서울 대중교통비 실비만 지급(교통표 및 영수증 제출 필수)\n개별 노트북 지참\n팀별 결과보고서 작성 및 제출(양식은 교육 중 배부 예정)\n문의: 041-640-8624, asdf17935@학교메일\n첨부파일\n[교육계획안] 2026 IoT가전 동국대 컨소시엄_태양전지·인공광전지 교육 프로그램 배포용.pdf\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-24T11:03:00+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-27",
+    "other_dates": [
+      {
+        "label": "교육일정",
+        "date": "2027-01-04"
+      }
+    ],
+    "actions": [
+      "포털에서 신청서 제출"
+    ],
+    "materials": [
+      "개별 노트북"
+    ],
+    "category": "교내활동",
+    "days_left": 3,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37765",
+    "title": "[국제교육팀(GEC)] GEC-DAY 설문 및 수요조사(~26.12.25.(금)까지)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37765&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-24",
+    "body": "첨부파일\nGEC-DAY 설문 및 수요조사.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37765&fn=1798071064097_GEC-DAY%2B%25EC%2584%25A4%25EB%25AC%25B8%2B%25EB%25B0%258F%2B%25EC%2588%2598%25EC%259A%2594%25EC%25A1%25B0%25EC%2582%25AC.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37765&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-24T11:03:00+09:00",
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-25",
+    "other_dates": [],
+    "actions": [
+      "설문 및 수요조사 참여"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 1,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "scholarship-2428",
+    "title": "[교외장학] 제31회 (재)부산진구장학회 일반장학생 선발 안내 ( ~27.01.15 까지)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604020000&board_id=15&post_seq=2428&prefix_id=",
+    "source": "학교-장학",
+    "source_type": "학교",
+    "published_date": "2026-12-24",
+    "body": "(재)부산진구장학회에서 제31회 일반장학생 선발계획을 아래와 같이 공지하니 많은 신청 바랍니다.\n[ 제31회 (재)부산진구장학회 일반장학생 선발계획 개요 ]\n1. 접수기간: 2027. 1. 6.(수) ~ 1. 15.(금)\n2. 접수장소: (재)부산진구장학회 사무국(부산진구청 14층)\n3. 선발인원: 82명(고교생 37명, 대학생 43명, 지역인재 2명)\n4. 신청서류 및 기타사항: 붙임 파일 참조\n5. 문의전화: (재)부산진구장학회 (☎051-802-6469)\n첨부파일\n제31회 (재)부산진구장학회 일반장학생 선발계획 공고문(신청서 포함).hwpx\n다운로드\n미리보기",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-24T11:03:00+09:00",
+    "relevance": 2,
+    "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-15",
+    "other_dates": [
+      {
+        "label": "접수기간",
+        "date": "2027-01-06"
+      }
+    ],
+    "actions": [
+      "신청서류 작성 후 부산진구장학회 사무국에 접수"
+    ],
+    "materials": null,
+    "category": "장학",
+    "days_left": 22,
+    "is_expired": false,
     "is_urgent": false
   }
 ]
