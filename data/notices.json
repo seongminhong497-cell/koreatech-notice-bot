@@ -25585,8 +25585,8 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37757",
@@ -26367,6 +26367,90 @@
     },
     "api_last_modified": "2026-12-24 14:09:42",
     "days_left": 62,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37769",
+    "title": "[취창업지원팀] 2027 공공기관 채용정보박람회 참가 학생 모집 (1. 19.)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37769&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-28",
+    "body": "공공기관 취업을 희망하는 학생들을 위해 「2027 공공기관 채용정보박람회」를 아래와 같이 안내하오니, 관심 있는 학생들의 많은 참여 바랍니다.\n1. 행사 개요\n일시: 2027. 1. 19.(화) ~ 1. 21.(목), 10:00~18:00 (21일은 17:00까지)\n장소: 서울 양재 aT센터 제1·2전시장, 세계로룸 A·B / 온라인(박람회 홈페이지)\n대상: 대학생, 취업준비생 등 공공기관 취업을 준비하는 누구나\n참여기관: 160여 개 공공기관\n주최/주관: 재정경제부 / 한국조세재정연구원 (후원: 고용노동부)\n2. 주요 프로그램\n채용상담 및 채용설명회\n공개모의면접, AI면접체험·인성검사\n온라인 NCS 모의고사, 공공기관 NCS 필기시험관\n올인원 매칭 컨설팅, 청년인턴 채용상담\n특별강연, 토크콘서트, 취업성공이야기\n→프로그램별 신청 방법과 일정은 홈페이지(https://publicjob.kr)에서 확인\n4. 참가 학생 모집 안내\n인솔 일자: 2027. 1. 19.(화)\n집합 시간·장소: 인문경영관 앞\n이동 방법: 모집 되는 인원 확인 후 학교에서 버스를 대절하여 이동합니다.\n모집 인원: 40명\n신청 기간: ~27.01.12. 자정\n5. 문의\n박람회 운영사무국: 02-6401-3591\n한국기술교육대학교 취창업지원팀: 041-560-2607\n첨부파일\n(붙임2) 2027년_공공기관채용정보박람회_포스터.jpg\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37769&fn=1798421617300_%2528%25EB%25B6%2599%25EC%259E%25842%2529%2B2027%25EB%2585%2584_%25EA%25B3%25B5%25EA%25B3%25B5%25EA%25B8%25B0%25EA%25B4%2580%25EC%25B1%2584%25EC%259A%25A9%25EC%25A0%2595%25EB%25B3%25B4%25EB%25B0%2595%25EB%259E%258C%25ED%259A%258C_%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.jpg",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37769&a=fd&fs=1"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-28T13:02:45+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-12T23:59:00+09:00",
+    "other_dates": [
+      {
+        "label": "행사 기간",
+        "date": "2027-01-19"
+      },
+      {
+        "label": "인솔 일자",
+        "date": "2027-01-19"
+      }
+    ],
+    "actions": [
+      "홈페이지 또는 안내를 통해 참가 신청"
+    ],
+    "materials": null,
+    "category": "취업·인턴",
+    "days_left": 15,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "scholarship-2430",
+    "title": "[대학혁신사업단] 2026 혁신인재장학금 선발 결과 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604020000&board_id=15&post_seq=2430&prefix_id=",
+    "source": "학교-장학",
+    "source_type": "학교",
+    "published_date": "2026-12-28",
+    "body": "2026 혁신인재장학금 선발 결과\n안녕하세요. 대학혁신사업단 혁신지원사업운영팀입니다.\n대학혁신지원사업 2026 혁신인재장학금 선발 결과를 아래와 같이 공지합니다.\n순\n이름\n학년\n학부\n1\n구○영\n3\n기계공학부\n장학금은 1월 내 제출하신 계좌로 입금될 예정입니다.\n감사합니다.\n관련문의: 혁신지원사업운영팀 / 041-640-8597 / 카카오톡 \"한국기술교육대 대학혁신사업단\"",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-28T13:02:45+09:00",
+    "relevance": 0,
+    "relevance_reason": "학과 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "기계공학부"
+      ],
+      "years": [
+        3
+      ],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": "장학",
+    "days_left": null,
     "is_expired": false,
     "is_urgent": false
   }
