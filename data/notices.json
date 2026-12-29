@@ -26385,7 +26385,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-28T13:02:45+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -26429,7 +26429,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-28T13:02:45+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
@@ -26625,6 +26625,104 @@
     },
     "api_last_modified": "2026-12-28 14:20:48",
     "days_left": 30,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37772",
+    "title": "[AI컴퓨팅센터] GPU 자원 NVIDIA 드라이버 업데이트 등 보안 조치로 인한 GPU 대여 서비스 중단 안내 [자원별 중단...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37772&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-29",
+    "body": "[AI컴퓨팅센터] GPU 자원 NVIDIA 드라이버 업데이트 등 보안 조치로 인한 GPU 대여 서비스 중단 안내 [자원별 중단 기간 상이]\n최근 국내에서 NVIDIA 그래픽 드라이버의 보안 취약점을 활용한 해킹 사고가 발생함에 따라\nAI컴퓨팅센터에서는 대여 서비스(Backend AI 기반) 중인 GPU 자원에 대해\n순차적으로 GPU 장비의 서비스 제공을 중단하고 NVIDIA 드라이버 업데이트 등 보안 작업을 통해\n위협에 대응하고자 합니다.\n◎ 중단 기간\n1) A100: 2026. 12. 29.(화) 11:30 ~ 2027. 1. 10.(일)\n2) H200 등 기타 자원: 2027. 1. 4.(월) 11:00 ~ 2027. 1. 10.(일)\n◎ 주의 사항: 중요한 자료는 유실되지 않도록 미리 저장 부탁드립니다.\n(GPU 클러스터 장비에 이미 저장된 데이터는 변동 없음)\n감사합니다\n문의처\nT) 041-580-4754",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-29T13:04:39+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "A100 GPU 대여 서비스 중단",
+        "date": "2026-12-29T11:30:00+09:00"
+      },
+      {
+        "label": "A100 GPU 대여 서비스 재개",
+        "date": "2027-01-10"
+      },
+      {
+        "label": "H200 등 기타 자원 GPU 대여 서비스 중단",
+        "date": "2027-01-04T11:00:00+09:00"
+      },
+      {
+        "label": "H200 등 기타 자원 GPU 대여 서비스 재개",
+        "date": "2027-01-10"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37771",
+    "title": "(글로벌인재학부 재학생 대상) ORBIT: Leap into your 2nd-year study roadmap",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37771&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-29",
+    "body": "Hello, Global Talent students!\nThis is the Edutech Center. 😊\nWe are excited to introduce ORBIT, a small-group consulting program designed to help you reflect on your first year of university and prepare for a successful second year.\nThrough this program, you will review your learning experiences, develop a study plan for the remaining winter break and your second year, and explore effective study strategies and campus learning support programs.\nYour responses to this application form will help us understand your academic needs and prepare a consulting session tailored to you.\nWe look forward to supporting your academic journey!\n📌 운영 안내 (Workshop Information)\n참여 대상 (Eligibility): 글로벌인재학부 26학번 재학생(선착순 6~10명) / 2026 entrants of the School of Global Talent (6–10 students, first come, first served)\n일시 (Date & Time): 2027. 1. 12.(화) 12:00~14:00(예정) / January 12, 2027 (Tue), 12:00–14:00 (Tentative)\n장소 (Venue): 다담미래학습관 509호(예정) / Room 509, Dadam Future Education Building (Tentative)\n운영 방식 (Format): 대면 소그룹 컨설팅 / In-person small-group consulting\n신청(Application): 포스터의 QR 코드 스캔 혹은 아래 링크를 클릭하여 신청서 작성 /  Scan the QR code on the poster or click the link below to fill out the application form\n신청 링크(Application Link): https://forms.gle/QeD3kTpQbjZc3Piy5\n📞문의: Edutech Center (041-580-4708)",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37742&fn=1797817979542_ORBIT_%25EC%2586%258C%25EA%25B7%25B8%25EB%25A3%25B9%25EC%25BB%25A8%25EC%2584%25A4%25ED%258C%2585_%25ED%2599%258D%25EB%25B3%25B4%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-29T13:04:39+09:00",
+    "relevance": 0,
+    "relevance_reason": "학과 조건 불일치",
+    "target": {
+      "scope": "specific",
+      "departments": [
+        "글로벌인재학부"
+      ],
+      "years": [
+        2
+      ],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "프로그램 일시",
+        "date": "2027-01-12"
+      }
+    ],
+    "actions": [
+      "포스터의 QR 코드 스캔 또는 링크를 통해 신청서 작성"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
     "is_expired": false,
     "is_urgent": false
   }
