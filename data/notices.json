@@ -25237,8 +25237,8 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37744",
@@ -25287,7 +25287,7 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 0,
-    "is_expired": false,
+    "is_expired": true,
     "is_urgent": false
   },
   {
@@ -26466,7 +26466,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-29T04:39:04+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단)만 일치",
@@ -26510,7 +26510,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-29T04:39:04+09:00",
     "relevance": 2,
     "relevance_reason": "전국 정책 · 관심 분야 · 나이 일치 · 마감 정보 없음(상시 등) · 기타 신청 조건은 원문 확인",
@@ -26549,7 +26549,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-29T04:39:04+09:00",
     "relevance": 2,
     "relevance_reason": "전국 정책 · 관심 분야 · 나이 일치 · 마감 정보 없음(상시 등) · 기타 신청 조건은 원문 확인",
@@ -26592,7 +26592,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-29T04:39:04+09:00",
     "relevance": 2,
     "relevance_reason": "전국 정책 · 관심 분야 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
@@ -27131,6 +27131,182 @@
       "nationwide": true
     },
     "api_last_modified": "2026-12-29 17:58:19",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37782",
+    "title": "[등록금] 2027학년도 1학기 분할납부 신청 안내(1.4.~1.15.)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37782&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-30",
+    "body": "2027학년도 1학기 등록금 분할납부 신청 방법 및 기간을 아래와 같이 안내하오니,\n등록금 분할납부를 희망하는 학생은 기간 내에 신청하여 주시기 바랍니다.\n※ 학자금융자 희망자는 아래 유의사항의 내용을 정확히 숙지하고 신청하시기 바랍니다. (신청기간 외 변경 및 취소 불가함.)\n1. 신청기간:  2027.1.4.(월) ~ 2027.1.15.(금)\n2. 신청대상: 학부 및 대학원 재학생 중 분할납부 신청희망자\n※ 분할납부 신청제외 대상\n- 재입학생, 복적생, 휴학예정자, 장학재단 학자금융자 전액 이용(예정)자 및 수업연한초과자\n3. 분할납부 금액: 등록금의 1/2 금액(2회로 나뉘어 고지 및 납부) 또는 등록금의 1/4 금액(4회로 나뉘어 고지 및 납부)\n4. 분할납부 신청 방법\n⚪ 아우누리(http://portal.koreatech.ac.kr) 접속→학사 행정→등록→ 등록금 분할납부 신청\n※ 신청 후 웹(아우누리)상에서 접수완료 여부 확인\n5. 분할납부 신청자 등록금 납부기간\n구분\n납부 기간\n납부 금액\n분할 납부(1차)\n(정규등록기간)\n2.22.(월) ~ 2.26.(금)\n등록금 전체금액의 1/n\n분할 납부(2차)\n3.17.(수) ~ 3.19.(금)\n등록금 전체금액의 1/n\n분할 납부(3차)\n4.14.(수) ~ 4.16.(금)\n등록금 전체금액의 1/n\n분할 납부(4차)\n5.12.(수) ~ 5.14.(금)\n등록금 전체금액의 1/n\n※ n: 분할 횟수\n※ 2회 분할납부자: 1~2차 기간에 1/2씩 분할 납부\n※ 4회 분할납부자: 1~4차 기간에 1/4씩 분할 납부\n※ 등록기간 중 연락두절 등으로 인한 등록확인 누락시 미등록처리(제적)될수 있으니, 아우누리 개인정보 확인 및 수정 필(연락처 변경 시 아우누리→마이페이지→개인정보 변경에서 필히 수정 요망)\n※ 납부기간 홈페이지 등록안내 및 SMS 발송 안내 예정\n6. 기타 유의사항\n⚪ 분할납부 신청자는 카드납부 불가\n⚪ 분할납부 신청자 중 1차분을 납부한 학생이 당해 학기 휴학을 하고자 할 경우, 나머지 차액까지 완납 하여야 휴학 가능\n⚪ 수업연한초과자와 장학재단 학자금융자 전액 신청 및 희망학생은 분납신청 불가\n※ 분납신청시 등록금 전액 융자금액이 승인되지 않으니 유의바람\n※ 학자금융자 이용은 학기 당 1회만 가능하며, 등록금 분할납부 신청 시 학자금대.출은 2회차부터 지원하므로 1회차 분할 납부금은 자비로 납부 필요\n⚪ 분납 신청 후 전액납부 희망 시 아우누리 분할납부 신청 메뉴에서 취소 가능 (단, 분할납부 신청기간 만료 후 취소 불가)\n⚪ 장학금 수혜자(학비감면)가 분할납부를 이용할 경우 장학금도 분할차수에 따라 나뉘어 감면처리 됨\n⚪ 등록확인서에는 실 납부금액만 증명됨\n⚪ 기타 등록관련 문의: ☏ 041-560-2559(회계팀)",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-30T11:20:24+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-15",
+    "other_dates": [
+      {
+        "label": "분할 납부(1차) 납부 기간",
+        "date": "2027-02-22"
+      },
+      {
+        "label": "분할 납부(2차) 납부 기간",
+        "date": "2027-03-17"
+      },
+      {
+        "label": "분할 납부(3차) 납부 기간",
+        "date": "2027-04-14"
+      },
+      {
+        "label": "분할 납부(4차) 납부 기간",
+        "date": "2027-05-12"
+      }
+    ],
+    "actions": [
+      "아우누리 접속 후 학사 행정, 등록, 등록금 분할납부 신청 메뉴에서 신청"
+    ],
+    "materials": null,
+    "category": "학사",
+    "days_left": 16,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37784",
+    "title": "(끌올) [추가모집] [동계 비교과] 반도체장비 전산유체 해석 기초 교육 신청자 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37784&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-30",
+    "body": "안녕하세요 COSS 사업단입니다.\n아래와 같이 반도체장비 전산유체 해석 기초 교육을 진행하고자 하오니, 관심있는 학생들의 많은 신청 바랍니다.\n기숙사 이용이 필요한 학생들에게는 기숙사를 지원해주니 많은 참여 바랍니다.\n- 과정명: 반도체 장비 전산유체 해석 기초 과정\n- 일정: 2027. 01. 05. ~ 2027. 01. 08\n* 오프라인 각 6시간씩 진행 (10:00 ~ 17:00 / 공학 3관 215호)\n- 내용\n* CFD 기초 이론\n* Simerics MP를 이용한 CFD 해석 기초\n* 반도체 장비 해석 예제를 통한 실무 역량 증진\n- 대상: 한국기술교육대학교 재학생\n- 신청 기간: 2026. 12. 15 ~ 12.31.까지\n- 교육 비용: 무료 (중식 도시락 제공)\n- 신청 방법: 아래 구글 폼 링크에서 신청\nhttps://forms.gle/Ha7bUbg8F1xeGssn9\n- 교육 이수자 수료증 발급 예정\n- 문의: 041-560-1046",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-30T11:20:24+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2026-12-31",
+    "other_dates": [
+      {
+        "label": "교육 일정",
+        "date": "2027-01-05"
+      }
+    ],
+    "actions": [
+      "구글 폼 링크에서 신청"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 1,
+    "is_expired": false,
+    "is_urgent": true
+  },
+  {
+    "id": "general-37783",
+    "title": "[시설관리팀] 제1캠퍼스 승강기 정기검사 실시 알림(1.6.~ 7.)",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37783&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-30",
+    "body": "안녕하세요.\n시설관리팀에서 알려드립니다.\n아래과 같이 제1캠퍼스 승강기 정기검사를 1. 6.(수) ~ 1. 7.(목)에 실시할 예정입니다.\n일시\n해당 승강기\n총 대수\n검사 소요시간\n1.6.(수)\n공학1관 1, 2호기, 다산정보관 1, 2호기, 인문경영관,\n미래학습관 1, 2호기, 학생회관\n8대\n09:00 ~ 18:00\n1.7.(목)\n청솔관, IH관, 은솔관 1, 2호기, 참빛관 1, 2호기,\n공학4관 A동, 체육관\n8대\n09:00 ~ 18:00\n■ 검사환경에 따라 검사일정이 일부 변경될 수 있습니다.\n검사기관: 한국승강기안전공단 천안지사\n협조 요청사항: 승강기 검사기간(1대당 약 50분 소요) 중 승강기 이용이 제한되오니 많은 협조 부탁드립니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-30T11:20:24+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "제1캠퍼스 승강기 정기검사 (1일차)",
+        "date": "2027-01-06"
+      },
+      {
+        "label": "제1캠퍼스 승강기 정기검사 (2일차)",
+        "date": "2027-01-07"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37781",
+    "title": "[시설관리팀] 대학본부 1·3 층 배관공사에 따른 소음 및 진동 안내[12. 30.(수) ~ 31.(목)]",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37781&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-30",
+    "body": "시설관리팀에서 안내드립니다.\n대학본부 1·3층 배관공사로 인해 아래 기간 중 소음과 진동이 발생할 수 있으니 양해 부탁드립니다.\n1. 공사기간: 2026. 12. 30.(수) ~ 31.(목), 2일간(공사 일정은 현장 상황에 따라 변경될 수 있습니다.)\n2. 공사장소: 대학본부 1층, 3층\n3. 유의사항: 공사 중 소음 및 진동이 발생할 수 있으니 회의 등이 예정되어 있는 경우 연락해 주시기 바랍니다.\n4. 문의사항: 시설관리팀(☎ 041-560-2567)",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-30T11:20:24+09:00",
+    "relevance": 1,
+    "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
+    "target": {
+      "scope": "all",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "공사기간",
+        "date": "2026-12-30"
+      }
+    ],
+    "actions": null,
+    "materials": null,
+    "category": null,
     "days_left": null,
     "is_expired": false,
     "is_urgent": false
