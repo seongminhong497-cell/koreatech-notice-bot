@@ -49,7 +49,7 @@
       "포트폴리오 자료(맞춤형 동영상 편집교육 지원자 한정)"
     ],
     "category": "교내활동",
-    "days_left": -39,
+    "days_left": -40,
     "is_expired": true,
     "is_urgent": false
   },
@@ -89,7 +89,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -48,
+    "days_left": -49,
     "is_expired": true,
     "is_urgent": false
   },
@@ -246,7 +246,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -399,9 +399,9 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-36827",
@@ -662,7 +662,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -49,
+    "days_left": -50,
     "is_expired": true,
     "is_urgent": false
   },
@@ -713,7 +713,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -43,
+    "days_left": -44,
     "is_expired": true,
     "is_urgent": false
   },
@@ -770,7 +770,7 @@
       "작품 시안"
     ],
     "category": "대외활동·공모전",
-    "days_left": -46,
+    "days_left": -47,
     "is_expired": true,
     "is_urgent": false
   },
@@ -816,7 +816,7 @@
     ],
     "materials": [],
     "category": "취업·인턴",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -862,7 +862,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -904,7 +904,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -987,7 +987,7 @@
       "팀원 전체 확인서"
     ],
     "category": "장학",
-    "days_left": -48,
+    "days_left": -49,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1035,7 +1035,7 @@
       "신청 사유에 따른 증빙자료"
     ],
     "category": "장학",
-    "days_left": -48,
+    "days_left": -49,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1085,7 +1085,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -49,
+    "days_left": -50,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1126,7 +1126,7 @@
       "외국인등록증 또는 귀화자의 기본증명서(상세) 또는 제적등본"
     ],
     "category": "장학",
-    "days_left": -69,
+    "days_left": -70,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1170,7 +1170,7 @@
       "사회봉사활동 증빙자료(1365, VMS 발급 실적인증서, 교내사회봉사활동 확인서 등)"
     ],
     "category": "장학",
-    "days_left": -69,
+    "days_left": -70,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1320,7 +1320,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -44,
+    "days_left": -45,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1404,7 +1404,7 @@
       "외국어 성적 증명서"
     ],
     "category": "장학",
-    "days_left": -174,
+    "days_left": -175,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1582,7 +1582,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -58,
+    "days_left": -59,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1639,7 +1639,7 @@
       "국민기초생활수급자 및 차상위계층 확인 서류"
     ],
     "category": "장학",
-    "days_left": -48,
+    "days_left": -49,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1709,7 +1709,7 @@
       "2026년 1학기 대학교 성적증명서 1부"
     ],
     "category": "장학",
-    "days_left": -62,
+    "days_left": -63,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1755,7 +1755,7 @@
       "직전 학기 성적증명서"
     ],
     "category": "장학",
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1795,7 +1795,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -63,
+    "days_left": -64,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1865,7 +1865,7 @@
       "우대사항 증빙서류"
     ],
     "category": "장학",
-    "days_left": -60,
+    "days_left": -61,
     "is_expired": true,
     "is_urgent": false
   },
@@ -1972,7 +1972,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -50,
+    "days_left": -51,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2377,7 +2377,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -696,
+    "days_left": -697,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2454,7 +2454,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -53,
+    "days_left": -54,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2496,7 +2496,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -59,
+    "days_left": -60,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2542,7 +2542,7 @@
       "신청서"
     ],
     "category": "학사",
-    "days_left": -62,
+    "days_left": -63,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2587,7 +2587,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -59,
+    "days_left": -60,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2629,7 +2629,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -73,
+    "days_left": -74,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2672,7 +2672,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -73,
+    "days_left": -74,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2727,7 +2727,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -99,
+    "days_left": -100,
     "is_expired": true,
     "is_urgent": false
   },
@@ -2768,7 +2768,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -108,
+    "days_left": -109,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3042,7 +3042,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -44,
+    "days_left": -45,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3089,7 +3089,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3206,7 +3206,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3336,7 +3336,7 @@
       "입소 신청서"
     ],
     "category": null,
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3391,7 +3391,7 @@
       "작품 시안"
     ],
     "category": "교내활동",
-    "days_left": -46,
+    "days_left": -47,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3518,7 +3518,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3570,7 +3570,7 @@
       "안전관리실습 신청서"
     ],
     "category": "학사",
-    "days_left": -35,
+    "days_left": -36,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3618,7 +3618,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3670,7 +3670,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -44,
+    "days_left": -45,
     "is_expired": true,
     "is_urgent": false
   },
@@ -3848,7 +3848,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4379,7 +4379,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -4448,7 +4448,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -52,
+    "days_left": -53,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4511,7 +4511,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -44,
+    "days_left": -45,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4570,7 +4570,7 @@
       "신청서"
     ],
     "category": "교내활동",
-    "days_left": -62,
+    "days_left": -63,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4590,7 +4590,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -55,
+    "days_left": -56,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -4747,7 +4747,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -106,
+    "days_left": -107,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4848,7 +4848,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -111,
+    "days_left": -112,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -4921,7 +4921,7 @@
       "지도교수 변경신청서"
     ],
     "category": "학사",
-    "days_left": -119,
+    "days_left": -120,
     "is_expired": true,
     "is_urgent": false
   },
@@ -4973,7 +4973,7 @@
       "재학증명서"
     ],
     "category": "교내활동",
-    "days_left": -119,
+    "days_left": -120,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5070,7 +5070,7 @@
     ],
     "materials": [],
     "category": "장학",
-    "days_left": -130,
+    "days_left": -131,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5093,7 +5093,7 @@
     "collected_at": "2026-11-15T01:17:06+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -83,
+    "days_left": -84,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -5309,7 +5309,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -46,
+    "days_left": -47,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5401,7 +5401,7 @@
       "사람인 온라인 이력서"
     ],
     "category": "취업·인턴",
-    "days_left": -161,
+    "days_left": -162,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5440,7 +5440,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -237,
+    "days_left": -238,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5488,7 +5488,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -253,
+    "days_left": -254,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5539,7 +5539,7 @@
       "어학성적, 자격증"
     ],
     "category": "취업·인턴",
-    "days_left": -269,
+    "days_left": -270,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5577,7 +5577,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -340,
+    "days_left": -341,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5626,7 +5626,7 @@
       "리포지토리"
     ],
     "category": "취업·인턴",
-    "days_left": -395,
+    "days_left": -396,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5714,7 +5714,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -473,
+    "days_left": -474,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5783,7 +5783,7 @@
       "경력증명서"
     ],
     "category": "취업·인턴",
-    "days_left": -608,
+    "days_left": -609,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5822,7 +5822,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -608,
+    "days_left": -609,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5888,7 +5888,7 @@
       "참가지원서 및 일체서류"
     ],
     "category": "취업·인턴",
-    "days_left": -619,
+    "days_left": -620,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5925,7 +5925,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -633,
+    "days_left": -634,
     "is_expired": true,
     "is_urgent": false
   },
@@ -5964,7 +5964,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -916,
+    "days_left": -917,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6121,7 +6121,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -1026,
+    "days_left": -1027,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6166,7 +6166,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -1036,
+    "days_left": -1037,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6331,7 +6331,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6415,7 +6415,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6501,7 +6501,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -38,
+    "days_left": -39,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6547,7 +6547,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -45,
+    "days_left": -46,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6624,7 +6624,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -188,
+    "days_left": -189,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6681,7 +6681,7 @@
       "자 (CAD-3D 응시자)"
     ],
     "category": "학사",
-    "days_left": -176,
+    "days_left": -177,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6734,7 +6734,7 @@
       "추천자 명단(붙임2)"
     ],
     "category": "학사",
-    "days_left": -253,
+    "days_left": -254,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6830,7 +6830,7 @@
       "건설엔지니어 장학금 자기소개서 1부"
     ],
     "category": "장학",
-    "days_left": -265,
+    "days_left": -266,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6869,7 +6869,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -350,
+    "days_left": -351,
     "is_expired": true,
     "is_urgent": false
   },
@@ -6970,7 +6970,7 @@
       "증빙 자료"
     ],
     "category": "학사",
-    "days_left": -358,
+    "days_left": -359,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7012,7 +7012,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -380,
+    "days_left": -381,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7067,7 +7067,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -377,
+    "days_left": -378,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7122,7 +7122,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -377,
+    "days_left": -378,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7173,7 +7173,7 @@
       "어학성적증명서"
     ],
     "category": "취업·인턴",
-    "days_left": -405,
+    "days_left": -406,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7221,7 +7221,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -405,
+    "days_left": -406,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7265,7 +7265,7 @@
       "공학설계 소요재료 신청서"
     ],
     "category": "학사",
-    "days_left": -412,
+    "days_left": -413,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7351,7 +7351,7 @@
     "actions": null,
     "materials": null,
     "category": "학사",
-    "days_left": -538,
+    "days_left": -539,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7404,7 +7404,7 @@
       "증빙자료 (전국 규모 이상의 국내ㆍ외 수상 해당자)"
     ],
     "category": "학사",
-    "days_left": -538,
+    "days_left": -539,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7446,7 +7446,7 @@
       "개인정보활용동의서"
     ],
     "category": "학사",
-    "days_left": -629,
+    "days_left": -630,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7485,7 +7485,7 @@
       "졸업설계소요재료 엑셀파일"
     ],
     "category": "학사",
-    "days_left": -615,
+    "days_left": -616,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7541,7 +7541,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -676,
+    "days_left": -677,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7745,7 +7745,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -852,
+    "days_left": -853,
     "is_expired": true,
     "is_urgent": false
   },
@@ -7768,7 +7768,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 3,
     "relevance_reason": "좁은 조건(학과) 일치 · 마감 있음",
-    "days_left": -886,
+    "days_left": -887,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -7832,7 +7832,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -911,
+    "days_left": -912,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -7916,7 +7916,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1110,
+    "days_left": -1111,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -7970,7 +7970,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1100,
+    "days_left": -1101,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8007,7 +8007,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1065,
+    "days_left": -1066,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8103,7 +8103,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1505,
+    "days_left": -1506,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8399,7 +8399,7 @@
     "collected_at": "2026-11-16T10:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -1795,
+    "days_left": -1796,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -8539,7 +8539,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -25,
+    "days_left": -26,
     "is_expired": true,
     "is_urgent": false
   },
@@ -8746,7 +8746,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -8798,7 +8798,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -43,
+    "days_left": -44,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9006,7 +9006,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": -14,
+    "days_left": -15,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9135,7 +9135,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9172,7 +9172,7 @@
       "의견서"
     ],
     "category": "학사",
-    "days_left": -37,
+    "days_left": -38,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9223,7 +9223,7 @@
       "사회봉사활동 등 (선택)"
     ],
     "category": "장학",
-    "days_left": -38,
+    "days_left": -39,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9327,7 +9327,7 @@
       "사진 파일(JPG, JPEG, PNG)"
     ],
     "category": "교내활동",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9377,7 +9377,7 @@
       "본인이 이수한 과목을 확인 할 수 있는 자료"
     ],
     "category": "취업·인턴",
-    "days_left": -32,
+    "days_left": -33,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9457,7 +9457,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9633,7 +9633,7 @@
     ],
     "materials": null,
     "category": "생활관",
-    "days_left": -32,
+    "days_left": -33,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9653,7 +9653,7 @@
     "collected_at": "2026-11-18T12:16:11+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -9819,7 +9819,7 @@
       "온라인평생교육원 근로장학생 지원서"
     ],
     "category": "장학",
-    "days_left": -37,
+    "days_left": -38,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9859,7 +9859,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9949,7 +9949,7 @@
       "포트폴리오 자료(맞춤형 동영상 편집교육 지원자에 한함)"
     ],
     "category": "교내활동",
-    "days_left": -39,
+    "days_left": -40,
     "is_expired": true,
     "is_urgent": false
   },
@@ -9989,7 +9989,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10160,7 +10160,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10200,7 +10200,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10240,7 +10240,7 @@
       "학점교류 추천서식(배재대학교 양식)"
     ],
     "category": "학사",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10280,7 +10280,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10320,7 +10320,7 @@
       "학점교류 추천서식"
     ],
     "category": "학사",
-    "days_left": -36,
+    "days_left": -37,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10363,7 +10363,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -41,
+    "days_left": -42,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10469,7 +10469,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -38,
+    "days_left": -39,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10492,7 +10492,7 @@
     "collected_at": "2026-11-21T02:28:10+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
-    "days_left": -37,
+    "days_left": -38,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -10551,7 +10551,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10606,7 +10606,7 @@
       "사진 파일(JPG, JPEG, PNG)"
     ],
     "category": "대외활동·공모전",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10669,7 +10669,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 11:13:45",
-    "days_left": -30,
+    "days_left": -31,
     "is_expired": true,
     "is_urgent": false
   },
@@ -10687,8 +10687,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -10732,9 +10732,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 16:25:59",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261111005400114820",
@@ -10750,8 +10750,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -10795,9 +10795,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 11:18:39",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261111005400114813",
@@ -10813,8 +10813,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -10847,9 +10847,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-12 17:19:20",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261109005400114774",
@@ -11196,8 +11196,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -11241,9 +11241,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:46:21",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261029005400114481",
@@ -11486,8 +11486,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -11527,9 +11527,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-27 13:27:59",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261026005400114420",
@@ -11706,7 +11706,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-26 13:15:40",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -12129,8 +12129,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -12174,9 +12174,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-27 10:24:31",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261016005400113969",
@@ -12192,8 +12192,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -12235,9 +12235,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:32:55",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261016005400113967",
@@ -12580,8 +12580,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -12625,9 +12625,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-26 13:19:24",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113125",
@@ -12701,8 +12701,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -12746,9 +12746,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 10:00:25",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113123",
@@ -12764,8 +12764,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -12809,9 +12809,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:59:25",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113122",
@@ -12827,8 +12827,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 1,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 정보 없음(상시 등) · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "나이 조건 불일치",
     "category": "청년정책",
     "deadline": null,
     "other_dates": [],
@@ -13057,8 +13057,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13102,9 +13102,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 19:36:32",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113114",
@@ -13178,8 +13178,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13223,9 +13223,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-27 10:03:04",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113110",
@@ -13286,7 +13286,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 19:35:06",
-    "days_left": 59,
+    "days_left": 58,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13304,8 +13304,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13349,9 +13349,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 19:35:20",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113108",
@@ -13368,7 +13368,7 @@
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
     "relevance": 0,
-    "relevance_reason": "나이 조건 불일치",
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13412,8 +13412,8 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:50:43",
-    "days_left": 0,
-    "is_expired": false,
+    "days_left": -1,
+    "is_expired": true,
     "is_urgent": false
   },
   {
@@ -13475,7 +13475,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:36:43",
-    "days_left": 59,
+    "days_left": 58,
     "is_expired": false,
     "is_urgent": false
   },
@@ -13551,8 +13551,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13596,9 +13596,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:34:23",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113101",
@@ -13672,8 +13672,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13717,9 +13717,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:34:01",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113098",
@@ -13793,8 +13793,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13838,9 +13838,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-30 17:33:29",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113095",
@@ -13856,8 +13856,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -13901,9 +13901,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-08 19:07:44",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113094",
@@ -13976,8 +13976,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -14021,9 +14021,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-10-28 13:50:53",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113082",
@@ -14039,8 +14039,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:27:05+09:00",
-    "relevance": 2,
-    "relevance_reason": "광역 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -14084,9 +14084,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-07 09:35:29",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400113081",
@@ -14434,7 +14434,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-07 09:26:29",
-    "days_left": 59,
+    "days_left": 58,
     "is_expired": false,
     "is_urgent": false
   },
@@ -14691,8 +14691,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:37:33+09:00",
-    "relevance": 3,
-    "relevance_reason": "우리 시 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -14723,9 +14723,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-06 09:44:43",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400213065",
@@ -14786,8 +14786,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:37:33+09:00",
-    "relevance": 3,
-    "relevance_reason": "우리 시 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -14818,9 +14818,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 17:54:21",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260504005400213018",
@@ -14868,7 +14868,7 @@
       "nationwide": false
     },
     "api_last_modified": "2026-05-04 17:20:26",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -14886,8 +14886,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:37:33+09:00",
-    "relevance": 3,
-    "relevance_reason": "우리 시 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -14918,9 +14918,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 17:19:06",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260430005400212991",
@@ -14936,8 +14936,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:37:33+09:00",
-    "relevance": 3,
-    "relevance_reason": "우리 시 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -14968,9 +14968,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-16 17:56:45",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260430005400212969",
@@ -14986,8 +14986,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:37:33+09:00",
-    "relevance": 3,
-    "relevance_reason": "우리 시 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -15018,9 +15018,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-16 17:51:18",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20260430005400212966",
@@ -15036,8 +15036,8 @@
     "processed": true,
     "is_new": false,
     "collected_at": "2026-11-21T22:37:33+09:00",
-    "relevance": 3,
-    "relevance_reason": "우리 시 정책 · 나이 일치 · 마감 있음 · 기타 신청 조건은 원문 확인",
+    "relevance": 0,
+    "relevance_reason": "마감된 청년정책",
     "category": "청년정책",
     "deadline": "2026-12-31T23:59:00+09:00",
     "other_dates": [
@@ -15068,9 +15068,9 @@
       "nationwide": false
     },
     "api_last_modified": "2026-11-13 16:47:34",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37536",
@@ -15117,7 +15117,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -24,
+    "days_left": -25,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15172,7 +15172,7 @@
       "참가신청서"
     ],
     "category": "교내활동",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15323,7 +15323,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15366,7 +15366,7 @@
     ],
     "materials": null,
     "category": "생활관",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15415,7 +15415,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15621,7 +15621,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15674,7 +15674,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -15717,7 +15717,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 7,
+    "days_left": 6,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15848,7 +15848,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 7,
+    "days_left": 6,
     "is_expired": false,
     "is_urgent": false
   },
@@ -15984,7 +15984,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -30,
+    "days_left": -31,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16034,7 +16034,7 @@
       "참가신청서"
     ],
     "category": "교내활동",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16122,7 +16122,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16142,7 +16142,7 @@
     "collected_at": "2026-11-25T04:50:50+09:00",
     "relevance": 0,
     "relevance_reason": "학과 조건 불일치",
-    "days_left": -30,
+    "days_left": -31,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -16260,7 +16260,7 @@
       "한부모가정 증명서 또는 가족관계 증명서"
     ],
     "category": "장학",
-    "days_left": -32,
+    "days_left": -33,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16342,7 +16342,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16387,7 +16387,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16436,7 +16436,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16539,7 +16539,7 @@
       "포트폴리오 자료(동영상 편집교육 지원자에 한함)"
     ],
     "category": "교내활동",
-    "days_left": -32,
+    "days_left": -33,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16583,7 +16583,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16650,7 +16650,7 @@
     "collected_at": "2026-11-26T12:52:34+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -16736,7 +16736,7 @@
       "관련 자격증 사본 등(선택)"
     ],
     "category": "교내활동",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -16858,7 +16858,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17030,7 +17030,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17079,7 +17079,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17121,7 +17121,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17170,7 +17170,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -34,
+    "days_left": -35,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17265,7 +17265,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -31,
+    "days_left": -32,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17316,7 +17316,7 @@
       "시간표"
     ],
     "category": "장학",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17485,7 +17485,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17592,7 +17592,7 @@
     "collected_at": "2026-11-30T12:03:31+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -17936,7 +17936,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -17997,7 +17997,7 @@
     "collected_at": "2026-12-01T19:20:34+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -18078,7 +18078,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -29,
+    "days_left": -30,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18133,7 +18133,7 @@
       "참가신청서"
     ],
     "category": "교내활동",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18226,7 +18226,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -30,
+    "days_left": -31,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18290,7 +18290,7 @@
     "collected_at": "2026-12-01T19:20:34+09:00",
     "relevance": 1,
     "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
-    "days_left": -27,
+    "days_left": -28,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -18371,7 +18371,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -18417,7 +18417,7 @@
       "근로장학생 지원서"
     ],
     "category": "취업·인턴",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18497,7 +18497,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18588,7 +18588,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18695,7 +18695,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18749,7 +18749,7 @@
       "재학증명서"
     ],
     "category": "장학",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18796,7 +18796,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -16,
+    "days_left": -17,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18855,7 +18855,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18900,7 +18900,7 @@
     ],
     "materials": [],
     "category": "취업·인턴",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -18951,7 +18951,7 @@
       "참가신청서"
     ],
     "category": "대외활동·공모전",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19009,7 +19009,7 @@
     "collected_at": "2026-12-04T06:18:52+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -19105,7 +19105,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19127,7 +19127,7 @@
     "collected_at": "2026-12-04T06:18:52+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -28,
+    "days_left": -29,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -19192,7 +19192,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19240,7 +19240,7 @@
       "사유별 제출서류"
     ],
     "category": "장학",
-    "days_left": -18,
+    "days_left": -19,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19321,7 +19321,7 @@
       "성적증명서"
     ],
     "category": "취업·인턴",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19362,7 +19362,7 @@
       "성적증명서"
     ],
     "category": "취업·인턴",
-    "days_left": -22,
+    "days_left": -23,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19483,7 +19483,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": -25,
+    "days_left": -26,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19569,7 +19569,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19613,7 +19613,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -23,
+    "days_left": -24,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19657,7 +19657,7 @@
       "개인 노트북"
     ],
     "category": "교내활동",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19705,7 +19705,7 @@
       "개인 노트북"
     ],
     "category": "교내활동",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19838,7 +19838,7 @@
       "관련 자격증 사본 등"
     ],
     "category": "장학",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -19929,7 +19929,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20094,7 +20094,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -21,
+    "days_left": -22,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20169,7 +20169,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20207,7 +20207,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20257,7 +20257,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -18,
+    "days_left": -19,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20315,7 +20315,7 @@
       "재학증명서"
     ],
     "category": "장학",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20407,7 +20407,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20451,7 +20451,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20578,7 +20578,7 @@
       "개인 노트북"
     ],
     "category": "대외활동·공모전",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20691,7 +20691,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20772,7 +20772,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20795,9 +20795,9 @@
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true,
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false,
     "target": {
       "scope": "all",
       "departments": [],
@@ -20859,7 +20859,7 @@
     ],
     "materials": [],
     "category": null,
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -20958,7 +20958,7 @@
     "collected_at": "2026-12-08T16:23:58+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태, 대상 집단) 일치 · 관심 분류 · 마감 있음",
-    "days_left": -18,
+    "days_left": -19,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -21022,7 +21022,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21162,7 +21162,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21266,7 +21266,7 @@
       "TOPCIT 시험 400점 이상 취득 증빙 서류"
     ],
     "category": "학사",
-    "days_left": -2,
+    "days_left": -3,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21313,9 +21313,9 @@
       "응모 작품(수기/일기/편지, 만화, 또는 영상)"
     ],
     "category": "교내활동",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37655",
@@ -21353,7 +21353,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21508,7 +21508,7 @@
     ],
     "materials": null,
     "category": null,
-    "days_left": -20,
+    "days_left": -21,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21588,7 +21588,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -12,
+    "days_left": -13,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21690,7 +21690,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -11,
+    "days_left": -12,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21716,7 +21716,7 @@
     "collected_at": "2026-12-09T15:18:57+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
-    "days_left": -17,
+    "days_left": -18,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -21802,7 +21802,7 @@
       "현장기술학습계획서"
     ],
     "category": "학사",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -21919,7 +21919,7 @@
       "COSS사업 참여 활동 사진 1장"
     ],
     "category": "교내활동",
-    "days_left": -18,
+    "days_left": -19,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22002,7 +22002,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22084,7 +22084,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -18,
+    "days_left": -19,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22107,7 +22107,7 @@
     "collected_at": "2026-12-10T19:06:21+09:00",
     "relevance": 2,
     "relevance_reason": "전체 학생 대상 · 관심 분류 · 마감 있음",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -22398,7 +22398,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -11,
+    "days_left": -12,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22444,7 +22444,7 @@
     ],
     "materials": [],
     "category": "학사",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22607,7 +22607,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22651,7 +22651,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -22671,7 +22671,7 @@
     "collected_at": "2026-12-14T18:47:50+09:00",
     "relevance": 1,
     "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -22784,7 +22784,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23018,7 +23018,7 @@
     "collected_at": "2026-12-16T00:51:50+09:00",
     "relevance": 1,
     "relevance_reason": "넓은 조건(학적 상태)만 일치",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false,
     "target": {
@@ -23103,7 +23103,7 @@
       "관련 자격증 사본 등"
     ],
     "category": "장학",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23191,7 +23191,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23231,7 +23231,7 @@
       "폐전기·전자제품 수거 신청서(양식)"
     ],
     "category": null,
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23288,7 +23288,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23333,7 +23333,7 @@
     ],
     "materials": [],
     "category": null,
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23480,7 +23480,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -11,
+    "days_left": -12,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23620,7 +23620,7 @@
     "collected_at": "2026-12-16T18:42:28+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true,
     "target": {
@@ -23758,7 +23758,7 @@
       "자기소개서"
     ],
     "category": "취업·인턴",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23851,7 +23851,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23891,7 +23891,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -15,
+    "days_left": -16,
     "is_expired": true,
     "is_urgent": false
   },
@@ -23943,7 +23943,7 @@
     ],
     "materials": [],
     "category": "학사",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -24029,7 +24029,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -13,
+    "days_left": -14,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24110,7 +24110,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -11,
+    "days_left": -12,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24157,9 +24157,9 @@
       "응모작 (수기/일기/편지, 만화, 또는 영상)"
     ],
     "category": "교내활동",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37733",
@@ -24247,7 +24247,7 @@
     ],
     "materials": [],
     "category": "교내활동",
-    "days_left": -11,
+    "days_left": -12,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24452,7 +24452,7 @@
       "지원서"
     ],
     "category": "취업·인턴",
-    "days_left": -7,
+    "days_left": -8,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24494,7 +24494,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 15,
+    "days_left": 14,
     "is_expired": false,
     "is_urgent": false
   },
@@ -24538,7 +24538,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -10,
+    "days_left": -11,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24585,7 +24585,7 @@
       "신청서"
     ],
     "category": "교내활동",
-    "days_left": 29,
+    "days_left": 28,
     "is_expired": false,
     "is_urgent": false
   },
@@ -24759,9 +24759,9 @@
       "개인 노트북(필수)"
     ],
     "category": "취업·인턴",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37737",
@@ -24811,7 +24811,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24849,7 +24849,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -6,
+    "days_left": -7,
     "is_expired": true,
     "is_urgent": false
   },
@@ -24954,7 +24954,7 @@
       "등록용 사진 파일(JPG, PNG)"
     ],
     "category": "취업·인턴",
-    "days_left": 22,
+    "days_left": 21,
     "is_expired": false,
     "is_urgent": false
   },
@@ -25037,7 +25037,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 11,
+    "days_left": 10,
     "is_expired": false,
     "is_urgent": false
   },
@@ -25127,7 +25127,7 @@
       "개별 노트북"
     ],
     "category": "교내활동",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25190,7 +25190,7 @@
       "여권"
     ],
     "category": "교내활동",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25236,7 +25236,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25286,7 +25286,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25327,7 +25327,7 @@
     ],
     "materials": null,
     "category": "생활관",
-    "days_left": 11,
+    "days_left": 10,
     "is_expired": false,
     "is_urgent": false
   },
@@ -25366,7 +25366,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -25411,7 +25411,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25457,7 +25457,7 @@
       "신청서"
     ],
     "category": "장학",
-    "days_left": -8,
+    "days_left": -9,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25502,7 +25502,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -9,
+    "days_left": -10,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25542,7 +25542,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25584,7 +25584,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -3,
+    "days_left": -4,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25629,7 +25629,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -25708,9 +25708,9 @@
       "수기/일기/편지 또는 만화 또는 영상"
     ],
     "category": "교내활동",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37754",
@@ -25824,7 +25824,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -25911,7 +25911,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 5,
+    "days_left": 4,
     "is_expired": false,
     "is_urgent": false
   },
@@ -25969,7 +25969,7 @@
     "collected_at": "2026-12-24T01:12:15+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
-    "days_left": 15,
+    "days_left": 14,
     "is_expired": false,
     "is_urgent": false,
     "target": {
@@ -26035,7 +26035,7 @@
       "개별 노트북"
     ],
     "category": "교내활동",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -26073,7 +26073,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": -6,
+    "days_left": -7,
     "is_expired": true,
     "is_urgent": false
   },
@@ -26113,7 +26113,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 15,
+    "days_left": 14,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26225,7 +26225,7 @@
       "[붙임2] 자기소개서"
     ],
     "category": "취업·인턴",
-    "days_left": -5,
+    "days_left": -6,
     "is_expired": true,
     "is_urgent": false
   },
@@ -26280,7 +26280,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": -4,
+    "days_left": -5,
     "is_expired": true,
     "is_urgent": false
   },
@@ -26366,7 +26366,7 @@
       "nationwide": true
     },
     "api_last_modified": "2026-12-24 14:09:42",
-    "days_left": 59,
+    "days_left": 58,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26413,7 +26413,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 12,
+    "days_left": 11,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26494,7 +26494,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -2,
+    "days_left": -3,
     "is_expired": true,
     "is_urgent": false
   },
@@ -26624,7 +26624,7 @@
       "nationwide": true
     },
     "api_last_modified": "2026-12-28 14:20:48",
-    "days_left": 28,
+    "days_left": 27,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26784,7 +26784,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26834,7 +26834,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": 7,
+    "days_left": 6,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26884,9 +26884,9 @@
       "재학증명서"
     ],
     "category": "취업·인턴",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
-    "is_urgent": false
+    "is_urgent": true
   },
   {
     "id": "general-37778",
@@ -26930,7 +26930,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -26989,7 +26989,7 @@
     ],
     "materials": null,
     "category": "대외활동·공모전",
-    "days_left": 2,
+    "days_left": 1,
     "is_expired": false,
     "is_urgent": true
   },
@@ -27029,7 +27029,7 @@
     ],
     "materials": null,
     "category": "취업·인턴",
-    "days_left": -1,
+    "days_left": -2,
     "is_expired": true,
     "is_urgent": false
   },
@@ -27092,7 +27092,7 @@
       "자격증 등 증빙 사본"
     ],
     "category": "취업·인턴",
-    "days_left": 0,
+    "days_left": -1,
     "is_expired": true,
     "is_urgent": false
   },
@@ -27185,7 +27185,7 @@
     ],
     "materials": null,
     "category": "학사",
-    "days_left": 15,
+    "days_left": 14,
     "is_expired": false,
     "is_urgent": false
   },
@@ -27227,9 +27227,9 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "days_left": -1,
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "general-37783",
@@ -27392,7 +27392,7 @@
     ],
     "materials": null,
     "category": "장학",
-    "days_left": 36,
+    "days_left": 35,
     "is_expired": false,
     "is_urgent": false
   },
@@ -27438,7 +27438,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 8,
+    "days_left": 7,
     "is_expired": false,
     "is_urgent": false
   },
@@ -27477,7 +27477,7 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 5,
+    "days_left": 4,
     "is_expired": false,
     "is_urgent": false
   },
@@ -27519,7 +27519,127 @@
     ],
     "materials": null,
     "category": "교내활동",
-    "days_left": 15,
+    "days_left": 14,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37792",
+    "title": "2027학년도 글로벌버디 모집 사전공고",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37792&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-31",
+    "body": "첨부파일\n2027학년도 글로벌버디 신청서.hwp\n다운로드\n미리보기\n2027 글로벌 버디 사전 모집 포스터.png\n다운로드\n미리보기",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37792&fn=1798704928916_2027%2B%25EA%25B8%2580%25EB%25A1%259C%25EB%25B2%258C%2B%25EB%25B2%2584%25EB%2594%2594%2B%25EC%2582%25AC%25EC%25A0%2584%2B%25EB%25AA%25A8%25EC%25A7%2591%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png",
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&p=37792&a=fd&fs=2"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2027-01-01T01:55:31+09:00",
+    "relevance": 1,
+    "relevance_reason": "대상 정보가 불명확함",
+    "target": {
+      "scope": "unknown",
+      "departments": null,
+      "years": null,
+      "enrollment_statuses": null,
+      "groups": null,
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [],
+    "actions": null,
+    "materials": null,
+    "category": "교내활동",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37791",
+    "title": "[앵커] 한기대와 함께하는 천안시 AI 인재양성 프로젝트 안내",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37791&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-31",
+    "body": "한기대와 함께하는 천안시 AI 인재양성 프로젝트\n한국기술교육대학교 앵커사업단은 천안시 AI 인재양성을 위해「한기대와 함께하는 천안시 AI 인재양성 프로젝트」를 운영합니다.\n관심있는 학생들의 많은 참여를 부탁드립니다.\n[프로그램 소개]\n- 과정명: 한기대와 함께하는 천안시 AI 인재양성 프로젝트\n- 운영기간: 2027.1.11. ~ 2.4.(목)\n- 교육대상: 천안시 거주 또는 천안시 소재 기업 재직자, 고등학교/대학교 재학생\n[대학생 과정]\n-프로그램 소개 및 접수: https://m.site.naver.com/2nPHR\n과정명\n교육일정\n교육시간\n생성형 AI 활용 직무 실무역량 강화\n1. 14.(목)\n13:00 ~ 17:00\n1. 15.(금)\n13:00 ~ 17:00\n노코드 데이터 분석과 AI 예측\n1. 21.(목)\n13:00 ~ 17:00\n1. 22.(금)\n13:00 ~ 17:00\nAI로 만드는 내 포트폴리오·이력서\n1. 26.(화)\n13:00 ~ 17:00\n1. 28.(목)\n13:00 ~ 17:00\nAI 영상콘텐츠 제작 및 창업·홍보 실습\n1. 19.(화)\n13:00 ~ 17:00\n1. 20.(수)\n13:00 ~ 17:00\n[고등학생 과정]\n-프로그램 소개 및 접수: https://m.site.naver.com/2nPVh\n과정명\n교육일정\n시간\nAI로 그리는\n나의 미래 지도\n2027.1.11.(월) ~ 2. 4.(목) 중\n4h\nAI 직무 챌린지\n2027.1.11.(월) ~ 2. 4.(목)중\n4h\n[재직자 과정]\n-프로그램 소개 및 접수:https://m.site.naver.com/2nPS9\n과정명\n일자\n시간\nAI 업무자동화 과정\n(회계·인사·행정·제안서)\n1. 21.(목)\n18:30 ~ 22:30\n1. 22.(금)\n18:30 ~ 22:30\nAI 마케팅 과정\n(채널 운영·콘텐츠 제작)\n1. 19.(화)\n18:30 ~ 22:30\n1. 20.(수)\n18:30 ~ 22:30\nAI 현장 데이터 활용 품질·생산관리\n1. 16.(토)\n09:00 ~ 13:00\n1. 16.(토)\n14:00 ~ 18:00\n1. 17.(일)\n09:00 ~ 13:00\n1. 17.(일)\n14:00 ~ 18:00\n[문의]\n041-415-일이오육",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2027-01-01T01:55:31+09:00",
+    "relevance": 1,
+    "relevance_reason": "명확한 대상 조건이 없어 일반 공지로 표시",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "운영기간",
+        "date": "2027-01-11"
+      }
+    ],
+    "actions": [
+      "프로그램 링크를 통해 접수"
+    ],
+    "materials": null,
+    "category": "대외활동·공모전",
+    "days_left": null,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37790",
+    "title": "❤️2026학년도 어깨동무 창업아이디어 캠프❤️ 참가자 모집",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37790&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-31",
+    "body": "창업동아리 학생과 창업에 관심 있는 재학생이 함께 새로운 창업 아이디어를 발굴하고, 전문가 멘토링을 통해 실제 사업화 가능성을 구체화하는 「2026학년도\n어깨동무 창업아이디어 캠프」를 운영할 예정이오니\n창업 아이디어 발굴부터 고객 문제 정의, 시장진입 전략 수립 및 사업계획서\n작성까지 창업의 전 과정을 경험하고 싶은 학생 여러분의 많은 참여 바랍니다.\n○ 프로그램 개요\n- 프로그램명: 2026학년도 어깨동무 창업아이디어 캠프\n- 일시: 2027. 1. 14.(목)\n~ 1. 15.(금), 1박 2일\n- 장소: 외부 연수원 ※ 버스\n대절 및 단체 이동\n- 모집대상: 본교 창업동아리 학생 및 창업에 관심 있는 재학생\n- 모집인원: 20~25명 내외 ※ 모집인원은\n변동될 수 있음\n- 신청방법: STEMS 내 \"2026학년도 어깨동무 창업아이디어 캠프\">신청서 양식(아이디어 카드) 첨부하여 신청\n- 문의: 취창업지원팀 041-560-2606\n○ 주요혜택\n- 전문가 팀별 맞춤형 창업 멘토링 제공\n- 1박 2일 캠프 참가비\n전액 무료 지원\n- 참여자 K-CDP 마일리지 5점\n부여\n- 우수팀 시상\n1위: 100만 원\n2위: 70만 원\n3위: 50만 원\n4·5위: 각 5만 원 상당 모바일 쿠폰\n- 창업 아이디어 구체화 및 차년도 창업동아리 지원 연계 기회 제공\n창업동아리 학생은 자신의 창업 경험과 노하우를 공유하고, 창업에 관심\n있는 일반 재학생은 일상과 전공에서 발견한 문제를 새로운 아이디어로 발전시킬 수 있는 기회입니다.\n관심 있는 학생 여러분의 많은 참여 바랍니다.\n※ 세부 일정 및 팀 구성·운영 방식은 현장 운영 여건에 따라 변동될\n수 있습니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2027-01-01T01:55:31+09:00",
+    "relevance": 1,
+    "relevance_reason": "넓은 조건(학적 상태)만 일치",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": null,
+    "other_dates": [
+      {
+        "label": "어깨동무 창업아이디어 캠프",
+        "date": "2027-01-14"
+      }
+    ],
+    "actions": [
+      "STEMS 내 \"2026학년도 어깨동무 창업아이디어 캠프\"에서 신청서 양식(아이디어 카드) 첨부하여 신청"
+    ],
+    "materials": [
+      "신청서 양식(아이디어 카드)"
+    ],
+    "category": "취업·인턴",
+    "days_left": null,
     "is_expired": false,
     "is_urgent": false
   }
