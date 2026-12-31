@@ -27093,8 +27093,8 @@
     ],
     "category": "취업·인턴",
     "days_left": 0,
-    "is_expired": false,
-    "is_urgent": true
+    "is_expired": true,
+    "is_urgent": false
   },
   {
     "id": "youth-20261228005400115102",
@@ -27439,6 +27439,45 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 8,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37788",
+    "title": "(끌올)[상담·진로개발센터] 2027-1학기「대학생활과 비전」〈늘품 멘토〉모집(~1월5일(화))",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37788&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-31",
+    "body": "안녕하세요. 상담·진로개발센터입니다.\n2027학년도 1학기 「대학생활과 비전」 수업과 연계하여 1학년 신입생들과 함께 할 재학생 <늘품 멘토>를 모집합니다.\n신입생의 첫 학기를 함께하며 이끌어 주세요!\n후배들과 의미있는 관계를 형성하고 대학생활에 적응해나갈 수 있도록 지지하는 활동에 관심 있는 학생들의 많은 지원을 바랍니다.\n자세한 내용은 아래 포스터를 참고해주시기 바랍니다.\n신청: https://forms.gle/aF4rrRVsYGEDWvag9 (포스터 QR코드)",
+    "images": [
+      "https://portal.koreatech.ac.kr/ctt/bb/bulletin?b=14&a=id&p=37764&fn=1798014841155_12.23%2B%25EB%258A%2598%25ED%2592%2588%25EB%25A9%2598%25ED%2586%25A0%25EB%25A7%2581%2B%25EB%25A9%2598%25ED%2586%25A0%2B%25EB%25AA%25A8%25EC%25A7%2591%2B%25ED%258F%25AC%25EC%258A%25A4%25ED%2584%25B0.png"
+    ],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-31T11:02:17+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(대상 집단) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [],
+      "groups": [
+        "학부생"
+      ],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-05",
+    "other_dates": [],
+    "actions": [
+      "구글 포르투를 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 5,
     "is_expired": false,
     "is_urgent": false
   }
