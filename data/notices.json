@@ -27147,7 +27147,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-30T11:20:24+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
@@ -27201,7 +27201,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-30T11:20:24+09:00",
     "relevance": 2,
     "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
@@ -27243,7 +27243,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-30T11:20:24+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -27285,7 +27285,7 @@
     "is_sample": false,
     "extracted": true,
     "processed": true,
-    "is_new": true,
+    "is_new": false,
     "collected_at": "2026-12-30T11:20:24+09:00",
     "relevance": 1,
     "relevance_reason": "전체 학생 대상 · 관심 분류와 마감 조건 미충족",
@@ -27478,6 +27478,48 @@
     "materials": null,
     "category": "교내활동",
     "days_left": 5,
+    "is_expired": false,
+    "is_urgent": false
+  },
+  {
+    "id": "general-37789",
+    "title": "(끌올) [앵커]⭐ 내 아이디어가 특허가 된다면? AI와 함께하는 특허 도전! 2026 동계방학 아이디어 특허 캠프 참가자 모...",
+    "url": "https://www.koreatech.ac.kr/notice/view.es?mid=a10604010000&board_id=14&post_seq=37789&prefix_id=",
+    "source": "학교-일반",
+    "source_type": "학교",
+    "published_date": "2026-12-31",
+    "body": "(끌올) [앵커]⭐ 내 아이디어가 특허가 된다면? AI와 함께하는 특허 도전! 2026 동계방학 아이디어 특허 캠프 참가자 모집(~1.15(금))\n캡스톤디자인 졸업작품을 준비하는 사람!\n캠퍼스 특허 유니버시아드, D2B 디자인 페어 등 특허 대회를 준비하는 사람!\n안녕하세요.\n한국기술교육대학교 앵커사업단입니다.\n그냥 아이디어로만 남겨두기에는 아깝지 않나요?\n내 아이디어를 특허로 발전시키는 방법부터 AI를 활용한 특허 경진대회 도전 전략까지!\n이번 겨울방학, 4일간의 특허 교육을 통해 아이디어를 구체화하고 나만의 기술 경쟁력을 키워보세요.\n특허가 처음인 학생도 참여할 수 있도록 기초부터 차근차근 알려드립니다.\n[교육 안내]\n□ 과정명: 2026 동계방학 아이디어 특허 캠프\n□ 운영일정: 2027. 2. 1.(월) ~ 2. 4.(목) 13:30~17:30 / 4일간\n□ 운영장소: 담헌실학관(예정)\n□ 모집대상: 재학생 30명 내외\n□ 주요 교육내용\n- 1일차 | 특허가 처음이라면? 지식재산 기초 이해\n- 2일차 | 내 졸업작품을 특허로! 캡스톤디자인 아이디어 고도화\n- 3일차 | AI로 특허에 도전하자! 캠퍼스 특허 유니버시아드 등 특허 경진대회 참가 전략\n- 4일차 | 실전 감각 UP! 전년도 특허 경진대회 문제 풀이\n□ 지원사항: 교육비 전액 지원, 다과 및 석식 제공 등\n[신청 안내]\n□ 신청링크: https://forms.gle/BXe8Skygk2wMFoof8\n□ 신청기간: ~ 27.1.15(금)\n❤️ 이런 학생이라면 꼭 참여하세요!\n- 캡스톤디자인이나 졸업작품을 특허로 출원하고 싶은 학생\n- AI를 활용해 새로운 아이디어를 발전시키고 싶은 학생\n- 캠퍼스 특허 유니버시아드 등 특허 경진대회에 도전하고 싶은 학생\n- 특허에 관심은 있지만 어디서부터 시작해야 할지 막막한 학생\n※ 4일간 진행되는 교육인 만큼 개인 일정을 충분히 확인한 후 신청해 주시기 바랍니다.\n※ 신청 후 무단 불참 시 향후 앵커사업단 프로그램 참여에 제한이 있을 수 있습니다.\n올겨울, 아이디어를 생각하는 학생에서 특허에 도전하는 학생으로!\n관심 있는 학생들의 많은 신청 바랍니다.",
+    "images": [],
+    "is_sample": false,
+    "extracted": true,
+    "processed": true,
+    "is_new": true,
+    "collected_at": "2026-12-31T13:32:43+09:00",
+    "relevance": 2,
+    "relevance_reason": "넓은 조건(학적 상태) 일치 · 관심 분류 · 마감 있음",
+    "target": {
+      "scope": "specific",
+      "departments": [],
+      "years": [],
+      "enrollment_statuses": [
+        "재학"
+      ],
+      "groups": [],
+      "dorm_required": null
+    },
+    "deadline": "2027-01-15",
+    "other_dates": [
+      {
+        "label": "2026 동계방학 아이디어 특허 캠프 운영",
+        "date": "2027-02-01"
+      }
+    ],
+    "actions": [
+      "신청링크를 통해 신청서 제출"
+    ],
+    "materials": null,
+    "category": "교내활동",
+    "days_left": 15,
     "is_expired": false,
     "is_urgent": false
   }
